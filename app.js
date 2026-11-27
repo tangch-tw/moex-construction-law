@@ -118,7 +118,7 @@ function renderCredits(){
   el("credits").innerHTML =
     '<div class="crrule"></div>' +
     '<p class="crtitle">感謝全系專、兼任老師參與</p>' +
-    '<p class="crnames">特別感謝　陳俊安建築師、郭子文建築師　提供題解編撰與繪製</p>';
+    '<p class="crnames">特別感謝　陳俊安建築師、郭子文建築師、九樺出版社　提供題解編撰與繪製</p>';
 }
 
 /* ---------- 第一層：複習方式 ---------- */
