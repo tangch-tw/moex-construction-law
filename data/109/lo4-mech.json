@@ -1,0 +1,238 @@
+{
+ "meta": {
+  "year_roc": 109,
+  "unit": "u5",
+  "unit_name": "地方特考四等",
+  "subject": "工程力學概要",
+  "exam": "特種考試地方政府公務人員考試四等考試",
+  "category": "建築工程",
+  "mode": "review",
+  "scale": "0-10",
+  "question_count": 4,
+  "source": "試題取自考選部考畢試題查詢平臺（109 年特種考試地方政府公務人員考試四等考試建築工程類科）；參考題解由參與建築師編撰。",
+  "answer_note": "本科目為作圖或計算題型，採對照複習模式：學生於紙上作答後開啟參考解比對，再自行評分。參考解圖由參與建築師繪製提供。",
+  "credits": [
+   "陳俊安",
+   "陳雲專",
+   "曾大器",
+   "曾大妍",
+   "李奇謀",
+   "李彥輝",
+   "劉啟台",
+   "黃詣迪",
+   "張哲瑜"
+  ],
+  "scoring_mode": "self-review",
+  "last_reviewed": "2026-11-27"
+ },
+ "questions": [
+  {
+   "id": "109-lo4-mech-1",
+   "question_no": 1,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "如圖示鋼纜 ABCD 分別於 B 點與 C 點懸掛兩個載重，已知 d_C = 1.8 m，略去鋼纜重量。試求：\n（一）d_B 的距離；（15 分）\n（二）鋼纜最大的張力 T_max。（10 分）",
+   "question_image": "img/109-lo4-mech-1-q.png",
+   "answer_image": "img/109-lo4-mech-1-a.png",
+   "reference_answer": "（一）計算支承反力：\n整體力矩平衡 ΣM_A = 0：10 × 4 + 6 × 7 = R_D × 10，得 R_D = 8.2 kN。\n整體垂直力平衡 ΣF_y = 0：R_A + R_D = 10 + 6，得 R_A = 7.8 kN。\nCD 段斜率關係：H_D / R_D = 3 / 1.8，即 H_D / 8.2 = 3 / 1.8，得 H_D = 13.67 kN。\n整體水平力平衡 ΣF_x = 0：H_A = H_D = 13.67 kN。\n\n（二）計算 d_B：H_A / R_A = 4 / d_B，即 13.67 / 7.8 = 4 / d_B，得 d_B = 2.28 m。\n\n（三）鋼纜最大張力 T_max：CD 段的斜率大於 AB 段斜率，故最大繩張力發生在 CD 段。\nT_max = T_CD = √(H_D² + R_D²) = √(13.67² + 8.2²) = 15.93 kN。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學",
+    "鋼纜",
+    "靜力平衡"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "鋼纜水平分力處處相同，可由已知的 d_C 段斜率先求 H，再回推 d_B。",
+   "exam": "特種考試地方政府公務人員考試四等考試",
+   "year_roc": 109,
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u5"
+  },
+  {
+   "id": "109-lo4-mech-2",
+   "question_no": 2,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "圖示灰色剖面相對於 B、C 和 D 點的極慣性矩分別為 J_B = 7000 mm⁴、J_C = 3000 mm⁴ 和 J_D = 5000 mm⁴。試求：\n（一）該灰色剖面之面積 A；（10 分）\n（二）相對於質心 E 的極慣性矩 J_E；（8 分）\n（三）點 D 與點 E 的距離 d。（7 分）",
+   "question_image": "img/109-lo4-mech-2-q.png",
+   "answer_image": "img/109-lo4-mech-2-a.png",
+   "reference_answer": "（一）根據平行軸定理：\nJ_C = J_E + A × 5²，即 3000 = J_E + A × 5² ……①\nJ_D = J_E + A × d²，即 5000 = J_E + A × d² ……②\nJ_B = J_E + A × (√(5² + d²))²，即 7000 = J_E + A × (5² + d²) ……③\n\n（二）① + ②：8000 = 2J_E + A × (5² + d²) ……④\n\n（三）④ − ③：J_E = 1000 mm⁴\n\n（四）將 J_E = 1000 mm⁴ 代回①式：3000 = 1000 + A × 5²，得 A = 80 mm²\n\n（五）將 J_E = 1000 mm⁴、A = 80 mm² 代回②式：5000 = 1000 + 80 × d²，得 d = √50 mm",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學",
+    "平行軸定理",
+    "極慣性矩"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "三個已知極慣性矩可列三式，利用 B 點與 C、D 兩點之幾何關係（直角）消去未知數。",
+   "exam": "特種考試地方政府公務人員考試四等考試",
+   "year_roc": 109,
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u5"
+  },
+  {
+   "id": "109-lo4-mech-3",
+   "question_no": 3,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "圖示 BC 為一均質軸力桿件，其長度 L = 0.5 m，剖面積 A = 1200 mm²，剪力模數 G = 80 GPa，卜松比 ν = 0.3，熱膨脹係數 α = 20×10⁻⁶ /°C。若其容許正交應力（normal stress）σ_allow = ±85 MPa，容許剪應力 τ_allow = ±40 MPa。在不超過桿件的容許應力值下，試求該桿件最大容許升高的溫度（ΔT）？（25 分）",
+   "question_image": "img/109-lo4-mech-3-q.png",
+   "answer_image": "img/109-lo4-mech-3-a.png",
+   "reference_answer": "（一）由剪力模數與彈性模數關係：G = E / (2(1 + ν))，即 80 = E / (2(1 + 0.3))，得 E = 208 GPa。\n\n（二）溫差造成的應力：\n1. 軸向應力：P_t = αΔTEA，故 σ_t = P_t / A = αΔTE = 20×10⁻⁶ × ΔT × (208×10³)。\n2. 平面應力轉換下的主應力 σ_P1 = σ_t = 20×10⁻⁶ × ΔT × (208×10³)。\n3. 平面應力轉換下的最大剪應力 τ_max = σ_t / 2 = [20×10⁻⁶ × ΔT × (208×10³)] / 2。\n\n（三）最大容許升高的溫度 ΔT：\n1. 當主應力 σ_P1 達 σ_allow 時：20×10⁻⁶ × ΔT × (208×10³) = 85，得 ΔT = 20.43 °C。\n2. 當最大剪應力 τ_max 達 τ_allow 時：[20×10⁻⁶ × ΔT × (208×10³)] / 2 = 40，得 ΔT = 19.23 °C（控制）。\n3. 最大容許升高的溫度 ΔT = 19.23 °C。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學",
+    "熱應力",
+    "材料力學"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "兩端固定桿件升溫產生軸向壓應力；須同時檢核正交應力與最大剪應力，取較小者控制。",
+   "exam": "特種考試地方政府公務人員考試四等考試",
+   "year_roc": 109,
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u5"
+  },
+  {
+   "id": "109-lo4-mech-4",
+   "question_no": 4,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "請繪出 ABC 梁之剪力圖及彎矩圖（標示相關值或函數）。（25 分）",
+   "question_image": "img/109-lo4-mech-4-q.png",
+   "answer_image": "img/109-lo4-mech-4-a.png",
+   "reference_answer": "（一）計算支承反力：\nΣM_A = 0：(3 × 6) × 3 = (3/5) S_BD × 4，得 S_BD = 22.5 kN。\nΣF_y = 0：R_A + (3/5) S_BD = 3 × 6，得 R_A = 4.5 kN。\nΣF_x = 0：H_A = (4/5) S_BD = 18 kN。\n\n（二）繪製剪力彎矩圖：\n剪力圖：A 點 4.5 kN，向右遞減，於距 A 點 1.5 m 處為零，至 B 點左側為 −7.5 kN；B 點因 BD 桿垂直分力 13.5 kN 而跳升至 +6 kN，至 C 點遞減為零。\n彎矩圖：距 A 點 1.5 m 處有最大正彎矩 3.375 kN-m；B 點為負彎矩 −6 kN-m；A 點與 C 點為零。\n完整圖形詳參考解圖。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學",
+    "剪力圖",
+    "彎矩圖"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "BD 斜撐為二力桿，先以 3:4:5 分解其垂直與水平分力，再依分布載重分段繪圖。",
+   "exam": "特種考試地方政府公務人員考試四等考試",
+   "year_roc": 109,
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u5"
+  }
+ ]
+}

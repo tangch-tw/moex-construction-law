@@ -1,0 +1,1465 @@
+{
+ "meta": {
+  "title": "國家考試題庫複習系統",
+  "org": "中國科技大學　規劃與設計學院　建築系",
+  "updated": "2026-11-27",
+  "note": "試題取自考選部考畢試題查詢平臺；參考題解由參與建築師編撰，並對照現行法條校訂，供教學複習使用。",
+  "credits": [
+   {
+    "year_roc": 109,
+    "label": "109 年",
+    "names": [
+     "陳俊安",
+     "陳雲專",
+     "曾大器",
+     "曾大妍",
+     "李奇謀",
+     "李彥輝",
+     "劉啟台",
+     "黃詣迪",
+     "張哲瑜"
+    ]
+   },
+   {
+    "year_roc": 110,
+    "label": "110 年",
+    "names": [
+     "陳俊安",
+     "陳雲專",
+     "曾大器",
+     "曾大妍",
+     "李奇謀",
+     "李彥輝",
+     "莊銘憲",
+     "劉啟台",
+     "黃詣迪",
+     "郭子文",
+     "張哲瑜"
+    ]
+   },
+   {
+    "year_roc": 111,
+    "label": "111 年",
+    "names": [
+     "陳俊安",
+     "陳雲專",
+     "李奇謀",
+     "李彥輝",
+     "曾大器",
+     "曾大妍",
+     "黃詣迪",
+     "郭子文"
+    ]
+   },
+   {
+    "year_roc": 112,
+    "label": "112 年",
+    "names": [
+     "陳俊安",
+     "陳雲專",
+     "李奇謀",
+     "李彥輝",
+     "曾大器",
+     "曾大妍",
+     "莊銘憲",
+     "黃詣迪",
+     "郭子文"
+    ]
+   },
+   {
+    "year_roc": 113,
+    "label": "113 年",
+    "names": [
+     "陳俊安",
+     "陳雲專",
+     "李奇謀",
+     "李彥輝",
+     "曾大器",
+     "曾大妍",
+     "莊銘憲",
+     "黃詣迪",
+     "郭子文"
+    ]
+   }
+  ]
+ },
+ "tracks": [
+  {
+   "id": "by-year",
+   "name": "依年度複習",
+   "desc": "109 至 113 年建築國家考試，依考試等別與科目分類",
+   "years": [
+    {
+     "roc": 109,
+     "label": "109 年",
+     "status": "ready",
+     "units": [
+      {
+       "id": "u1",
+       "name": "公務人員高考三級",
+       "subjects": [
+        {
+         "name": "建築結構系統",
+         "page": 3,
+         "file": "data/109.json",
+         "key": "se-struct",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "營建法規",
+         "page": 9,
+         "file": "data/109.json",
+         "key": "se-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建管行政",
+         "page": 12,
+         "file": "data/109.json",
+         "key": "se-admin",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 15,
+         "file": "data/109.json",
+         "key": "se-env",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築營造與估價",
+         "page": 20,
+         "file": "data/109.json",
+         "key": "se-build",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "營建法規與實務",
+         "page": 27,
+         "file": "data/109.json",
+         "key": "se-prac",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u2",
+       "name": "公務人員普考",
+       "subjects": [
+        {
+         "name": "營建法規概要",
+         "page": 33,
+         "file": "data/109.json",
+         "key": "pu-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "施工與估價概要",
+         "page": 36,
+         "file": "data/109.json",
+         "key": "pu-cons",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築圖學概要",
+         "page": 40,
+         "file": "data/109.json",
+         "key": "pu-draw",
+         "mode": "review",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "工程力學概要",
+         "page": 43,
+         "file": "data/109.json",
+         "key": "pu-mech",
+         "mode": "review",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u3",
+       "name": "建築師專技高考",
+       "subjects": [
+        {
+         "name": "營建法規與實務",
+         "page": 49,
+         "file": "data/109.json",
+         "key": "ar-law",
+         "mode": "mcq",
+         "count": 80,
+         "status": "ready"
+        },
+        {
+         "name": "建築結構",
+         "page": 102,
+         "file": "data/109.json",
+         "key": "ar-struct",
+         "mode": "mixed",
+         "count": 42,
+         "status": "ready"
+        },
+        {
+         "name": "建築構造與施工",
+         "page": 120,
+         "file": "data/109.json",
+         "key": "ar-cons",
+         "mode": "mcq",
+         "count": 80,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 141,
+         "file": "data/109.json",
+         "key": "ar-env",
+         "mode": "mixed",
+         "count": 42,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u4",
+       "name": "地方特考三等",
+       "subjects": [
+        {
+         "name": "營建法規",
+         "page": 173,
+         "file": "data/109.json",
+         "key": "lo3-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築營造與估價",
+         "page": 178,
+         "file": "data/109.json",
+         "key": "lo3-build",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 183,
+         "file": "data/109.json",
+         "key": "lo3-env",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建管行政",
+         "page": 186,
+         "file": "data/109.json",
+         "key": "lo3-admin",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築結構系統",
+         "page": 189,
+         "file": "data/109.json",
+         "key": "lo3-struct",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "營建法規與實務",
+         "page": 194,
+         "file": "data/109.json",
+         "key": "lo3-prac",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u5",
+       "name": "地方特考四等",
+       "subjects": [
+        {
+         "name": "營建法規概要",
+         "page": 201,
+         "file": "data/109.json",
+         "key": "lo4-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "施工與估價概要",
+         "page": 205,
+         "file": "data/109.json",
+         "key": "lo4-cons",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築圖學概要",
+         "page": 209,
+         "file": "data/109.json",
+         "key": "lo4-draw",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "工程力學概要",
+         "page": 215,
+         "file": "data/109.json",
+         "key": "lo4-mech",
+         "mode": "review",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u6",
+       "name": "鐵路特考高員級",
+       "subjects": [
+        {
+         "name": "建築結構系統",
+         "page": 223,
+         "file": "data/109.json",
+         "key": "rh-struct",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "營建法規",
+         "page": 227,
+         "file": "data/109.json",
+         "key": "rh-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建管行政",
+         "page": 230,
+         "file": "data/109.json",
+         "key": "rh-admin",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 233,
+         "file": "data/109.json",
+         "key": "rh-env",
+         "mode": "essay",
+         "count": 5,
+         "status": "ready"
+        },
+        {
+         "name": "建築營造與估價",
+         "page": 239,
+         "file": "data/109.json",
+         "key": "rh-build",
+         "mode": "essay",
+         "count": 5,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u7",
+       "name": "鐵路特考員級",
+       "subjects": [
+        {
+         "name": "工程力學概要",
+         "page": 249,
+         "file": "data/109.json",
+         "key": "rj-mech",
+         "mode": "review",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "施工與估價概要",
+         "page": 254,
+         "file": "data/109.json",
+         "key": "rj-cons",
+         "mode": "essay",
+         "count": 5,
+         "status": "ready"
+        },
+        {
+         "name": "建築圖學概要",
+         "page": 258,
+         "file": "data/109.json",
+         "key": "rj-draw",
+         "mode": "review",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "營建法規概要",
+         "page": 262,
+         "file": "data/109.json",
+         "key": "rj-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "roc": 110,
+     "label": "110 年",
+     "status": "ready",
+     "units": [
+      {
+       "id": "u1",
+       "name": "公務人員高考三級",
+       "subjects": [
+        {
+         "name": "建築結構系統",
+         "page": 3,
+         "file": "data/110.json",
+         "key": "se-struct",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "營建法規",
+         "page": 9,
+         "file": "data/110.json",
+         "key": "se-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建管行政",
+         "page": 13,
+         "file": "data/110.json",
+         "key": "se-admin",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 16,
+         "file": "data/110.json",
+         "key": "se-env",
+         "mode": "mixed",
+         "count": 5,
+         "status": "ready"
+        },
+        {
+         "name": "建築營造與估價",
+         "page": 23,
+         "file": "data/110.json",
+         "key": "se-build",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "營建法規與實務",
+         "page": 29,
+         "file": "data/110.json",
+         "key": "se-prac",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u2",
+       "name": "公務人員普考",
+       "subjects": [
+        {
+         "name": "營建法規概要",
+         "page": 37,
+         "file": "data/110.json",
+         "key": "pu-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "施工與估價概要",
+         "page": 39,
+         "file": "data/110.json",
+         "key": "pu-cons",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築圖學概要",
+         "page": 45,
+         "file": "data/110.json",
+         "key": "pu-draw",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "工程力學概要",
+         "page": 50,
+         "file": "data/110.json",
+         "key": "pu-mech",
+         "mode": "review",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u3",
+       "name": "建築師專技高考",
+       "subjects": [
+        {
+         "name": "營建法規與實務",
+         "page": 57,
+         "file": "data/110.json",
+         "key": "ar-law",
+         "mode": "mcq",
+         "count": 80,
+         "status": "ready"
+        },
+        {
+         "name": "建築結構",
+         "page": 115,
+         "file": "data/110.json",
+         "key": "ar-struct",
+         "mode": "mixed",
+         "count": 42,
+         "status": "ready"
+        },
+        {
+         "name": "建築構造與施工",
+         "page": 132,
+         "file": "data/110.json",
+         "key": "ar-cons",
+         "mode": "mcq",
+         "count": 80,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 152,
+         "file": "data/110.json",
+         "key": "ar-env",
+         "mode": "mixed",
+         "count": 42,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u4",
+       "name": "地方特考三等",
+       "subjects": [
+        {
+         "name": "營建法規",
+         "page": 183,
+         "file": "data/110.json",
+         "key": "lo3-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築營造與估價",
+         "page": 186,
+         "file": "data/110.json",
+         "key": "lo3-build",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 189,
+         "file": "data/110.json",
+         "key": "lo3-env",
+         "mode": "essay",
+         "count": 5,
+         "status": "ready"
+        },
+        {
+         "name": "建管行政",
+         "page": 203,
+         "file": "data/110.json",
+         "key": "lo3-admin",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築結構系統",
+         "page": 208,
+         "file": "data/110.json",
+         "key": "lo3-struct",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u5",
+       "name": "地方特考四等",
+       "subjects": [
+        {
+         "name": "營建法規概要",
+         "page": 217,
+         "file": "data/110.json",
+         "key": "lo4-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "施工與估價概要",
+         "page": 220,
+         "file": "data/110.json",
+         "key": "lo4-cons",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築圖學概要",
+         "page": 224,
+         "file": "data/110.json",
+         "key": "lo4-draw",
+         "mode": "review",
+         "count": 1,
+         "status": "ready"
+        },
+        {
+         "name": "工程力學概要",
+         "page": 227,
+         "file": "data/110.json",
+         "key": "lo4-mech",
+         "mode": "review",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "roc": 111,
+     "label": "111 年",
+     "status": "ready",
+     "units": [
+      {
+       "id": "u1",
+       "name": "公務人員高考三級",
+       "subjects": [
+        {
+         "name": "建築結構系統",
+         "page": 3,
+         "file": "data/111.json",
+         "key": "se-struct",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "營建法規",
+         "page": 9,
+         "file": "data/111.json",
+         "key": "se-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建管行政",
+         "page": 13,
+         "file": "data/111.json",
+         "key": "se-admin",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 17,
+         "file": "data/111.json",
+         "key": "se-env",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築營造與估價",
+         "page": 24,
+         "file": "data/111.json",
+         "key": "se-build",
+         "mode": "review",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "營建法規與實務",
+         "page": 32,
+         "file": "data/111.json",
+         "key": "se-prac",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u2",
+       "name": "公務人員普考",
+       "subjects": [
+        {
+         "name": "營建法規概要",
+         "page": 39,
+         "file": "data/111.json",
+         "key": "pu-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "施工與估價概要",
+         "page": 45,
+         "file": "data/111.json",
+         "key": "pu-cons",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築圖學概要",
+         "page": 50,
+         "file": "data/111.json",
+         "key": "pu-draw",
+         "mode": "review",
+         "count": 1,
+         "status": "ready"
+        },
+        {
+         "name": "工程力學概要",
+         "page": 51,
+         "file": "data/111.json",
+         "key": "pu-mech",
+         "mode": "review",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u3",
+       "name": "建築師專技高考",
+       "subjects": [
+        {
+         "name": "營建法規與實務",
+         "page": 59,
+         "file": "data/111.json",
+         "key": "ar-law",
+         "mode": "mcq",
+         "count": 80,
+         "status": "ready"
+        },
+        {
+         "name": "建築結構",
+         "page": 97,
+         "file": "data/111.json",
+         "key": "ar-struct",
+         "mode": "mixed",
+         "count": 43,
+         "status": "ready"
+        },
+        {
+         "name": "建築構造與施工",
+         "page": 115,
+         "file": "data/111.json",
+         "key": "ar-cons",
+         "mode": "mcq",
+         "count": 80,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 136,
+         "file": "data/111.json",
+         "key": "ar-env",
+         "mode": "mixed",
+         "count": 42,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u4",
+       "name": "地方特考三等",
+       "subjects": [
+        {
+         "name": "營建法規",
+         "page": 157,
+         "file": "data/111.json",
+         "key": "lo3-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築營造與估價",
+         "page": 161,
+         "file": "data/111.json",
+         "key": "lo3-build",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 166,
+         "file": "data/111.json",
+         "key": "lo3-env",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建管行政",
+         "page": 176,
+         "file": "data/111.json",
+         "key": "lo3-admin",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築結構系統",
+         "page": 180,
+         "file": "data/111.json",
+         "key": "lo3-struct",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "營建法規與實務",
+         "page": 187,
+         "file": "data/111.json",
+         "key": "lo3-prac",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u5",
+       "name": "地方特考四等",
+       "subjects": [
+        {
+         "name": "營建法規概要",
+         "page": 195,
+         "file": "data/111.json",
+         "key": "lo4-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "施工與估價概要",
+         "page": 197,
+         "file": "data/111.json",
+         "key": "lo4-cons",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築圖學概要",
+         "page": 201,
+         "file": "data/111.json",
+         "key": "lo4-draw",
+         "mode": "mixed",
+         "count": 2,
+         "status": "ready"
+        },
+        {
+         "name": "工程力學概要",
+         "page": 204,
+         "file": "data/111.json",
+         "key": "lo4-mech",
+         "mode": "review",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "roc": 112,
+     "label": "112 年",
+     "status": "ready",
+     "units": [
+      {
+       "id": "u1",
+       "name": "公務人員高考三級",
+       "subjects": [
+        {
+         "name": "建築結構系統",
+         "page": 3,
+         "file": "data/112.json",
+         "key": "se-struct",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "營建法規",
+         "page": 12,
+         "file": "data/112.json",
+         "key": "se-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建管行政",
+         "page": 17,
+         "file": "data/112.json",
+         "key": "se-admin",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 21,
+         "file": "data/112.json",
+         "key": "se-env",
+         "mode": "essay",
+         "count": 5,
+         "status": "ready"
+        },
+        {
+         "name": "建築營造與估價",
+         "page": 28,
+         "file": "data/112.json",
+         "key": "se-build",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建管行政（公職）",
+         "page": 34,
+         "file": "data/112.json",
+         "key": "se-admin-pa",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "營建法規與實務（公職）",
+         "page": 39,
+         "file": "data/112.json",
+         "key": "se-prac-pa",
+         "mode": "essay",
+         "count": 5,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u2",
+       "name": "公務人員普考",
+       "subjects": [
+        {
+         "name": "營建法規概要",
+         "page": 47,
+         "file": "data/112.json",
+         "key": "pu-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "施工與估價概要",
+         "page": 51,
+         "file": "data/112.json",
+         "key": "pu-cons",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築圖學概要",
+         "page": 56,
+         "file": "data/112.json",
+         "key": "pu-draw",
+         "mode": "review",
+         "count": 3,
+         "status": "ready"
+        },
+        {
+         "name": "工程力學概要",
+         "page": 59,
+         "file": "data/112.json",
+         "key": "pu-mech",
+         "mode": "review",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u3",
+       "name": "建築師專技高考",
+       "subjects": [
+        {
+         "name": "營建法規與實務",
+         "page": 65,
+         "file": "data/112.json",
+         "key": "ar-law",
+         "mode": "mcq",
+         "count": 80,
+         "status": "ready"
+        },
+        {
+         "name": "建築結構",
+         "page": 100,
+         "file": "data/112.json",
+         "key": "ar-struct",
+         "mode": "mixed",
+         "count": 43,
+         "status": "ready"
+        },
+        {
+         "name": "建築構造與施工",
+         "page": 121,
+         "file": "data/112.json",
+         "key": "ar-cons",
+         "mode": "mcq",
+         "count": 80,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 157,
+         "file": "data/112.json",
+         "key": "ar-env",
+         "mode": "mixed",
+         "count": 43,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u4",
+       "name": "地方特考三等",
+       "subjects": [
+        {
+         "name": "營建法規",
+         "page": 183,
+         "file": "data/112.json",
+         "key": "lo3-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築營造與估價",
+         "page": 187,
+         "file": "data/112.json",
+         "key": "lo3-build",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 192,
+         "file": "data/112.json",
+         "key": "lo3-env",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建管行政",
+         "page": 198,
+         "file": "data/112.json",
+         "key": "lo3-admin",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築結構系統",
+         "page": 201,
+         "file": "data/112.json",
+         "key": "lo3-struct",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u5",
+       "name": "地方特考四等",
+       "subjects": [
+        {
+         "name": "營建法規概要",
+         "page": 209,
+         "file": "data/112.json",
+         "key": "lo4-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "施工與估價概要",
+         "page": 212,
+         "file": "data/112.json",
+         "key": "lo4-cons",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築圖學概要",
+         "page": 218,
+         "file": "data/112.json",
+         "key": "lo4-draw",
+         "mode": "review",
+         "count": 3,
+         "status": "ready"
+        },
+        {
+         "name": "工程力學概要",
+         "page": 222,
+         "file": "data/112.json",
+         "key": "lo4-mech",
+         "mode": "review",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u6",
+       "name": "鐵路特考員級",
+       "subjects": [
+        {
+         "name": "工程力學概要",
+         "page": 229,
+         "file": "data/112.json",
+         "key": "rj-mech",
+         "mode": "review",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "施工與估價概要",
+         "page": 234,
+         "file": "data/112.json",
+         "key": "rj-cons",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築圖學概要",
+         "page": 238,
+         "file": "data/112.json",
+         "key": "rj-draw",
+         "mode": "review",
+         "count": 1,
+         "status": "ready"
+        },
+        {
+         "name": "營建法規概要",
+         "page": 240,
+         "file": "data/112.json",
+         "key": "rj-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "roc": 113,
+     "label": "113 年",
+     "status": "ready",
+     "units": [
+      {
+       "id": "u1",
+       "name": "公務人員高考三級",
+       "subjects": [
+        {
+         "name": "建管行政與法規",
+         "page": 3,
+         "file": "data/113.json",
+         "key": "se-admin-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築營造與結構系統",
+         "page": 6,
+         "file": "data/113.json",
+         "key": "se-cons-struct",
+         "mode": "mixed",
+         "count": 5,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 12,
+         "file": "data/113.json",
+         "key": "se-env",
+         "mode": "mixed",
+         "count": 5,
+         "status": "ready"
+        },
+        {
+         "name": "建管行政（公職）",
+         "page": 22,
+         "file": "data/113.json",
+         "key": "se-admin-pa",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "行政法、營建法規與實務（公職）",
+         "page": 26,
+         "file": "data/113.json",
+         "key": "se-prac-pa",
+         "mode": "essay",
+         "count": 5,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u2",
+       "name": "公務人員普考",
+       "subjects": [
+        {
+         "name": "營建法規概要",
+         "page": 35,
+         "file": "data/113.json",
+         "key": "pu-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "施工與估價概要",
+         "page": 41,
+         "file": "data/113.json",
+         "key": "pu-cons",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築圖學概要",
+         "page": 45,
+         "file": "data/113.json",
+         "key": "pu-draw",
+         "mode": "review",
+         "count": 1,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u3",
+       "name": "建築師專技高考",
+       "subjects": [
+        {
+         "name": "營建法規與實務",
+         "page": 49,
+         "file": "data/113.json",
+         "key": "ar-law",
+         "mode": "mcq",
+         "count": 80,
+         "status": "ready"
+        },
+        {
+         "name": "建築結構",
+         "page": 85,
+         "file": "data/113.json",
+         "key": "ar-struct",
+         "mode": "mixed",
+         "count": 42,
+         "status": "ready"
+        },
+        {
+         "name": "建築構造與施工",
+         "page": 102,
+         "file": "data/113.json",
+         "key": "ar-cons",
+         "mode": "mcq",
+         "count": 80,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 132,
+         "file": "data/113.json",
+         "key": "ar-env",
+         "mode": "mixed",
+         "count": 43,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u4",
+       "name": "地方特考三等",
+       "subjects": [
+        {
+         "name": "建管行政與法規",
+         "page": 161,
+         "file": "data/113.json",
+         "key": "lo3-admin-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築營造與結構系統",
+         "page": 164,
+         "file": "data/113.json",
+         "key": "lo3-cons-struct",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築環境控制",
+         "page": 170,
+         "file": "data/113.json",
+         "key": "lo3-env",
+         "mode": "mixed",
+         "count": 5,
+         "status": "ready"
+        },
+        {
+         "name": "建管行政（公職）",
+         "page": 182,
+         "file": "data/113.json",
+         "key": "lo3-admin-pa",
+         "mode": "mixed",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "行政法、營建法規與實務（公職）",
+         "page": 185,
+         "file": "data/113.json",
+         "key": "lo3-prac-pa",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        }
+       ]
+      },
+      {
+       "id": "u5",
+       "name": "地方特考四等",
+       "subjects": [
+        {
+         "name": "營建法規概要",
+         "page": 191,
+         "file": "data/113.json",
+         "key": "lo4-law",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "施工與估價概要",
+         "page": 194,
+         "file": "data/113.json",
+         "key": "lo4-cons",
+         "mode": "essay",
+         "count": 4,
+         "status": "ready"
+        },
+        {
+         "name": "建築圖學概要",
+         "page": 197,
+         "file": "data/113.json",
+         "key": "lo4-draw",
+         "mode": "review",
+         "count": 2,
+         "status": "ready"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "by-subject",
+   "name": "依科目複習",
+   "desc": "單一科目跨年度題庫",
+   "subjects": [
+    {
+     "name": "營建法規概要（普考，104 至 115 年）",
+     "file": "moex_construction_law_bank_104-115.json",
+     "mode": "essay",
+     "count": 49,
+     "status": "ready",
+     "desc": "原有題庫，收錄 104 至 115 年十二個年度全數申論題，參考答案依現行法條撰寫"
+    }
+   ]
+  }
+ ]
+}

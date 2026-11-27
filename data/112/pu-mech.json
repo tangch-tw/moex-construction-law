@@ -1,0 +1,239 @@
+{
+ "meta": {
+  "year_roc": 112,
+  "unit": "u2",
+  "unit_name": "公務人員普考",
+  "subject": "工程力學概要",
+  "exam": "公務人員普通考試",
+  "category": "建築工程",
+  "mode": "review",
+  "scale": "0-10",
+  "question_count": 4,
+  "source": "試題取自考選部考畢試題查詢平臺（112 年公務人員普通考試建築工程類科）；參考題解由參與建築師編撰。",
+  "answer_note": "本科目為作圖或計算題型，採對照複習模式：學生於紙上作答後開啟參考解比對，再自行評分。參考解圖由參與建築師繪製提供。",
+  "credits": [
+   "陳俊安",
+   "陳雲專",
+   "李奇謀",
+   "李彥輝",
+   "曾大器",
+   "曾大妍",
+   "莊銘憲",
+   "黃詣迪",
+   "郭子文"
+  ],
+  "scoring_mode": "self-review",
+  "last_reviewed": "2026-11-27"
+ },
+ "questions": [
+  {
+   "id": "112-pu-mech-1",
+   "question_no": 1,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "下圖之結構，水平力 800 N 作用於 A 點，使得 AC 桿產生 1000 N 的壓力，則 AB 桿及 AC 桿之夾角 θ ＝？又 AB 桿的內力 F_AB ＝？（25 分）",
+   "question_image": "img/112-pu-mech-1-q.png",
+   "answer_image": "img/112-pu-mech-1-a.png",
+   "reference_answer": "取 A 節點為自由體，以 AC 桿方向為 x 軸（與水平夾 20 度），F_AC ＝ 1000 N（壓力）。\n（一）ΣF_x ＝ 0：800 × cos 20° ＋ F_AB × cos θ ＝ 1000\n　　　得 F_AB × cos θ ＝ 248.25 ……①\n　　　ΣF_y ＝ 0：800 × sin 20° ＝ F_AB × sin θ\n　　　得 F_AB × sin θ ＝ 273.62 ……②\n（二）②÷①：tan θ ＝ 273.62 ÷ 248.25 ＝ 1.102，故 θ ＝ 47.78°。\n（三）將 θ 代回①式：F_AB × cos 47.78° ＝ 248.25，故 F_AB ＝ 369.43 N。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學概要",
+    "節點平衡",
+    "桿件內力"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "以 AC 桿方向建立座標軸，分別列 x、y 方向平衡式，兩式相除消去 F_AB 即可求得 θ，再代回求 F_AB。",
+   "year_roc": 112,
+   "exam": "公務人員普通考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u2"
+  },
+  {
+   "id": "112-pu-mech-2",
+   "question_no": 2,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "有一重量為 w 之物體掛在 E 點，如下圖所示。下圖之系統是由五條不伸長之繩索所組成，若每條繩索之最大張力為 500 N，則此系統能支撐物體之最大重量 w_max 為多少？（25 分）",
+   "question_image": "img/112-pu-mech-2-q.png",
+   "answer_image": "img/112-pu-mech-2-a.png",
+   "reference_answer": "（一）E 節點（三力平衡，用拉密定理）：\n　　T_BE / sin 120° ＝ T_DE / sin 143.13° ＝ w / sin 96.87°\n　　T_BE ＝ (sin 120° / sin 96.87°) w ＝ 0.8723 w\n　　T_DE ＝ (sin 143.13° / sin 96.87°) w ＝ 0.6043 w\n（二）B 節點：\n　　T_AB / sin 83.13° ＝ T_BC / sin 126.87° ＝ T_BE / sin 150°\n　　T_AB ＝ (sin 83.13° / sin 150°) × 0.8723 w ＝ 1.7321 w（控制值）\n　　T_BC ＝ (sin 126.87° / sin 150°) × 0.8723 w ＝ 1.3957 w\n（三）各繩索中以 T_AB 最大，故由其控制：\n　　當 T_AB ＝ 500 N，1.7321 w ＝ 500，得 w ＝ 288.67 N。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學概要",
+    "繩索系統",
+    "拉密定理"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "先在 E 節點以拉密定理把 T_BE、T_DE 用 w 表示，再到 B 節點把 T_AB、T_BC 用 T_BE 表示；比較四條繩索係數，最大者先達到 500 N，由它控制 w_max。",
+   "year_roc": 112,
+   "exam": "公務人員普通考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u2"
+  },
+  {
+   "id": "112-pu-mech-3",
+   "question_no": 3,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "下圖之結構，均質桿件 AB 是剛體，長 L ＝ 3 m，重 w ＝ 8 kN；電纜（cable）AC 的截面積 A ＝ 10 mm²，楊氏模數 E ＝ 120 GPa，柏松比（Poisson's ratio）v ＝ 0.3。試求平衡時電纜 AC 之伸長量 δ_AC 及其側向應變（Lateral strain）ε'_AC。（25 分）",
+   "question_image": "img/112-pu-mech-3-q.png",
+   "answer_image": "img/112-pu-mech-3-a.png",
+   "reference_answer": "（一）對 O 點取力矩平衡：\n　　8 × (3 cos 40° / 2) ＝ (T_AC × cos 10°) × 3 sin 40°\n　　得 T_AC ＝ 4.841 kN。\n（二）電纜長度：L_AC × cos 10° ＝ 3 cos 40°，得 L_AC ＝ 2.334 m ＝ 2334 mm。\n　　δ_AC ＝ T_AC · L_AC / (E·A) ＝ (4.841×10³ × 2334) / (120×10³ × 10) ＝ 9.42 mm。\n（三）軸向應變 ε_AC ＝ 9.42 / 2334；\n　　側向應變 ε'_AC ＝ −v · ε_AC ＝ −0.3 × (9.42 / 2334) ＝ −0.00121。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學概要",
+    "軸向變形",
+    "柏松比"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "先取力矩平衡求電纜張力（注意自重作用於桿件中點，力臂為 3cos40°/2），再由幾何求電纜長度，代入 δ ＝ TL/EA，最後以柏松比換算側向應變（負值表示縮小）。",
+   "year_roc": 112,
+   "exam": "公務人員普通考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u2"
+  },
+  {
+   "id": "112-pu-mech-4",
+   "question_no": 4,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "圖 (a) 所示之簡支梁 AB，長 L ＝ 320 mm，承受 10 N/m 之自重，在梁中點之集中載重 P。梁 AB 是由三片相同材料之板粘接而成的，截面如圖 (b) 所示，截面對 z 軸之慣性矩 I ＝ 67,500 mm⁴。若粘接面之允許剪應力 τ_allow ＝ 0.3 MPa；梁之允許彎曲應力（bending stress）σ_allow ＝ 8 MPa。試求最大允許集中載重 P_allow 之大小。（25 分）",
+   "question_image": "img/112-pu-mech-4-q.png",
+   "answer_image": "img/112-pu-mech-4-a.png",
+   "reference_answer": "自重 w ＝ 10 N/m ＝ 0.01 N/mm，L ＝ 320 mm，支承反力各為 1.6 ＋ P/2（N）。\n最大彎矩發生於跨中：M_max ＝ wL²/8 ＋ PL/4 ＝ 0.01×320²/8 ＋ P×320/4 ＝ 128 ＋ 80P（N·mm）。\n（一）彎曲應力檢核：\n　　S ＝ (1/6) × 30 × 30² ＝ 4,500 mm³\n　　σ_max ＝ M_max / S ＝ (128 ＋ 80P) / 4,500 ≦ 8\n　　得 P ≦ 448.4 N。\n（二）膠結處剪應力檢核：\n　　V_max ＝ 1.6 ＋ P/2；Q ＝ 10 × 30 × 10 ＝ 3,000 mm³；b ＝ 30 mm；I ＝ 67,500 mm⁴\n　　τ ＝ VQ / (I·b) ＝ (1.6 ＋ P/2) × 3,000 / (67,500 × 30) ＝ (1.6 ＋ P/2) / 675 ≦ 0.3\n　　得 P ≦ 401.8 N。\n（三）綜合（一）（二）取小者，P_allow ＝ 401.8 N。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學概要",
+    "梁設計",
+    "彎曲應力",
+    "剪應力"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "兩項檢核各得一個 P 上限，取較小者；剪應力檢核的 Q 要取膠結面以上（或以下）那一片板對中性軸的面積矩。",
+   "year_roc": 112,
+   "exam": "公務人員普通考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u2"
+  }
+ ]
+}

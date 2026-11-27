@@ -1,0 +1,244 @@
+{
+ "meta": {
+  "year_roc": 110,
+  "unit": "u2",
+  "unit_name": "公務人員普考",
+  "subject": "工程力學概要",
+  "exam": "公務人員普通考試",
+  "category": "建築工程",
+  "mode": "review",
+  "scale": "0-10",
+  "question_count": 4,
+  "source": "試題取自考選部考畢試題查詢平臺（110 年公務人員普通考試建築工程類科）；參考題解由參與建築師編撰。",
+  "answer_note": "本科目為作圖或計算題型，採對照複習模式：學生於紙上作答後開啟參考解比對，再自行評分。參考解圖由參與建築師繪製提供。",
+  "credits": [
+   "陳俊安",
+   "陳雲專",
+   "曾大器",
+   "曾大妍",
+   "李奇謀",
+   "李彥輝",
+   "莊銘憲",
+   "劉啟台",
+   "黃詣迪",
+   "郭子文",
+   "張哲瑜"
+  ],
+  "scoring_mode": "self-review",
+  "last_reviewed": "2026-11-27"
+ },
+ "questions": [
+  {
+   "id": "110-pu-mech-1",
+   "question_no": 1,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "圖示之桁架結構，各桿件之斷面積均為 2000 mm²。試求 AE、AF 及 EG 桿件之內力。（25 分）",
+   "question_image": "img/110-pu-mech-1-q.png",
+   "answer_image": "img/110-pu-mech-1-a.png",
+   "reference_answer": "（一）以截面法求 AF 與 EG 桿內力\n採用參考解圖所示的桿件編號，考慮 @ 切面左半部可得：\nΣM_E ＝ 40(3) − (4S₂／5)(3) ＝ 0\nΣM_F ＝ 40(7) ＋ 70(4) ＋ (S₄／√2)(4) ＝ 0\n解得 S₂ ＝ S_AF ＝ 50 kN（拉力）；S₄ ＝ S_EG ＝ −140√2 kN（壓力）。\n\n（二）以節點法求 AE 桿內力\n參考解圖，由節點 A 可得：\nS₆ ＝ (4√2／5) S₂ ＝ 40√2 kN（拉力）\nS₁ ＝ S_AE ＝ −S₆／√2 − 3S₂／5 ＝ −70 kN（壓力）\n\n（三）結果彙整\nS_AF ＝ 50 kN（拉力）\nS_EG ＝ −140√2 kN ≒ −197.99 kN（壓力）\nS_AE ＝ −70 kN（壓力）\n本題僅求內力，斷面積 2000 mm² 之條件於求應力時方需使用。",
+   "legal_source": "靜力學；桁架內力分析",
+   "law_tags": [
+    "工程力學概要",
+    "桁架",
+    "截面法",
+    "節點法"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "先以截面法切開 AB、AF、EG 三桿，分別對 E 點與 F 點取彎矩平衡；AE 桿再由節點 A 之力平衡求得。",
+   "year_roc": 110,
+   "exam": "公務人員普通考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u2"
+  },
+  {
+   "id": "110-pu-mech-2",
+   "question_no": 2,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "圖示 ACG 為剛性桿，由 A 點鉸接與兩水平鋼纜 BC 及 FG 支撐。鋼纜的斷面積為 50 mm²，彈性模數為 200 GPa。若 G 點受 300 kN 垂直載重作用，試求 G 點之垂直位移。（25 分）",
+   "question_image": "img/110-pu-mech-2-q.png",
+   "answer_image": "img/110-pu-mech-2-a.png",
+   "reference_answer": "（一）變形諧和條件\n設 ACG 桿旋轉 θ 角，如參考解圖所示，則兩鋼纜的長度變化各為：\nδ₁ ＝ 3√2 θ ／ √2 ＝ 3θ　；　δ₂ ＝ (3√2／2) θ ／ √2 ＝ 3θ／2\n因此，兩鋼纜的內力為：\nS₁ ＝ (AE／3) δ₁ ＝ AEθ　；　S₂ ＝ (AE／(3／2)) δ₂ ＝ AEθ\n\n（二）力平衡與位移計算\n考慮對 A 點的隅矩平衡可得：\nΣM_A ＝ S₁(3) ＋ S₂(3／2) − 300(3) ＝ 0\n由上式解得 θ ＝ 200 ／ AE。\n再由上圖得 G 點垂直位移 Δ_Gv 為：\nΔ_Gv ＝ 3θ ＝ 600 ／ [(50 × 10⁻⁶)(200 × 10⁶)] ＝ 0.06 m（↓）\n\n（三）結果\nG 點之垂直位移為 0.06 m，方向向下。",
+   "legal_source": "材料力學；軸向變形與變形諧和",
+   "law_tags": [
+    "工程力學概要",
+    "剛性桿",
+    "鋼纜",
+    "變形諧和"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "先設剛性桿繞 A 旋轉 θ，寫出兩鋼纜之伸長量與內力關係，再以對 A 之彎矩平衡解 θ。",
+   "year_roc": 110,
+   "exam": "公務人員普通考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u2"
+  },
+  {
+   "id": "110-pu-mech-3",
+   "question_no": 3,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "圖示 AD 梁受外力 P ＝ Q ＝ 500 N 作用。試求點 A、C 間的跨距 a，使得 AD 梁中彎矩的絕對值盡可能小。（25 分）",
+   "question_image": "img/110-pu-mech-3-q.png",
+   "answer_image": "img/110-pu-mech-3-a.png",
+   "reference_answer": "（一）支承反力\n如參考解圖所示，其中 A 點支承力 R_A 為：\nR_A ＝ [P(a − 1) − Q(2 − a)] ／ a ＝ 500(2a − 3) ／ a\n\n（二）極值彎矩位置與大小\n參上圖所示的彎矩示意圖，彎矩之極值出現在 B 點或 C 點，兩點彎矩之大小（絕對值）分別表示為：\nM_B ＝ R_A(1) ＝ 500(2a − 3) ／ a\nM_C ＝ Q(2 − a) ＝ 500(2 − a)\n\n（三）最佳跨距\n欲使樑中彎矩之絕對值盡可能小，則應使 M_B ＝ M_C，亦即有：\n(2a − 3) ／ a ＝ 2 − a\n由上式可解得 a ＝ √3 m ≒ 1.732 m。",
+   "legal_source": "靜力學；梁之彎矩分析",
+   "law_tags": [
+    "工程力學概要",
+    "梁",
+    "彎矩",
+    "最佳化"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "先以 a 表示 A 點反力，再寫出 B、C 兩點彎矩，令兩者絕對值相等求 a。",
+   "year_roc": 110,
+   "exam": "公務人員普通考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u2"
+  },
+  {
+   "id": "110-pu-mech-4",
+   "question_no": 4,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "若有材料、長度與重量均相同的三支直梁，其橫斷面分別為（一）正方形（二）圓形（三）深度為其寬度兩倍的矩形。考慮這三個斷面受相同彎矩作用下，試求三者之最大彎曲應力比。（25 分）",
+   "question_image": "img/110-pu-mech-4-q.png",
+   "answer_image": "img/110-pu-mech-4-a.png",
+   "reference_answer": "（一）斷面積相等條件\n依題意，三桿件的斷面積應相同，亦即：\na² ＝ π(d／2)² ＝ 2b²\n由上式可得：d ＝ 2a／√π　；　b ＝ a／√2　……①\n\n（二）承受相同彎矩 M 作用時，三者之最大彎曲應力分別為\nσ₁ ＝ M(a／2) ／ (a⁴／12) ＝ 6M ／ a³\nσ₂ ＝ M(d／2) ／ [π(d／2)⁴／4] ＝ 32M ／ (πd³)\nσ₃ ＝ Mb ／ [b(2b)³／12] ＝ 3M ／ (2b³)\n\n（三）應力比\n所以，引用①式可得三者之比值為：\nσ₁ : σ₂ : σ₃ ＝ 6／a³ : 32／(πd³) : 3／(2b³) ＝ 6 : 4√π : 3√2\n換算近似值約為 6 : 7.09 : 4.24，可知圓形斷面之最大彎曲應力最大，深度為寬度兩倍之矩形斷面最小，即在同樣用料下矩形斷面抗彎效率最佳。",
+   "legal_source": "材料力學；彎曲應力公式",
+   "law_tags": [
+    "工程力學概要",
+    "彎曲應力",
+    "斷面模數",
+    "斷面比較"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "先由斷面積相等導出 d 與 b 對 a 之關係，再分別代入 σ ＝ Mc／I 求三者應力。",
+   "year_roc": 110,
+   "exam": "公務人員普通考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u2"
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "meta": {
+  "year_roc": 112,
+  "unit": "u6",
+  "unit_name": "鐵路特考員級",
+  "subject": "工程力學概要",
+  "exam": "特種考試交通事業鐵路人員考試",
+  "category": "建築工程",
+  "mode": "review",
+  "scale": "0-10",
+  "question_count": 4,
+  "source": "試題取自考選部考畢試題查詢平臺（112 年特種考試交通事業鐵路人員考試建築工程類科）；參考題解由參與建築師編撰。",
+  "answer_note": "本科目為作圖或計算題型，採對照複習模式：學生於紙上作答後開啟參考解比對，再自行評分。參考解圖由參與建築師繪製提供。",
+  "credits": [
+   "陳俊安",
+   "陳雲專",
+   "李奇謀",
+   "李彥輝",
+   "曾大器",
+   "曾大妍",
+   "莊銘憲",
+   "黃詣迪",
+   "郭子文"
+  ],
+  "scoring_mode": "self-review",
+  "last_reviewed": "2026-11-27"
+ },
+ "questions": [
+  {
+   "id": "112-rj-mech-1",
+   "question_no": 1,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "下圖之梁受到三集中力之平面力系作用，將此平面力系化為在 B 點之等效合力（equivalent force）F_R 及力矩 M_B，求 F_R 及 M_B 之大小及方向。（25 分）",
+   "question_image": "img/112-rj-mech-1-q.png",
+   "answer_image": "img/112-rj-mech-1-a.png",
+   "reference_answer": "（一）F_R 大小與方向 θ：\n1. 垂直分量：6 ＋ 6cos30° ＋ 8 ＝ 19.2 kN\n2. 水平分量：8 − 6sin30° ＝ 5 kN\n3. F_R ＝ √(19.2² ＋ 5²) ＝ 19.84 kN\n4. tanθ ＝ 19.2 / 5，故 θ ＝ 75.4°\n（二）力矩 M_B：\nM ＝ 6×6 ＋ (6cos30°)×2 ＝ 46.39 kN-m（逆時針）",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學概要",
+    "平面力系",
+    "等效合力"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "先把 10 kN 斜力依 3-4-5 比例、6 kN 依 30 度分解成水平與垂直分量，分別加總求合力大小與方向角，再對 B 點取各力的力矩代數和。",
+   "year_roc": 112,
+   "exam": "特種考試交通事業鐵路人員考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u6"
+  },
+  {
+   "id": "112-rj-mech-2",
+   "question_no": 2,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "下圖之桁架 ABCD 用來懸吊重為 80 kg 之圓柱。繩索跨過半徑為 100 mm 之無摩擦滑輪 B 及滑輪 C 將圓柱懸吊起來。略去桁架、繩索及滑輪的重量，求 A 點及 D 點水平及垂直反力：Ax, Ay, Dx, Dy。（25 分）",
+   "question_image": "img/112-rj-mech-2-q.png",
+   "answer_image": "img/112-rj-mech-2-a.png",
+   "reference_answer": "（一）ABC 自由體：ΣM_C ＝ 0，80g × 0.8 ＝ A_y × 1.6，得 A_y ＝ 40g ＝ 392.4 N。\n（二）整體平衡：\n1. 垂直力平衡：A_y ＋ D_y ＝ 80g，代入 A_y ＝ 40g，得 D_y ＝ 40g ＝ 392.4 N。\n2. ΣM_D ＝ 0：A_x × 1.2 ＝ 80g × 1.7，得 A_x ≒ 113.3g ≒ 1111 N。\n3. ΣF_x ＝ 0：A_x ＝ D_x，故 D_x ＝ 1111 N。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學概要",
+    "桁架",
+    "滑輪",
+    "支承反力"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "無摩擦滑輪兩側繩索張力相等，皆為 80g；先取 ABC 水平桿自由體對 C 取力矩求 A_y，再以整體平衡求 D_y、A_x、D_x，注意圓柱懸吊點距 D 的水平距離為 1.7 m。",
+   "year_roc": 112,
+   "exam": "特種考試交通事業鐵路人員考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u6"
+  },
+  {
+   "id": "112-rj-mech-3",
+   "question_no": 3,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "下圖之梁 ABCD 受到分布載重作用：\n（一）求最大彎矩 M_max 及其位置。（15 分）\n（二）若 (V_B)右 為緊鄰 B 點右邊的剪力；(V_C)左 為緊鄰 C 點左邊的剪力，求 (V_C)左 − (V_B)右 之值。（5 分）\n（三）在 E 點（距 A 點 1 m），剪力圖上的斜率 ＝？彎矩圖上的斜率 ＝？（5 分）",
+   "question_image": "img/112-rj-mech-3-q.png",
+   "answer_image": "img/112-rj-mech-3-a.png",
+   "reference_answer": "（一）最大彎矩 M_max 的大小與位置：\n1. 支承反力：ΣM_C ＝ 0，R_B × 2.4 ＝ (1/2 × 3.6 × 8000) × 0.6，得 R_B ＝ 3600 N（↑）；ΣF_y ＝ 0，R_B ＋ R_C ＝ 1/2 × 8000 × 3.6，得 R_C ＝ 10800 N（↑）。\n2. 設 M_max 發生在距離 A 點 x 處（該處斷面剪力為 0）：\n（1）1/2 × (8000/3.6 · x) × x ＝ R_B ＝ 3600，得 x ＝ 1.8 m。\n（2）ΣM_A ＝ 0：M_max ＋ R_B × 0.6 ＝ [1/2 × (8000/3.6 · x) × x] × (2x/3)\n　　M_max ＋ 3600 × 0.6 ＝ (8000/10.8) × 1.8³，得 M_max ＝ 2160 N-m。\n（二）由剪力彎矩圖可得知：(V_C)左 ＝ 6400 N、(V_B)右 ＝ 3200 N，故 (V_C)左 − (V_B)右 ＝ 6400 − 3200 ＝ 3200 N。\n（三）E 點的剪力圖斜率與彎矩圖斜率：\n1. 剪力圖斜率 t_V 大小 ＝ 該處均佈負載大小 ＝ 8000/3.6 ＝ 2222.2（為負斜率）。\n2. 彎矩圖斜率 t_m 大小 ＝ 該處剪力值大小：取 E 點左側自由體，ΣF_y ＝ 0，V_E ＋ 1/2 × (8000/3.6 × 1) × 1 ＝ R_B ＝ 3600，得 V_E ＝ 2488.9（為正斜率）。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學概要",
+    "三角形分布載重",
+    "最大彎矩",
+    "剪力彎矩圖斜率"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "三角形分布載重在距 A 點 x 處的強度為 (8000/3.6)x，其合力為 1/2·(8000/3.6)x·x，作用點在距 A 點 2x/3 處；最大彎矩發生在剪力為零的斷面。",
+   "year_roc": 112,
+   "exam": "特種考試交通事業鐵路人員考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u6"
+  },
+  {
+   "id": "112-rj-mech-4",
+   "question_no": 4,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "長度 L ＝ 1 m 之 I 型截面簡支梁，承受均佈載重 q ＝ 40 N/m 之作用，如圖 (a) 及圖 (b) 所示。求在 A-A 截面上之最大剪應力 τ_max 大小，及 A-A 截面 B 點之水平剪應力 τ_B 大小。（25 分）\n（h ＝ 500 mm、h₁ ＝ 440 mm、t_w ＝ 30 mm、b ＝ 240 mm、a ＝ 80 mm）",
+   "question_image": "img/112-rj-mech-4-q.png",
+   "answer_image": "img/112-rj-mech-4-a.png",
+   "reference_answer": "（一）A-A 處斷面受到的剪力：兩端支承反力各為 20 N，A-A 截面距右端 L/4 ＝ 0.25 m，\n取右半自由體：V ＝ 20 − 40 × 0.25 ＝ 10 N。\n（二）斷面慣性矩：I ＝ (1/12) × 240 × 500³ − (1/12) × 210 × 440³ ＝ 1,009,280,000 mm⁴。\n（三）A-A 處斷面受到的最大剪應力 τ_max（中性軸處之剪應力）：\nQ ＝ (240 × 30)(220 ＋ 15) ＋ (220 × 30)(110) ＝ 2,418,000 mm³\nτ_max ＝ VQ / (I·b) ＝ (10 × 2,418,000) / (1,009,280,000 × 30) ＝ 0.000799 MPa ＝ 799 Pa。\n（四）A-A 處斷面 B 點的剪應力 τ_B：\nQ_B ＝ (80 × 30)(220 ＋ 15) ＝ 564,000 mm³\nτ_B ＝ V·Q_B / (I·b) ＝ (10 × 564,000) / (1,009,280,000 × 30) ＝ 0.000186 MPa ＝ 186 Pa。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學概要",
+    "I型斷面",
+    "剪應力",
+    "計算"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "I 形斷面慣性矩可用「整體外接矩形減去兩側空缺」計算；最大剪應力在中性軸，Q 要取中性軸以上（翼板加半腹板）之面積矩；B 點位於下翼板，Q_B 只取該點外側之翼板面積矩。",
+   "year_roc": 112,
+   "exam": "特種考試交通事業鐵路人員考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u6"
+  }
+ ]
+}

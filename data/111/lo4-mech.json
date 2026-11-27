@@ -1,0 +1,239 @@
+{
+ "meta": {
+  "year_roc": 111,
+  "unit": "u5",
+  "unit_name": "地方特考四等",
+  "subject": "工程力學概要",
+  "exam": "特種考試地方政府公務人員考試",
+  "category": "建築工程",
+  "mode": "review",
+  "scale": "0-10",
+  "question_count": 4,
+  "source": "試題取自考選部考畢試題查詢平臺（111 年特種考試地方政府公務人員考試建築工程類科）；參考題解由參與建築師編撰。",
+  "answer_note": "本科目為作圖或計算題型，採對照複習模式：學生於紙上作答後開啟參考解比對，再自行評分。參考解圖由參與建築師繪製提供。",
+  "credits": [
+   "陳俊安",
+   "陳雲專",
+   "李奇謀",
+   "李彥輝",
+   "曾大器",
+   "曾大妍",
+   "黃詣迪",
+   "郭子文"
+  ],
+  "scoring_mode": "self-review",
+  "last_reviewed": "2026-11-27"
+ },
+ "questions": [
+  {
+   "id": "111-lo4-mech-1",
+   "question_no": 1,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "如圖所示構件，a 點為滾支承，d 點為鉸支承。求 d 點鉸支承之水平與垂直方向的反力、a 點滾支承垂直方向反力，及梁桿件在 c 點的彎矩。（25 分）",
+   "question_image": "img/111-lo4-mech-1-q.png",
+   "answer_image": "img/111-lo4-mech-1-a.png",
+   "reference_answer": "（一）ΣF_x ＝ 0，H_d ＝ 6 kN（←）。\n（二）ΣM_d ＝ 0，7×3 ＝ R_a×5 ＋ 6×1，得 R_a ＝ 3 kN（↑）。\n（三）ΣF_y ＝ 0，R_a ＋ R_d ＝ 7 kN，得 R_d ＝ 4 kN（↑）。\n（四）切開 c 點，取出 cd 桿：ΣM_c ＝ 0，M_c ＋ 6×2 ＝ 6×3，得 M_c ＝ 6 kN-m。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學概要",
+    "靜力平衡",
+    "支承反力",
+    "彎矩"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "先以水平力平衡求 H_d，再對 d 點取力矩平衡求 R_a，接著以垂直力平衡求 R_d，最後切開 c 點取 cd 桿自由體求 M_c。",
+   "year_roc": 111,
+   "exam": "特種考試地方政府公務人員考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u5"
+  },
+  {
+   "id": "111-lo4-mech-2",
+   "question_no": 2,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "如圖所示梁桿件，a 點為鉸支承，b 點為滾支承。求 a 點、b 點支承之垂直方向反力，及繪製梁桿件剪力圖及彎矩圖。（25 分）",
+   "question_image": "img/111-lo4-mech-2-q.png",
+   "answer_image": "img/111-lo4-mech-2-a.png",
+   "reference_answer": "支承反力：對 b 點取力矩平衡，2 kN 集中載重位於距 a 點 3 m（距 b 點 3 m），3 kN/m 均布載重作用於 b 點右側 2 m 外伸段，合力 6 kN 作用於距 b 點 1 m 處。\nΣM_b ＝ 0：R_a×6 ＝ 2×3 − 6×1，得 R_a ＝ 0 kN。\nΣF_y ＝ 0：R_a ＋ R_b ＝ 2 ＋ 6 ＝ 8 kN，得 R_b ＝ 8 kN（↑）。\n剪力圖：a 點起 V ＝ 0；於集中載重處降為 −2 kN 並維持至 b 點；b 點支承反力使剪力跳升為 ＋6 kN，再沿外伸段均布載重線性遞減至自由端為 0。\n彎矩圖：a 至集中載重處 M ＝ 0；由集中載重處向 b 點線性遞減至 M_b ＝ −6 kN-m；外伸段為二次拋物線，自 −6 kN-m 回升至自由端 0。最大負彎矩發生於 b 點，為 6 kN-m。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學概要",
+    "剪力圖",
+    "彎矩圖",
+    "外伸梁"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "注意 b 點右側為外伸段，均布載重合力 6 kN 作用於距 b 點 1 m 處；求得反力後依載重分段繪剪力圖，再由剪力圖面積累積繪彎矩圖。",
+   "year_roc": 111,
+   "exam": "特種考試地方政府公務人員考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u5"
+  },
+  {
+   "id": "111-lo4-mech-3",
+   "question_no": 3,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "如圖所示 ab 鋼纜及 bc 鋼纜，在 b 點承受垂直載重 25 kN，求 ab 鋼纜及 bc 鋼纜的軸力。（25 分）",
+   "question_image": "img/111-lo4-mech-3-q.png",
+   "answer_image": null,
+   "reference_answer": "ab 鋼纜水平投影 0.9 m、垂直投影 1.2 m，斜長 1.5 m，方向餘弦為 3/5（水平）、4/5（垂直）；bc 鋼纜水平投影 1.6 m、垂直投影 1.2 m，斜長 2.0 m，方向餘弦為 4/5（水平）、3/5（垂直）。\n（一）ΣF_x ＝ 0：S_ab × 3/5 ＝ S_bc × 4/5 ……①\n（二）ΣF_y ＝ 0：S_ab × 4/5 ＋ S_bc × 3/5 ＝ 25 ……②\n（三）聯立①②，可得 S_ab ＝ 20 kN、S_bc ＝ 15 kN。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學概要",
+    "鋼纜",
+    "節點平衡"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "先由各段鋼纜的水平與垂直投影求出方向餘弦，再於 b 點分別列水平與垂直力平衡方程式並聯立求解。",
+   "year_roc": 111,
+   "exam": "特種考試地方政府公務人員考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u5"
+  },
+  {
+   "id": "111-lo4-mech-4",
+   "question_no": 4,
+   "points": 25,
+   "type": "申論題（作圖／計算）",
+   "mode": "review",
+   "question": "求下圖陰影工型斷面的面積 A 及慣性矩 I_x、I_y。（25 分）",
+   "question_image": "img/111-lo4-mech-4-q.png",
+   "answer_image": null,
+   "reference_answer": "（一）面積：A ＝ 200×20×2 ＋ 300×20 ＝ 14,000 mm²。\n（二）慣性矩 I_x：以整體外接矩形減去兩側空缺。\nI_x ＝ (1/12)×200×340³ − (1/12)×180×300³ ＝ 250,066,667 mm⁴。\n（三）慣性矩 I_y：上下翼板各自對 y 軸之慣性矩加上腹板之慣性矩。\nI_y ＝ (1/12)×20×200³×2 ＋ (1/12)×300×20³ ＝ 26,866,667 mm⁴。",
+   "legal_source": "",
+   "law_tags": [
+    "工程力學概要",
+    "斷面性質",
+    "慣性矩"
+   ],
+   "scoring_rubric": [
+    {
+     "band": "9-10",
+     "criterion": "圖面或計算結果與參考解一致，步驟完整、標註齊全。"
+    },
+    {
+     "band": "7-8",
+     "criterion": "方法正確，結果大致相符，少數標註或步驟遺漏。"
+    },
+    {
+     "band": "5-6",
+     "criterion": "觀念方向正確，惟步驟不全或結果有誤。"
+    },
+    {
+     "band": "3-4",
+     "criterion": "僅能完成部分作圖或列式，未得出結果。"
+    },
+    {
+     "band": "1-2",
+     "criterion": "僅寫出零星符號或片段。"
+    },
+    {
+     "band": "0",
+     "criterion": "空白或完全離題。"
+    }
+   ],
+   "answer_status": "drafted",
+   "graded": false,
+   "self_score": true,
+   "hint": "I_x 可用「整體外接矩形扣除兩側凹口」的減法，I_y 則將上下翼板與腹板分別計算後相加；注意兩者形心軸均通過斷面對稱中心，無須平行軸定理修正。",
+   "year_roc": 111,
+   "exam": "特種考試地方政府公務人員考試",
+   "category": "建築工程",
+   "subject": "工程力學概要",
+   "unit": "u5"
+  }
+ ]
+}
