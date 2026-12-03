@@ -129,8 +129,20 @@ data/catalog.json       目錄索引（由 gen_catalog.py 產生）
 data/109/*.json         109 年各科題庫
 data/110/*.json         110 年各科題庫
 img/                    題目圖與參考解圖
+docs/manual.html        學生操作手冊（網頁版）
+docs/manual.docx        學生操作手冊（Word 版，26 頁）
+docs/manual.pdf         學生操作手冊（PDF 版）
+docs/img/               手冊使用的操作截圖 14 張
 moex_construction_law_bank_104-115.json   原有營建法規概要題庫
 ```
+
+### 學生操作手冊
+
+手冊有網頁、Word、PDF 三種版本，內容同源，改版時三者同步。
+封面的「學生操作手冊」鍵與頁尾連結都指向 `docs/manual.html`。
+網頁版的附錄直接讀取 `data/catalog.json`，題庫增補後自動反映，
+Word 與 PDF 版的附錄則須在改版時一併重做。
+截圖以 `scripts/shots_manual.py` 對本機伺服器取得，可於介面變動後重跑。
 
 ### 題庫檔格式
 

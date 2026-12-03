@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>學生操作手冊　·　國家考試題庫複習系統</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f4d3d'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E%E8%80%83%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f7f5f0; --panel:#ffffff; --ink:#272521; --muted:#6b655c; --line:#e0dbd1;
+    --accent:#1f4d3d; --accent2:#2c6b55; --accent-soft:#e7efea;
+    --warn:#8a6000; --warn-soft:#fdf6e3;
+    --bad:#8c2f39; --bad-soft:#fbeef0;
+    --radius:10px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1a1916; --panel:#232119; --ink:#ece7dd; --muted:#a69e92; --line:#3a362e;
+      --accent:#8fd3b8; --accent2:#a9e0c8; --accent-soft:#22302c;
+      --warn:#e8c477; --warn-soft:#332b17;
+      --bad:#e9a3ab; --bad-soft:#3a2024;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Microsoft JhengHei","微軟正黑體","PingFang TC","Noto Sans TC",system-ui,sans-serif;
+    font-size:17px; line-height:1.95;
+  }
+  .brandbar{
+    position:sticky; top:0; z-index:20;
+    background:var(--accent); color:#fff; font-size:.95rem; font-weight:600;
+    letter-spacing:.04em; padding:9px 18px; text-align:right;
+  }
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .brandbar{color:#17201c}}
+  .wrap{max-width:980px; margin:0 auto; padding:30px 20px 70px}
+  .cover{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+         padding:38px 30px; text-align:center; margin-bottom:26px}
+  .cover .org{margin:0; color:var(--muted); font-size:1.02rem; letter-spacing:.08em}
+  .cover .rule{width:72px; height:3px; background:var(--accent); margin:18px auto 22px; border-radius:2px}
+  .cover h1{margin:0 0 6px; font-size:2rem; color:var(--accent); line-height:1.5}
+  .cover h2{margin:0; font-size:1.3rem; color:var(--ink); font-weight:600}
+  .cover .sub{margin:16px 0 0; color:var(--muted); font-size:1rem}
+  .btnrow{margin-top:24px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap}
+  a.btn{display:inline-block; text-decoration:none; font-weight:600; font-size:1rem;
+        border:1px solid var(--accent); background:var(--accent); color:#fff;
+        border-radius:8px; padding:10px 22px}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) a.btn{color:#17201c}}
+  a.btn.ghost{background:transparent; color:var(--accent)}
+  nav.toc{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+          padding:22px 26px; margin-bottom:30px}
+  nav.toc h3{margin:0 0 10px; font-size:1.1rem; color:var(--accent)}
+  nav.toc ol{margin:0; padding-left:1.4em}
+  nav.toc li{margin:3px 0}
+  nav.toc a{color:var(--ink); text-decoration:none}
+  nav.toc a:hover{color:var(--accent); text-decoration:underline}
+  section.ch{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+             padding:28px 30px; margin-bottom:24px}
+  section.ch > h2{margin:0 0 16px; font-size:1.45rem; color:var(--accent);
+                  border-bottom:2px solid var(--accent-soft); padding-bottom:10px; line-height:1.6}
+  h3{font-size:1.16rem; color:var(--accent2); margin:28px 0 8px; line-height:1.7}
+  h3:first-of-type{margin-top:6px}
+  p{margin:0 0 12px}
+  ul{margin:0 0 14px; padding-left:1.3em}
+  li{margin:5px 0}
+  table{border-collapse:collapse; width:100%; margin:12px 0 18px; font-size:.98rem}
+  th,td{border:1px solid var(--line); padding:9px 12px; line-height:1.7}
+  th{background:var(--accent-soft); color:var(--accent); font-weight:700; text-align:center}
+  td.c{text-align:center}
+  figure{margin:20px 0 24px; text-align:center}
+  figure img{max-width:100%; border:1px solid var(--line); border-radius:8px; background:#fff}
+  figcaption{margin-top:8px; color:var(--muted); font-size:.95rem}
+  .note{background:var(--accent-soft); border-left:4px solid var(--accent);
+        border-radius:0 8px 8px 0; padding:12px 16px; margin:14px 0 18px}
+  .warn{background:var(--warn-soft); border-left:4px solid var(--warn);
+        border-radius:0 8px 8px 0; padding:12px 16px; margin:14px 0 18px; color:var(--ink)}
+  .qa{margin:0 0 18px}
+  .qa .q{font-weight:700; color:var(--accent); margin:0 0 4px}
+  .qa .a{margin:0; padding-left:1.6em}
+  .foot{text-align:center; color:var(--muted); font-size:.95rem; line-height:1.9; margin-top:34px}
+  .foot a{color:var(--accent)}
+  @media print{
+    .brandbar,.btnrow,nav.toc{display:none}
+    body{background:#fff; font-size:12pt}
+    section.ch{border:none; padding:0; margin:0 0 18px; break-inside:auto}
+    figure{break-inside:avoid}
+  }
+  @media (max-width:640px){
+    body{font-size:16px}
+    .wrap{padding:18px 12px 50px}
+    section.ch{padding:20px 16px}
+  }
+</style>
+</head>
+<body>
+<div class="brandbar">中國科技大學　規劃與設計學院　建築系</div>
+<div class="wrap">
+
+<div class="cover">
+  <p class="org">中國科技大學　規劃與設計學院　建築系</p>
+  <div class="rule"></div>
+  <h1>國家考試題庫複習系統</h1>
+  <h2>學生操作手冊</h2>
+  <p class="sub">收錄民國一○九年至一一三年建築國家考試　一百二十八科、一千六百四十九題</p>
+  <div class="btnrow">
+    <a class="btn" href="../index.html">進入系統</a>
+    <a class="btn ghost" href="manual.docx" download="國家考試題庫複習系統_學生操作手冊.docx">下載 Word 版</a>
+    <a class="btn ghost" href="manual.pdf" target="_blank" rel="noopener">下載 PDF 版</a>
+  </div>
+</div>
+
+<nav class="toc">
+  <h3>目錄</h3>
+  <ol>
+    <li><a href="#c1">系統說明</a></li>
+    <li><a href="#c2">操作流程</a></li>
+    <li><a href="#c3">三種題型的作答與評分</a></li>
+    <li><a href="#c4">錯題本與複習循環</a></li>
+    <li><a href="#c5">練習紀錄與匯出</a></li>
+    <li><a href="#c6">建議的使用方式</a></li>
+    <li><a href="#c7">常見問題</a></li>
+    <li><a href="#ap">附錄　收錄科目一覽</a></li>
+  </ol>
+</nav>
+
+<section class="ch" id="c1">
+<h2>一、系統說明</h2>
+
+<h3>（一）這套系統做什麼</h3>
+<p>本系統是建築系為同學建置的國家考試線上複習工具。同學選定年度、考試等別與應試科目後，系統隨機出題；作答送出後立即評分，逐項標示命中與未命中的得分要點，並附上法源條號與完整參考答案。未達七分的題目自動進入錯題本，可在後續練習中集中重練。全部練習過程可匯出 PDF 留存。</p>
+<p>系統設計的用意不在於測驗成績，而在於把「寫得出來」與「寫得完整」之間的落差具體指出來。申論題的得分差距多半不在觀念對錯，而在要件是否列齊、法源是否寫明。要點檢核這一欄就是為此而設。</p>
+
+<h3>（二）收錄範圍</h3>
+<table>
+  <tr><th>年度</th><th>考試等別</th><th>科目數</th><th>題數</th></tr>
+  <tr><td class="c">一○九年</td><td class="c">7</td><td class="c">33</td><td class="c">363</td></tr>
+  <tr><td class="c">一一○年</td><td class="c">5</td><td class="c">23</td><td class="c">319</td></tr>
+  <tr><td class="c">一一一年</td><td class="c">5</td><td class="c">24</td><td class="c">320</td></tr>
+  <tr><td class="c">一一二年</td><td class="c">6</td><td class="c">28</td><td class="c">339</td></tr>
+  <tr><td class="c">一一三年</td><td class="c">5</td><td class="c">20</td><td class="c">308</td></tr>
+  <tr><td class="c"><b>合計</b></td><td class="c">—</td><td class="c"><b>128</b></td><td class="c"><b>1,649</b></td></tr>
+</table>
+<p>除依年度分類的題庫外，另設「依科目複習」一區，收錄營建法規概要（普考，一○四至一一五年）申論題四十九題，為本系統最早建置的題庫，與年度題庫各自獨立，互不影響。</p>
+<p>全部為作圖之科目（敷地計畫、建築設計、敷地計畫與都市設計、建築計畫與設計）未納入，因其無法在螢幕上作答。部分含作圖的科目則保留，改以對照參考解後自評的方式練習。</p>
+
+<h3>（三）題源與題解</h3>
+<ul>
+  <li>試題本體取自考選部考畢試題查詢平臺。</li>
+  <li>參考題解由參與本系專、兼任教學之建築師編撰，九樺出版社提供題解編撰與繪製。</li>
+  <li>所有題解均逐題對照現行法條校訂。凡校訂後與原參考答案不同者，於該題解析中以【校訂說明】標示理由與依據法條。五個年度累計校訂四十四處。</li>
+</ul>
+<div class="note">同學若發現題解與自己查到的法條不一致，請先看該題有無【校訂說明】；若仍有疑義，請向任課老師反映，不要逕自以舊版答案記憶。法規會修正，考古題的標準答案也會過時。</div>
+
+<h3>（四）使用環境與注意事項</h3>
+<ul>
+  <li>以電腦瀏覽器開啟，建議使用 Chrome 或 Edge。手機亦可操作，但申論題需要大量輸入文字，且作圖題的參考解圖在小螢幕上不易判讀，仍以電腦為宜。</li>
+  <li>作答紀錄與錯題本存在「你自己這台電腦的瀏覽器」中，不會上傳，老師也看不到。換一台電腦或換一個瀏覽器，紀錄不會跟著走。</li>
+  <li>使用無痕視窗，或清除瀏覽器資料（含網站資料、Cookie），紀錄會一併消失。重要的練習結果請用匯出 PDF 留存。</li>
+  <li>本系統僅供本系教學複習使用，請勿將題解內容另行散布。</li>
+</ul>
+</section>
+
+<section class="ch" id="c2">
+<h2>二、操作流程</h2>
+<p>系統採四層選單：複習方式、年度、考試等別、應試科目。選定科目後進入練習設定，再開始作答。每一層左下角都有返回鍵，可隨時退回上一層重選。</p>
+
+<h3>步驟一　開啟系統，進入封面</h3>
+<p>開啟系統網址後出現封面。確認畫面上方為「中國科技大學　規劃與設計學院　建築系」，按「進入系統」即可開始。封面下緣列出參與題解編撰的老師與單位。</p>
+<figure><img src="img/01.png" alt="系統封面"><figcaption>圖 1　系統封面</figcaption></figure>
+
+<h3>步驟二　選擇複習方式</h3>
+<p>兩種複習方式擇一：</p>
+<ul>
+  <li><b>依年度複習</b>：以某一年度的整份試卷為範圍，適合考前模擬與整體檢視。</li>
+  <li><b>依科目複習</b>：目前為營建法規概要跨十二個年度的申論題，適合針對單一科目大量練習。</li>
+</ul>
+<figure><img src="img/02.png" alt="選擇複習方式"><figcaption>圖 2　選擇複習方式</figcaption></figure>
+
+<h3>步驟三　選擇年度</h3>
+<p>選擇「依年度複習」後列出一○九至一一三年。每個年度下方標示該年的考試等別數、科目數與已開放科目數。</p>
+<figure><img src="img/03.png" alt="選擇年度"><figcaption>圖 3　選擇年度</figcaption></figure>
+
+<h3>步驟四　選擇考試等別</h3>
+<p>同一年度之下再依考試等別分類，例如公務人員高考三級、公務人員普考、建築師專技高考、地方特考三等與四等。每一欄位列出該等別的全部應試科目，便於先行確認範圍。</p>
+<div class="warn">請特別注意，一一三年起高考三級與地方特考三等的科目經過整併，原建築結構系統、營建法規、建管行政、建築營造與估價四科整併為建管行政與法規、建築營造與結構系統二科；普考與地方特考四等該年未考工程力學概要。準備不同年度時，科目名稱不可直接沿用。</div>
+<figure><img src="img/04.png" alt="選擇考試等別"><figcaption>圖 4　選擇考試等別</figcaption></figure>
+
+<h3>步驟五　選擇應試科目</h3>
+<p>科目卡片上標示題數與題型。題型共三種，作答與評分方式不同：</p>
+<ul>
+  <li><b>申論題</b>：文字作答，系統自動評分。</li>
+  <li><b>測驗題</b>：四選一，選答後立即判定對錯並顯示解析。</li>
+  <li><b>作圖或計算題</b>：在紙上完成後，對照參考解自行評分。</li>
+</ul>
+<p>標示「申論與作圖混合」者，表示同一科之中兩種題型都有，系統會依題目類型分別處理。</p>
+<figure><img src="img/05.png" alt="選擇應試科目"><figcaption>圖 5　選擇應試科目</figcaption></figure>
+
+<h3>步驟六　練習設定</h3>
+<p>進入練習前可設定三項條件：</p>
+<ul>
+  <li><b>練習模式</b>：「隨機出題」自全科目抽題；「依考點法規出題」可指定某一法規或考點，適合針對弱項集中練習；「錯題重練」只出曾經未達七分的題目。</li>
+  <li><b>年度篩選</b>：在依科目複習中可限定年度範圍。</li>
+  <li><b>作答計時</b>：可選不計時、十五分鐘，或二十二分三十秒。後者是四題兩小時的配速，用來訓練考場上的時間控制。計時只是提示，時間到不會強制交卷。</li>
+</ul>
+<p>若上次練習中途離開，可按「接續上次紀錄」回到當時的進度。</p>
+<figure><img src="img/06.png" alt="練習設定"><figcaption>圖 6　練習設定</figcaption></figure>
+</section>
+
+<section class="ch" id="c3">
+<h2>三、三種題型的作答與評分</h2>
+
+<h3>（一）申論題</h3>
+<p>題目上方以標籤顯示年度、題號、配分、題型與考點法規。在作答區輸入答案，下方即時顯示字數。寫完按「送出答案並評分」。若暫時不想作答，可按「略過此題」。</p>
+<figure><img src="img/07.png" alt="申論題作答畫面"><figcaption>圖 7　申論題作答畫面</figcaption></figure>
+<p>送出後立即評分。分數一律換算為十分制，計分方式如下：</p>
+<ul>
+  <li><b>架構基本分五分</b>：答題架構符合、字數達一定程度即給予。此設計是為了避免同學因分數偏低而失去信心，與實際國考評分標準不同。</li>
+  <li><b>要點分五分</b>：依命中得分要點的比例計算。命中二項、全部五項者，得 5 × 2 ÷ 5 ＝ 2.0 分，合計七分。</li>
+</ul>
+<div class="note">「要點檢核」逐項列出該題的得分要點。綠色打勾為已命中，紅色叉號為未命中，並在後方列出該要點應出現的關鍵詞。這一欄是本系統最該看的地方：它指出的不是「你答錯了」，而是「你少寫了什麼」。</div>
+<figure><img src="img/08.png" alt="評分結果與要點檢核"><figcaption>圖 8　評分結果與要點檢核</figcaption></figure>
+<p>往下捲動可見法源條號與完整參考答案。參考答案依現行法條撰寫，建議對照自己的作答逐句檢視，特別是條號與法定要件的寫法。</p>
+<figure><img src="img/09.png" alt="法源與參考答案"><figcaption>圖 9　法源與參考答案</figcaption></figure>
+
+<h3>（二）測驗題</h3>
+<p>測驗題為四選一，點選選項後按送出即判定對錯。</p>
+<figure><img src="img/10.png" alt="測驗題作答畫面"><figcaption>圖 10　測驗題作答畫面</figcaption></figure>
+<p>答錯時直接顯示正確答案與完整解析；若該題在書中附有解答圖，系統一併顯示參考解圖。結構、構造一類題目的解析多含計算過程，請連同數值一併核對，不要只記選項代號。</p>
+<figure><img src="img/11.png" alt="答錯時顯示正確答案、解析與參考解圖"><figcaption>圖 11　答錯時顯示正確答案、解析與參考解圖</figcaption></figure>
+<p>少數題目經考選部公告一律給分或多個選項均給分者，系統會在評分列直接註明。</p>
+
+<h3>（三）作圖與計算題</h3>
+<p>作圖與計算題無法在螢幕上作答，請先在紙上完成，再按送出。系統顯示參考解與自評基準，由同學依基準自行給分，按「記錄自評分數」後計入本次紀錄。</p>
+<div class="warn">自評務必從嚴。自評分數同樣適用七分門檻，低於七分者會進入錯題本；給自己灌水的結果，是該練的題目不會再出現。</div>
+<figure><img src="img/12.png" alt="作圖與計算題的自我評分"><figcaption>圖 12　作圖與計算題的自我評分</figcaption></figure>
+</section>
+
+<section class="ch" id="c4">
+<h2>四、錯題本與複習循環</h2>
+<p>本系統的核心用法是把錯題練到不再錯，而不是把題目做完一輪。</p>
+
+<h3>（一）錯題如何產生</h3>
+<p>任何題目得分低於七分，即自動納入錯題本，包含自評未達七分的作圖題，以及未作答逕行送出的題目。同一題若後續重練達到七分以上，即從錯題本移除。</p>
+
+<h3>（二）錯題重練</h3>
+<p>在練習設定的「練習模式」選擇「錯題重練」，系統只出錯題本中的題目。若尚無錯題紀錄，畫面會提示先以隨機出題模式作答。</p>
+
+<h3>（三）錯題訂正清單</h3>
+<p>每次練習結束，紀錄頁下方自動產生「錯題訂正」清單，逐題列出題目、你的作答、未答到的要點、參考答案與法源。這份清單隨練習紀錄一併匯出 PDF，是課後複習最實用的一份文件。</p>
+<figure><img src="img/14.png" alt="錯題訂正清單"><figcaption>圖 13　錯題訂正清單</figcaption></figure>
+</section>
+
+<section class="ch" id="c5">
+<h2>五、練習紀錄與匯出</h2>
+
+<h3>（一）本次練習紀錄</h3>
+<p>按「結束並檢視紀錄」即進入紀錄頁，顯示本次作答題數、平均分數，以及逐題的年度、題號、分數、命中要點數、字數與用時。頁面下方同時顯示錯題本的累計題數。</p>
+<figure><img src="img/13.png" alt="本次練習紀錄"><figcaption>圖 14　本次練習紀錄</figcaption></figure>
+
+<h3>（二）匯出 PDF 與列印</h3>
+<p>按「匯出 PDF／列印」開啟瀏覽器的列印對話框。在「目的地」選擇「另存為 PDF」即可存檔。建議版面設定為 A4 直式、邊界預設、勾選背景圖形，以保留要點檢核的底色標示。匯出內容包含逐題紀錄與錯題訂正清單。</p>
+
+<h3>（三）複製文字紀錄</h3>
+<p>若要把練習結果貼到自己的筆記軟體，按「複製文字紀錄」取得純文字版本，內容與 PDF 相同但不含底色。</p>
+
+<h3>（四）清除紀錄</h3>
+<div class="warn">「清除紀錄重新開始」會刪除本機所有作答紀錄與錯題本，且無法復原。非必要請勿使用；若只是想重新練習，按「繼續練習」即可。</div>
+</section>
+
+<section class="ch" id="c6">
+<h2>六、建議的使用方式</h2>
+<p>以下為任課老師建議的練習節奏，供同學參考。</p>
+<ul>
+  <li><b>第一輪先求覆蓋</b>：以隨機出題模式把目標年度的各科走過一遍，不必追求分數，目的是看出自己哪些科目的答題架構根本沒有建立。</li>
+  <li><b>第二輪針對弱項</b>：以「依考點法規出題」鎖定失分集中的法規，例如建築技術規則的防火避難設施、都市計畫法的土地使用分區，連續練到要點能自然列齊。</li>
+  <li><b>第三輪跑錯題</b>：以錯題重練模式清空錯題本。清空一次，再回第一輪換一個年度。</li>
+  <li><b>考前兩週改為計時練習</b>：選二十二分三十秒，模擬四題兩小時的配速。申論題失分最常見的原因不是不會，而是前兩題寫太多、後兩題沒時間。</li>
+  <li><b>每次練完匯出 PDF</b>，累積成自己的錯題簿。考前一週只讀這一份，比重讀講義有效率。</li>
+</ul>
+</section>
+
+<section class="ch" id="c7">
+<h2>七、常見問題</h2>
+
+<div class="qa"><p class="q">問：送出後顯示「本題尚未建立參考答案，不予評分」怎麼辦？</p>
+<p class="a">答：該題的參考題解仍在建置中，系統僅保留作答紀錄。可按「下一題」繼續，或改用其他科目練習。</p></div>
+
+<div class="qa"><p class="q">問：換了一台電腦，之前的紀錄不見了。</p>
+<p class="a">答：作答紀錄存在瀏覽器本機，不會跨裝置同步，這是系統不蒐集任何個人資料的必然結果。請在固定一台電腦上練習，並定期匯出 PDF 留存。</p></div>
+
+<div class="qa"><p class="q">問：用無痕視窗練習，關掉就全部消失。</p>
+<p class="a">答：無痕視窗關閉時會清除網站資料。請改用一般視窗。</p></div>
+
+<div class="qa"><p class="q">問：作圖題要怎麼練才有效？</p>
+<p class="a">答：請準備 A3 或 A4 白紙與製圖用具，依題目要求實際畫過一次再看參考解。直接看參考解再給自己高分，等於沒練。</p></div>
+
+<div class="qa"><p class="q">問：有一題顯示「本題經考選部公告一律給分」。</p>
+<p class="a">答：該題於考後經考選部公告一律給分，通常是題目本身有瑕疵。系統照實呈現，同學了解爭點即可，不必深究。</p></div>
+
+<div class="qa"><p class="q">問：題解和補習班講義的答案不一樣。</p>
+<p class="a">答：請先看該題解析中有無【校訂說明】。本系統的題解均對照現行法條校訂，法規修正後舊答案會失效。若無校訂說明而仍有疑義，請向任課老師反映。</p></div>
+
+<div class="qa"><p class="q">問：可以用手機練習嗎？</p>
+<p class="a">答：可以，但申論題需輸入大量文字，作圖題的參考解圖在手機上不易判讀，仍建議使用電腦。</p></div>
+
+<div class="qa"><p class="q">問：發現題目或答案有錯誤，要向誰反映？</p>
+<p class="a">答：請記下年度、考試等別、科目與題號，連同說明向任課老師反映，由系上彙整後統一更正。</p></div>
+</section>
+
+<section class="ch" id="ap">
+<h2>附錄　收錄科目一覽</h2>
+<p>下表列出各年度已開放的考試等別、應試科目與題數，供同學規劃練習範圍時參考。</p>
+<div id="apbox"></div>
+<p style="color:var(--muted);font-size:.95rem">本手冊依系統一一五年十二月版本編寫。題庫持續增補，實際開放科目與題數以系統畫面為準。</p>
+</section>
+
+<div class="foot">
+  中國科技大學　規劃與設計學院　建築系<br>
+  <a href="../index.html">回到國家考試題庫複習系統</a>　·　
+  <a href="manual.docx" download="國家考試題庫複習系統_學生操作手冊.docx">下載 Word 版手冊</a>　·　
+  <a href="manual.pdf" target="_blank" rel="noopener">下載 PDF 版手冊</a>
+</div>
+
+</div>
+<script>
+/* 附錄：直接讀取系統的 catalog.json，題庫增補時自動同步 */
+(function(){
+  var ZH={109:"一○九年",110:"一一○年",111:"一一一年",112:"一一二年",113:"一一三年",114:"一一四年",115:"一一五年"};
+  fetch("../data/catalog.json").then(function(r){return r.json();}).then(function(d){
+    var box=document.getElementById("apbox"), html="";
+    var by=d.tracks.filter(function(t){return t.id==="by-year";})[0];
+    by.years.forEach(function(y){
+      html+='<h3>'+(ZH[y.roc]||y.label)+'</h3><table><tr><th style="width:30%">考試等別</th><th>應試科目（題數）</th></tr>';
+      y.units.forEach(function(u){
+        var s=u.subjects.map(function(x){return x.name+"（"+x.count+" 題）";}).join("、");
+        html+="<tr><td>"+u.name+"</td><td>"+s+"</td></tr>";
+      });
+      html+="</table>";
+    });
+    var bs=d.tracks.filter(function(t){return t.id==="by-subject";})[0];
+    if(bs){
+      html+="<h3>依科目複習</h3><ul>";
+      bs.subjects.forEach(function(x){ html+="<li>"+x.name+"："+x.count+" 題</li>"; });
+      html+="</ul>";
+    }
+    box.innerHTML=html;
+  }).catch(function(){
+    document.getElementById("apbox").innerHTML="<p>附錄需由系統載入，請改由系統內的選單檢視各年度科目，或參閱 Word 版手冊附錄。</p>";
+  });
+})();
+</script>
+</body>
+</html>

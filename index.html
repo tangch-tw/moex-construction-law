@@ -67,6 +67,8 @@
   @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn{color:#17201c}}
   :root[data-theme="dark"] .btn{color:#17201c}
   .btn.ghost{background:transparent;color:var(--accent)}
+  a.btn{text-decoration:none}
+  :root[data-theme="dark"] a.btn.ghost, a.btn.ghost{color:var(--accent)}
   .btn:disabled{opacity:.45;cursor:not-allowed}
   .meta{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:16px}
   .tag{font-size:.98rem;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:4px 13px;white-space:nowrap}
@@ -119,6 +121,10 @@
     font-size:2.05rem; line-height:1.5; margin:0 0 12px; color:var(--ink); }
   #view-cover .sub{ font-size:1.08rem; color:var(--muted); margin:0 0 34px; }
   #view-cover .enter{ font-size:1.18rem; padding:14px 46px; }
+  #view-cover .guide{ font-size:1.06rem; padding:14px 28px; }
+  .coverbtns{ display:flex; justify-content:center; align-items:stretch; gap:12px;
+    flex-wrap:wrap; margin-top:18px; }
+  .coverbtns .btn{ margin:0; display:flex; align-items:center; justify-content:center; }
   .rule{ width:72px; height:3px; background:var(--accent); margin:0 auto 28px; border-radius:2px; }
   /* ===== 封面誌謝 ===== */
   #credits{ margin-top:42px; }
@@ -202,7 +208,10 @@
     <div class="rule"></div>
     <h1 class="sys">國家考試題庫複習系統</h1>
     <p class="sub">歷屆試題隨機練習・自我評分・複習紀錄匯出</p>
-    <button class="btn enter" id="btnEnter">進入系統</button>
+    <div class="coverbtns">
+      <button class="btn enter" id="btnEnter">進入系統</button>
+      <a class="btn ghost guide" id="lnkGuide" href="docs/manual.html">學生操作手冊</a>
+    </div>
     <div id="credits"></div>
   </section>
 
@@ -341,6 +350,7 @@
 
   <div class="foot noprint" id="siteFoot">
     中國科技大學　規劃與設計學院　建築系<br>
+    <a href="docs/manual.html" style="color:var(--accent)">學生操作手冊</a><br>
     <span id="footSrc"></span>
   </div>
 
