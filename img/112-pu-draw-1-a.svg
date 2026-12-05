@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" role="img"
+     aria-label="參考題解表：子母門、互拉窗、總配電箱、網路出線四項之建築製圖符號">
+<style>
+ .t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+ .bd{fill:none;stroke:#111;stroke-width:1.8}
+ .ln{fill:none;stroke:#111;stroke-width:1.5}
+ .th{fill:none;stroke:#111;stroke-width:1.1}
+ .fl{fill:#8c8c8c;stroke:#111;stroke-width:1.2}
+</style>
+<rect width="760" height="380" fill="#fff"/>
+<rect class="bd" x="20" y="16" width="720" height="348"/>
+<line class="bd" x1="20" y1="72" x2="740" y2="72"/>
+<line class="bd" x1="380" y1="16" x2="380" y2="364"/>
+<line class="ln" x1="20" y1="145" x2="740" y2="145"/>
+<line class="ln" x1="20" y1="218" x2="740" y2="218"/>
+<line class="ln" x1="20" y1="291" x2="740" y2="291"/>
+<text class="t" x="170" y="52">項目</text>
+<text class="t" x="498" y="52">建築製圖符號</text>
+<text class="t" x="44" y="116">（一）子母門</text>
+<text class="t" x="44" y="189">（二）互拉窗</text>
+<text class="t" x="44" y="262">（三）總配電箱</text>
+<text class="t" x="44" y="335">（四）網路出線</text>
+
+<!-- 子母門 -->
+<g transform="translate(470,0)">
+  <rect class="th" x="0" y="118" width="46" height="9"/>
+  <rect class="th" x="174" y="118" width="46" height="9"/>
+  <line class="ln" x1="46" y1="92" x2="46" y2="127"/>
+  <line class="ln" x1="174" y1="92" x2="174" y2="127"/>
+  <path class="th" d="M46,92 A44,44 0 0 1 90,127"/>
+  <path class="th" d="M174,92 A82,82 0 0 0 92,127"/>
+</g>
+<!-- 互拉窗 -->
+<g transform="translate(464,0)">
+  <line class="th" x1="-14" y1="182" x2="246" y2="182"/>
+  <line class="th" x1="-14" y1="200" x2="246" y2="200"/>
+  <rect class="th" x="20" y="182" width="100" height="10"/>
+  <rect class="th" x="112" y="190" width="100" height="10"/>
+  <line class="ln" x1="116" y1="166" x2="116" y2="214"/>
+</g>
+<!-- 總配電箱 -->
+<g transform="translate(508,0)">
+  <rect class="th" x="0" y="238" width="130" height="36"/>
+  <path class="fl" d="M0,274 L130,238 L130,274 Z"/>
+</g>
+<!-- 網路出線 -->
+<g transform="translate(560,328)">
+  <circle class="ln" cx="0" cy="0" r="27"/>
+  <text class="t" x="0" y="9" text-anchor="middle" font-size="26">C</text>
+</g>
+</svg>

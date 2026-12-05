@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="700" viewBox="0 0 760 700" role="img"
+     aria-label="參考題解：指北針、尺度線、指標線（擋土牆剖面與回填線引註）、截斷線、雙開窗之製圖符號">
+<style>
+ .t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+ .s{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:16px;fill:#111}
+ .n{font-family:"Times New Roman",serif;font-size:17px;fill:#111}
+ .ln{fill:none;stroke:#111;stroke-width:1.5}
+ .th{fill:none;stroke:#111;stroke-width:1.1}
+ .dot{fill:#555}
+ .ag{fill:#777}
+</style>
+<rect width="760" height="700" fill="#fff"/>
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+    <path d="M0,1 L9,5 L0,9 z" fill="#111"/>
+  </marker>
+</defs>
+
+<text class="t" x="8" y="22">（一）指北針</text>
+<g transform="translate(78,90)">
+  <text class="n" x="0" y="-36" text-anchor="middle">N</text>
+  <circle class="ln" cx="0" cy="0" r="28"/>
+  <path class="th" d="M0,-24 L13,22 L0,8 L-13,22 Z"/>
+</g>
+<g transform="translate(166,90)">
+  <text class="n" x="0" y="-36" text-anchor="middle">N</text>
+  <circle class="ln" cx="0" cy="0" r="28"/>
+  <line class="th" x1="0" y1="-28" x2="0" y2="28"/>
+  <line class="th" x1="-28" y1="0" x2="28" y2="0"/>
+</g>
+
+<text class="t" x="380" y="22">（二）尺度線</text>
+<g transform="translate(410,58)">
+  <line class="th" x1="0" y1="22" x2="156" y2="22"/>
+  <g class="th"><line x1="0" y1="10" x2="0" y2="34"/><line x1="78" y1="10" x2="78" y2="34"/><line x1="156" y1="10" x2="156" y2="34"/></g>
+  <circle class="dot" cx="0" cy="22" r="4"/><circle class="dot" cx="78" cy="22" r="4"/><circle class="dot" cx="156" cy="22" r="4"/>
+  <line class="th" x1="200" y1="22" x2="272" y2="22"/>
+  <g class="th"><line x1="214" y1="12" x2="214" y2="32"/><line x1="252" y1="12" x2="252" y2="32"/></g>
+  <circle class="dot" cx="214" cy="22" r="4"/><circle class="dot" cx="252" cy="22" r="4"/>
+</g>
+<g transform="translate(410,138)">
+  <g class="th"><line x1="0" y1="8" x2="0" y2="32"/><line x1="78" y1="8" x2="78" y2="32"/><line x1="156" y1="8" x2="156" y2="32"/></g>
+  <line class="th" x1="2" y1="20" x2="74" y2="20" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line class="th" x1="82" y1="20" x2="154" y2="20" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <g class="th"><line x1="214" y1="10" x2="214" y2="30"/><line x1="252" y1="10" x2="252" y2="30"/></g>
+  <line class="th" x1="196" y1="20" x2="212" y2="20" marker-end="url(#ar)"/>
+  <line class="th" x1="272" y1="20" x2="254" y2="20" marker-end="url(#ar)"/>
+</g>
+
+<text class="t" x="8" y="222">（三）指標線</text>
+<g transform="translate(60,230)">
+  <!-- 地面與回填 -->
+  <line class="ln" x1="34" y1="98" x2="188" y2="98"/>
+  <g class="th">
+    <line x1="48" y1="98" x2="40" y2="110"/><line x1="72" y1="98" x2="64" y2="110"/>
+    <line x1="96" y1="98" x2="88" y2="110"/><line x1="120" y1="98" x2="112" y2="110"/>
+    <line x1="144" y1="98" x2="136" y2="110"/><line x1="168" y1="98" x2="160" y2="110"/>
+  </g>
+  <!-- 擋土牆本體 -->
+  <path class="th" d="M186,98 L214,98 L246,268 L160,268 Z"/>
+  <rect class="th" x="104" y="268" width="226" height="40"/>
+  <g class="ag">
+    <circle cx="196" cy="128" r="3"/><circle cx="208" cy="160" r="2.6"/><circle cx="200" cy="190" r="3.4"/>
+    <circle cx="216" cy="214" r="2.8"/><circle cx="206" cy="244" r="3"/><circle cx="226" cy="252" r="2.6"/>
+    <circle cx="130" cy="282" r="3"/><circle cx="156" cy="294" r="2.6"/><circle cx="182" cy="280" r="3.4"/>
+    <circle cx="210" cy="292" r="3"/><circle cx="238" cy="280" r="2.8"/><circle cx="264" cy="292" r="3.2"/>
+    <circle cx="292" cy="282" r="2.6"/><circle cx="312" cy="294" r="3"/>
+  </g>
+  <!-- 右側地面 -->
+  <line class="ln" x1="246" y1="236" x2="400" y2="236"/>
+  <g class="th">
+    <line x1="260" y1="236" x2="252" y2="248"/><line x1="284" y1="236" x2="276" y2="248"/>
+    <line x1="308" y1="236" x2="300" y2="248"/><line x1="332" y1="236" x2="324" y2="248"/>
+    <line x1="356" y1="236" x2="348" y2="248"/><line x1="380" y1="236" x2="372" y2="248"/>
+  </g>
+  <!-- 指標線：回填線 -->
+  <circle class="th" cx="74" cy="60" r="34"/>
+  <path class="th" d="M86,38 L74,52 L74,76" marker-end="url(#ar)"/>
+  <text class="s" x="112" y="48">回填線</text>
+  <!-- 指標線：擋土牆 -->
+  <ellipse class="th" cx="268" cy="156" rx="60" ry="46"/>
+  <line class="th" x1="300" y1="126" x2="222" y2="196" marker-end="url(#ar)"/>
+  <text class="s" x="338" y="140">擋土牆</text>
+  <text class="s" x="18" y="178">指標線原則上用</text>
+  <text class="s" x="18" y="202">直折線或曲線</text>
+</g>
+
+<text class="t" x="8" y="596">（四）截斷線</text>
+<g>
+  <path class="ln" d="M80,652 L180,652 L206,686 L232,618 L258,652 L390,652"/>
+</g>
+<text class="t" x="430" y="572">（五）雙開窗</text>
+<g transform="translate(438,0)">
+  <rect class="ag" x="0" y="664" width="66" height="8" stroke="#111" stroke-width="1"/>
+  <rect class="ag" x="202" y="664" width="66" height="8" stroke="#111" stroke-width="1"/>
+  <rect class="th" x="66" y="664" width="136" height="8" fill="#fff"/>
+  <path class="th" d="M66,664 L66,596 A68,68 0 0 1 134,664"/>
+  <path class="th" d="M202,664 L202,596 A68,68 0 0 0 134,664"/>
+</g>
+</svg>

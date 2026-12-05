@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img"
+     aria-label="參考題解：（一）屋頂防水隔熱大樣圖，自上而下為隔熱磚、1比3水泥砂漿、保護層、防潮層、結構體；（二）馬賽克牆面施工大樣圖，自結構體向外為混凝土拍漿整平、1比3水泥砂漿、馬賽克磚">
+<style>
+ .t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+ .s{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111}
+ .ln{fill:none;stroke:#111;stroke-width:1.3}
+ .th{fill:none;stroke:#111;stroke-width:1}
+ .ag{fill:none;stroke:#111;stroke-width:0.9}
+</style>
+<rect width="760" height="300" fill="#fff"/>
+<text class="t" x="8" y="26">（一）屋頂防水隔熱大樣圖示意</text>
+<text class="t" x="400" y="26">（二）馬賽克牆面施工大樣圖</text>
+
+<!-- (一) 屋頂大樣 -->
+<g transform="translate(40,0)">
+  <!-- 隔熱磚 -->
+  <g>
+    <rect class="ln" x="20" y="186" width="42" height="16"/>
+    <rect class="ln" x="68" y="186" width="18" height="16"/>
+    <rect class="ln" x="92" y="186" width="46" height="16"/>
+    <rect class="ln" x="144" y="186" width="24" height="16"/>
+  </g>
+  <!-- 1:3 水泥砂漿 -->
+  <rect class="th" x="20" y="204" width="152" height="9"/>
+  <!-- 保護層 -->
+  <rect class="th" x="20" y="215" width="152" height="10"/>
+  <!-- 防潮層 -->
+  <line class="th" x1="20" y1="229" x2="172" y2="229"/>
+  <!-- 結構體 -->
+  <rect class="th" x="20" y="232" width="152" height="18"/>
+  <g class="ag">
+    <circle cx="34" cy="243" r="4"/><circle cx="52" cy="239" r="3"/><circle cx="68" cy="244" r="4.5"/>
+    <circle cx="88" cy="240" r="3.5"/><circle cx="104" cy="244" r="4"/><circle cx="124" cy="240" r="3"/>
+    <circle cx="140" cy="244" r="4"/><circle cx="158" cy="240" r="3.5"/>
+  </g>
+  <!-- 引線 -->
+  <line class="ln" x1="176" y1="60" x2="176" y2="250"/>
+  <g class="ln">
+    <line x1="176" y1="68" x2="192" y2="68"/>
+    <line x1="176" y1="100" x2="192" y2="100"/>
+    <line x1="176" y1="132" x2="192" y2="132"/>
+    <line x1="176" y1="186" x2="192" y2="186"/>
+    <line x1="176" y1="222" x2="192" y2="222"/>
+  </g>
+  <text class="s" x="198" y="74">隔熱磚</text>
+  <text class="s" x="198" y="106">1:3 水泥砂漿</text>
+  <text class="s" x="198" y="138">保護層</text>
+  <text class="s" x="198" y="192">防潮層</text>
+  <text class="s" x="198" y="228">結構體</text>
+</g>
+
+<!-- (二) 馬賽克牆面 -->
+<g transform="translate(430,0)">
+  <!-- 結構體 -->
+  <rect class="th" x="70" y="60" width="44" height="190"/>
+  <g class="ag">
+    <line x1="70" y1="104" x2="114" y2="60"/><line x1="70" y1="148" x2="114" y2="104"/>
+    <line x1="70" y1="192" x2="114" y2="148"/><line x1="70" y1="236" x2="114" y2="192"/>
+    <circle cx="84" cy="88" r="4"/><circle cx="100" cy="118" r="5"/><circle cx="82" cy="150" r="4.5"/>
+    <circle cx="102" cy="180" r="4"/><circle cx="86" cy="212" r="5"/><circle cx="104" cy="236" r="4"/>
+  </g>
+  <!-- 混凝土拍漿整平 -->
+  <rect class="th" x="118" y="60" width="9" height="190"/>
+  <!-- 1:3 水泥砂漿 -->
+  <rect class="th" x="129" y="60" width="9" height="190"/>
+  <!-- 馬賽克磚 -->
+  <g class="th">
+    <rect x="140" y="62" width="8" height="26"/><rect x="140" y="92" width="8" height="26"/>
+    <rect x="140" y="122" width="8" height="26"/><rect x="140" y="152" width="8" height="26"/>
+    <rect x="140" y="182" width="8" height="26"/><rect x="140" y="212" width="8" height="26"/>
+  </g>
+  <!-- 引線與標註 -->
+  <line class="ln" x1="70" y1="96" x2="42" y2="96"/>
+  <text class="s" x="-42" y="102">結構體</text>
+  <line class="ln" x1="122" y1="72" x2="168" y2="72"/>
+  <text class="s" x="174" y="78">混凝土拍漿整平</text>
+  <line class="ln" x1="133" y1="132" x2="168" y2="132"/>
+  <text class="s" x="174" y="138">1:3 水泥砂漿</text>
+  <line class="ln" x1="144" y1="200" x2="168" y2="200"/>
+  <text class="s" x="174" y="206">馬賽克磚</text>
+</g>
+</svg>

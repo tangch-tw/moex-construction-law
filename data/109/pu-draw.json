@@ -40,7 +40,7 @@
    "mode": "review",
    "question": "試說明下列問題：（每小題 4 分，共 20 分）\n（一）建築師申請建築執照之建築設計圖，其圖別編號之英文字母為何？\n（二）Dn 在施工圖中所指為何？\n（三）混凝土抗壓強度為 3000 psi，若改以 kg/cm² 表示，其值為何？\n（四）在材料、構造圖例中如何表示級配？\n（五）建築設計圖中有關旋轉門的平面符號如何表示？",
    "question_image": "img/109-pu-draw-1-q.png",
-   "answer_image": "img/109-pu-draw-1-a.png",
+   "answer_image": "img/109-pu-draw-1-a.svg",
    "reference_answer": "（一）A。\n（二）下（向下）。\n（三）210 kg/cm²。\n（四）以圓形顆粒夾雜之點狀圖例表示（詳參考解圖）。\n（五）以圓內加交叉斜線之符號表示（詳參考解圖）。",
    "law_tags": [
     "建築圖學",
@@ -94,7 +94,7 @@
    "mode": "review",
    "question": "建築圖面之轉換繪製與光影應用：\n（一）依題目所給的等角投影圖繪製出該立體物件的平面圖及兩向之立面圖。（20 分）\n（二）假設光源來自該物件的左上方，試繪製可能在該物件及地面產生的陰影。（10 分）",
    "question_image": "img/109-pu-draw-2-q.png",
-   "answer_image": "img/109-pu-draw-2-a.png",
+   "answer_image": "img/109-pu-draw-2-a.svg",
    "reference_answer": "（一）平面圖及兩向之立面圖（正向立面、右側立面）詳參考解圖。\n（二）光源來自左上方之陰影示意詳參考解圖。",
    "law_tags": [
     "建築圖學",
@@ -147,7 +147,7 @@
    "mode": "review",
    "question": "施工構造細部大樣：（每小題 10 分，共 20 分）\n（一）繪製一張屋頂防水隔熱的施工大樣圖，單位：公厘，比例：1/5。\n（二）繪製一張馬賽克牆面的施工大樣圖，單位：公厘，比例：1/2。",
    "question_image": "img/109-pu-draw-3-q.png",
-   "answer_image": "img/109-pu-draw-3-a.png",
+   "answer_image": "img/109-pu-draw-3-a.svg",
    "reference_answer": "（一）屋頂防水隔熱大樣：由上而下為隔熱磚、1:3 水泥砂漿、保護層、防潮層、結構體。\n（二）馬賽克牆面施工大樣：結構體、混凝土拍漿整平、1:3 水泥砂漿、馬賽克磚。\n（詳參考解圖）",
    "law_tags": [
     "建築圖學",
