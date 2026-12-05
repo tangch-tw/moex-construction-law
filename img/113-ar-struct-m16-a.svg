@@ -1,0 +1,308 @@
+<svg width="1000" height="510" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 510" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<g stroke="#111" stroke-width="1" stroke-dasharray="4 5" fill="none">
+  <line x1="500" y1="10" x2="500" y2="500"/>
+  <line x1="12" y1="254" x2="988" y2="254"/>
+</g>
+<svg x="6" y="6" width="486" height="244.0" viewBox="62 45 478 240" overflow="visible">
+  <style>
+    .f1_113ars16_ln{fill:none;stroke:#111;stroke-width:2;stroke-linecap:square}
+    .f1_113ars16_th{fill:none;stroke:#111;stroke-width:1.3}
+    .f1_113ars16_dt{fill:none;stroke:#111;stroke-width:1.8;stroke-dasharray:3 4.5;stroke-linecap:butt}
+    .f1_113ars16_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+    .f1_113ars16_cn{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:23px}
+  </style>
+  <defs>
+    <marker id="f1_113ars16_ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+  <g class="f1_113ars16_ln">
+    <line x1="113" y1="186" x2="113" y2="237"/>
+    <line x1="113" y1="186" x2="277" y2="186"/>
+    <line x1="277" y1="128" x2="277" y2="237"/>
+    <polyline points="277,128 386,75 495,128"/>
+    <line x1="495" y1="128" x2="495" y2="237"/>
+  </g>
+  <circle cx="113" cy="243" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+  <polygon points="113,249 93,259 133,259" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="92" y="259" width="42" height="2.6" fill="#111"/>
+  <g class="f1_113ars16_th">
+    <line x1="93" y1="273" x2="104" y2="262" />
+    <line x1="102" y1="273" x2="113" y2="262" />
+    <line x1="111" y1="273" x2="122" y2="262" />
+    <line x1="120" y1="273" x2="131" y2="262" />
+    <line x1="129" y1="273" x2="140" y2="262" />
+  </g>
+  <circle cx="277" cy="243" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+  <polygon points="277,249 257,259 297,259" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="256" y="259" width="42" height="2.6" fill="#111"/>
+  <g class="f1_113ars16_th">
+    <line x1="257" y1="273" x2="268" y2="262" />
+    <line x1="266" y1="273" x2="277" y2="262" />
+    <line x1="275" y1="273" x2="286" y2="262" />
+    <line x1="284" y1="273" x2="295" y2="262" />
+    <line x1="293" y1="273" x2="304" y2="262" />
+  </g>
+  <circle cx="495" cy="243" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+  <polygon points="495,249 475,259 515,259" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="474" y="259" width="42" height="2.6" fill="#111"/>
+  <g class="f1_113ars16_th">
+    <line x1="475" y1="273" x2="486" y2="262" />
+    <line x1="484" y1="273" x2="495" y2="262" />
+    <line x1="493" y1="273" x2="504" y2="262" />
+    <line x1="502" y1="273" x2="513" y2="262" />
+    <line x1="511" y1="273" x2="522" y2="262" />
+  </g>
+  <g stroke="#111" stroke-width="2.4" fill="none">
+    <line x1="73" y1="214" x2="110" y2="214" marker-end="url(#f1_113ars16_ar)"/>
+    <line x1="237" y1="128" x2="274" y2="128" marker-end="url(#f1_113ars16_ar)"/>
+    <line x1="165" y1="148" x2="165" y2="183" marker-end="url(#f1_113ars16_ar)"/>
+    <line x1="220" y1="148" x2="220" y2="183" marker-end="url(#f1_113ars16_ar)"/>
+    <line x1="334" y1="58" x2="334" y2="98" marker-end="url(#f1_113ars16_ar)"/>
+    <line x1="442" y1="58" x2="442" y2="99" marker-end="url(#f1_113ars16_ar)"/>
+  </g>
+  <circle cx="113" cy="186" r="5.5" fill="#111"/>
+  <circle cx="277" cy="186" r="5.5" fill="#111"/>
+  <g class="f1_113ars16_lb">
+    <text x="104" y="182" text-anchor="end">c</text>
+    <text x="121" y="222" text-anchor="start">b</text>
+    <text x="96" y="250" text-anchor="end">a</text>
+    <text x="167" y="206" text-anchor="middle">d</text>
+    <text x="222" y="206" text-anchor="middle">e</text>
+    <text x="287" y="196" text-anchor="start">f</text>
+    <text x="287" y="150" text-anchor="start">g</text>
+    <text x="338" y="126" text-anchor="start">h</text>
+    <text x="386" y="68" text-anchor="middle">i</text>
+    <text x="440" y="126" text-anchor="start">j</text>
+    <text x="512" y="126" text-anchor="start">k</text>
+  </g>
+  <text class="f1_113ars16_cn" x="388" y="219" text-anchor="middle">(A)</text>
+</svg>
+<svg x="508" y="6" width="486" height="244.0" viewBox="62 45 478 240" overflow="visible">
+  <style>
+    .f2_113ars16_ln{fill:none;stroke:#111;stroke-width:2;stroke-linecap:square}
+    .f2_113ars16_th{fill:none;stroke:#111;stroke-width:1.3}
+    .f2_113ars16_dt{fill:none;stroke:#111;stroke-width:1.8;stroke-dasharray:3 4.5;stroke-linecap:butt}
+    .f2_113ars16_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+    .f2_113ars16_cn{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:23px}
+  </style>
+  <defs>
+    <marker id="f2_113ars16_ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+  <g class="f2_113ars16_ln">
+    <line x1="113" y1="186" x2="113" y2="237"/>
+    <line x1="113" y1="186" x2="277" y2="186"/>
+    <line x1="277" y1="128" x2="277" y2="237"/>
+    <polyline points="277,128 386,75 495,128"/>
+    <line x1="495" y1="128" x2="495" y2="237"/>
+  </g>
+  <circle cx="113" cy="243" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+  <polygon points="113,249 93,259 133,259" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="92" y="259" width="42" height="2.6" fill="#111"/>
+  <g class="f2_113ars16_th">
+    <line x1="93" y1="273" x2="104" y2="262" />
+    <line x1="102" y1="273" x2="113" y2="262" />
+    <line x1="111" y1="273" x2="122" y2="262" />
+    <line x1="120" y1="273" x2="131" y2="262" />
+    <line x1="129" y1="273" x2="140" y2="262" />
+  </g>
+  <circle cx="277" cy="243" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+  <polygon points="277,249 257,259 297,259" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="256" y="259" width="42" height="2.6" fill="#111"/>
+  <g class="f2_113ars16_th">
+    <line x1="257" y1="273" x2="268" y2="262" />
+    <line x1="266" y1="273" x2="277" y2="262" />
+    <line x1="275" y1="273" x2="286" y2="262" />
+    <line x1="284" y1="273" x2="295" y2="262" />
+    <line x1="293" y1="273" x2="304" y2="262" />
+  </g>
+  <circle cx="495" cy="243" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+  <polygon points="495,249 475,259 515,259" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="474" y="259" width="42" height="2.6" fill="#111"/>
+  <g class="f2_113ars16_th">
+    <line x1="475" y1="273" x2="486" y2="262" />
+    <line x1="484" y1="273" x2="495" y2="262" />
+    <line x1="493" y1="273" x2="504" y2="262" />
+    <line x1="502" y1="273" x2="513" y2="262" />
+    <line x1="511" y1="273" x2="522" y2="262" />
+  </g>
+  <g stroke="#111" stroke-width="2.4" fill="none">
+    <line x1="73" y1="214" x2="110" y2="214" marker-end="url(#f2_113ars16_ar)"/>
+    <line x1="237" y1="128" x2="274" y2="128" marker-end="url(#f2_113ars16_ar)"/>
+    <line x1="165" y1="148" x2="165" y2="183" marker-end="url(#f2_113ars16_ar)"/>
+    <line x1="220" y1="148" x2="220" y2="183" marker-end="url(#f2_113ars16_ar)"/>
+    <line x1="334" y1="58" x2="334" y2="98" marker-end="url(#f2_113ars16_ar)"/>
+    <line x1="442" y1="58" x2="442" y2="99" marker-end="url(#f2_113ars16_ar)"/>
+  </g>
+  <polyline class="f2_113ars16_dt" points="116,190 197,213 274,190"/>
+  <circle cx="113" cy="186" r="5.5" fill="#111"/>
+  <circle cx="220" cy="186" r="5.5" fill="#111"/>
+  <circle cx="277" cy="186" r="5.5" fill="#111"/>
+  <g class="f2_113ars16_lb">
+    <text x="104" y="182" text-anchor="end">c</text>
+    <text x="121" y="222" text-anchor="start">b</text>
+    <text x="96" y="250" text-anchor="end">a</text>
+    <text x="167" y="206" text-anchor="middle">d</text>
+    <text x="222" y="206" text-anchor="middle">e</text>
+    <text x="287" y="196" text-anchor="start">f</text>
+    <text x="287" y="150" text-anchor="start">g</text>
+    <text x="338" y="126" text-anchor="start">h</text>
+    <text x="386" y="68" text-anchor="middle">i</text>
+    <text x="440" y="126" text-anchor="start">j</text>
+    <text x="512" y="126" text-anchor="start">k</text>
+  </g>
+  <text class="f2_113ars16_cn" x="388" y="219" text-anchor="middle">(B)</text>
+  <text class="f2_113ars16_cn" x="150" y="259">三鉸共線</text>
+</svg>
+<svg x="6" y="258" width="486" height="244.0" viewBox="62 45 478 240" overflow="visible">
+  <style>
+    .f3_113ars16_ln{fill:none;stroke:#111;stroke-width:2;stroke-linecap:square}
+    .f3_113ars16_th{fill:none;stroke:#111;stroke-width:1.3}
+    .f3_113ars16_dt{fill:none;stroke:#111;stroke-width:1.8;stroke-dasharray:3 4.5;stroke-linecap:butt}
+    .f3_113ars16_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+    .f3_113ars16_cn{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:23px}
+  </style>
+  <defs>
+    <marker id="f3_113ars16_ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+  <g class="f3_113ars16_ln">
+    <line x1="113" y1="186" x2="113" y2="237"/>
+    <line x1="113" y1="186" x2="277" y2="186"/>
+    <line x1="277" y1="128" x2="277" y2="237"/>
+    <polyline points="277,128 386,75 495,128"/>
+    <line x1="495" y1="128" x2="495" y2="237"/>
+  </g>
+  <circle cx="113" cy="243" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+  <polygon points="113,249 93,259 133,259" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="92" y="259" width="42" height="2.6" fill="#111"/>
+  <g class="f3_113ars16_th">
+    <line x1="93" y1="273" x2="104" y2="262" />
+    <line x1="102" y1="273" x2="113" y2="262" />
+    <line x1="111" y1="273" x2="122" y2="262" />
+    <line x1="120" y1="273" x2="131" y2="262" />
+    <line x1="129" y1="273" x2="140" y2="262" />
+  </g>
+  <circle cx="277" cy="243" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+  <polygon points="277,249 257,259 297,259" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="256" y="259" width="42" height="2.6" fill="#111"/>
+  <g class="f3_113ars16_th">
+    <line x1="257" y1="273" x2="268" y2="262" />
+    <line x1="266" y1="273" x2="277" y2="262" />
+    <line x1="275" y1="273" x2="286" y2="262" />
+    <line x1="284" y1="273" x2="295" y2="262" />
+    <line x1="293" y1="273" x2="304" y2="262" />
+  </g>
+  <circle cx="495" cy="243" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+  <polygon points="495,249 475,259 515,259" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="474" y="259" width="42" height="2.6" fill="#111"/>
+  <g class="f3_113ars16_th">
+    <line x1="475" y1="273" x2="486" y2="262" />
+    <line x1="484" y1="273" x2="495" y2="262" />
+    <line x1="493" y1="273" x2="504" y2="262" />
+    <line x1="502" y1="273" x2="513" y2="262" />
+    <line x1="511" y1="273" x2="522" y2="262" />
+  </g>
+  <g stroke="#111" stroke-width="2.4" fill="none">
+    <line x1="73" y1="214" x2="110" y2="214" marker-end="url(#f3_113ars16_ar)"/>
+    <line x1="237" y1="128" x2="274" y2="128" marker-end="url(#f3_113ars16_ar)"/>
+    <line x1="165" y1="148" x2="165" y2="183" marker-end="url(#f3_113ars16_ar)"/>
+    <line x1="220" y1="148" x2="220" y2="183" marker-end="url(#f3_113ars16_ar)"/>
+    <line x1="334" y1="58" x2="334" y2="98" marker-end="url(#f3_113ars16_ar)"/>
+    <line x1="442" y1="58" x2="442" y2="99" marker-end="url(#f3_113ars16_ar)"/>
+  </g>
+  <polyline class="f3_113ars16_dt" points="116,190 162,214 274,190"/>
+  <circle cx="113" cy="186" r="5.5" fill="#111"/>
+  <circle cx="165" cy="186" r="5.5" fill="#111"/>
+  <circle cx="277" cy="186" r="5.5" fill="#111"/>
+  <g class="f3_113ars16_lb">
+    <text x="104" y="182" text-anchor="end">c</text>
+    <text x="121" y="222" text-anchor="start">b</text>
+    <text x="96" y="250" text-anchor="end">a</text>
+    <text x="167" y="206" text-anchor="middle">d</text>
+    <text x="222" y="206" text-anchor="middle">e</text>
+    <text x="287" y="196" text-anchor="start">f</text>
+    <text x="287" y="150" text-anchor="start">g</text>
+    <text x="338" y="126" text-anchor="start">h</text>
+    <text x="386" y="68" text-anchor="middle">i</text>
+    <text x="440" y="126" text-anchor="start">j</text>
+    <text x="512" y="126" text-anchor="start">k</text>
+  </g>
+  <text class="f3_113ars16_cn" x="388" y="219" text-anchor="middle">(C)</text>
+  <text class="f3_113ars16_cn" x="144" y="255">三鉸共線</text>
+</svg>
+<svg x="508" y="258" width="486" height="244.0" viewBox="62 45 478 240" overflow="visible">
+  <style>
+    .f4_113ars16_ln{fill:none;stroke:#111;stroke-width:2;stroke-linecap:square}
+    .f4_113ars16_th{fill:none;stroke:#111;stroke-width:1.3}
+    .f4_113ars16_dt{fill:none;stroke:#111;stroke-width:1.8;stroke-dasharray:3 4.5;stroke-linecap:butt}
+    .f4_113ars16_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+    .f4_113ars16_cn{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:23px}
+  </style>
+  <defs>
+    <marker id="f4_113ars16_ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+  <g class="f4_113ars16_ln">
+    <line x1="113" y1="186" x2="113" y2="237"/>
+    <line x1="113" y1="186" x2="277" y2="186"/>
+    <line x1="277" y1="128" x2="277" y2="237"/>
+    <polyline points="277,128 386,75 495,128"/>
+    <line x1="495" y1="128" x2="495" y2="237"/>
+  </g>
+  <circle cx="113" cy="243" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+  <polygon points="113,249 93,259 133,259" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="92" y="259" width="42" height="2.6" fill="#111"/>
+  <g class="f4_113ars16_th">
+    <line x1="93" y1="273" x2="104" y2="262" />
+    <line x1="102" y1="273" x2="113" y2="262" />
+    <line x1="111" y1="273" x2="122" y2="262" />
+    <line x1="120" y1="273" x2="131" y2="262" />
+    <line x1="129" y1="273" x2="140" y2="262" />
+  </g>
+  <circle cx="277" cy="243" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+  <polygon points="277,249 257,259 297,259" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="256" y="259" width="42" height="2.6" fill="#111"/>
+  <g class="f4_113ars16_th">
+    <line x1="257" y1="273" x2="268" y2="262" />
+    <line x1="266" y1="273" x2="277" y2="262" />
+    <line x1="275" y1="273" x2="286" y2="262" />
+    <line x1="284" y1="273" x2="295" y2="262" />
+    <line x1="293" y1="273" x2="304" y2="262" />
+  </g>
+  <circle cx="495" cy="243" r="6" fill="#fff" stroke="#111" stroke-width="2"/>
+  <polygon points="495,249 475,259 515,259" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="474" y="259" width="42" height="2.6" fill="#111"/>
+  <g class="f4_113ars16_th">
+    <line x1="475" y1="273" x2="486" y2="262" />
+    <line x1="484" y1="273" x2="495" y2="262" />
+    <line x1="493" y1="273" x2="504" y2="262" />
+    <line x1="502" y1="273" x2="513" y2="262" />
+    <line x1="511" y1="273" x2="522" y2="262" />
+  </g>
+  <g stroke="#111" stroke-width="2.4" fill="none">
+    <line x1="73" y1="214" x2="110" y2="214" marker-end="url(#f4_113ars16_ar)"/>
+    <line x1="237" y1="128" x2="274" y2="128" marker-end="url(#f4_113ars16_ar)"/>
+    <line x1="165" y1="148" x2="165" y2="183" marker-end="url(#f4_113ars16_ar)"/>
+    <line x1="220" y1="148" x2="220" y2="183" marker-end="url(#f4_113ars16_ar)"/>
+    <line x1="334" y1="58" x2="334" y2="98" marker-end="url(#f4_113ars16_ar)"/>
+    <line x1="442" y1="58" x2="442" y2="99" marker-end="url(#f4_113ars16_ar)"/>
+  </g>
+  <polyline class="f4_113ars16_dt" points="390,79 426,118 492,131"/>
+  <circle cx="386" cy="75" r="5.5" fill="#111"/>
+  <circle cx="442" cy="102" r="5.5" fill="#111"/>
+  <circle cx="495" cy="128" r="5.5" fill="#111"/>
+  <g class="f4_113ars16_lb">
+    <text x="104" y="182" text-anchor="end">c</text>
+    <text x="121" y="222" text-anchor="start">b</text>
+    <text x="96" y="250" text-anchor="end">a</text>
+    <text x="167" y="206" text-anchor="middle">d</text>
+    <text x="222" y="206" text-anchor="middle">e</text>
+    <text x="287" y="196" text-anchor="start">f</text>
+    <text x="287" y="150" text-anchor="start">g</text>
+    <text x="338" y="126" text-anchor="start">h</text>
+    <text x="386" y="68" text-anchor="middle">i</text>
+    <text x="440" y="126" text-anchor="start">j</text>
+    <text x="512" y="126" text-anchor="start">k</text>
+  </g>
+  <text class="f4_113ars16_cn" x="388" y="219" text-anchor="middle">(D)</text>
+  <text class="f4_113ars16_cn" x="407" y="153">三鉸共線</text>
+</svg>
+</svg>

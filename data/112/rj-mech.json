@@ -34,7 +34,7 @@
    "mode": "review",
    "question": "下圖之梁受到三集中力之平面力系作用，將此平面力系化為在 B 點之等效合力（equivalent force）F_R 及力矩 M_B，求 F_R 及 M_B 之大小及方向。（25 分）",
    "question_image": "img/112-rj-mech-1-q.png",
-   "answer_image": "img/112-rj-mech-1-a.png",
+   "answer_image": "img/112-rj-mech-1-a.svg",
    "reference_answer": "（一）F_R 大小與方向 θ：\n1. 垂直分量：6 ＋ 6cos30° ＋ 8 ＝ 19.2 kN\n2. 水平分量：8 − 6sin30° ＝ 5 kN\n3. F_R ＝ √(19.2² ＋ 5²) ＝ 19.84 kN\n4. tanθ ＝ 19.2 / 5，故 θ ＝ 75.4°\n（二）力矩 M_B：\nM ＝ 6×6 ＋ (6cos30°)×2 ＝ 46.39 kN-m（逆時針）",
    "legal_source": "",
    "law_tags": [
@@ -86,7 +86,7 @@
    "mode": "review",
    "question": "下圖之桁架 ABCD 用來懸吊重為 80 kg 之圓柱。繩索跨過半徑為 100 mm 之無摩擦滑輪 B 及滑輪 C 將圓柱懸吊起來。略去桁架、繩索及滑輪的重量，求 A 點及 D 點水平及垂直反力：Ax, Ay, Dx, Dy。（25 分）",
    "question_image": "img/112-rj-mech-2-q.png",
-   "answer_image": "img/112-rj-mech-2-a.png",
+   "answer_image": "img/112-rj-mech-2-a.svg",
    "reference_answer": "（一）ABC 自由體：ΣM_C ＝ 0，80g × 0.8 ＝ A_y × 1.6，得 A_y ＝ 40g ＝ 392.4 N。\n（二）整體平衡：\n1. 垂直力平衡：A_y ＋ D_y ＝ 80g，代入 A_y ＝ 40g，得 D_y ＝ 40g ＝ 392.4 N。\n2. ΣM_D ＝ 0：A_x × 1.2 ＝ 80g × 1.7，得 A_x ≒ 113.3g ≒ 1111 N。\n3. ΣF_x ＝ 0：A_x ＝ D_x，故 D_x ＝ 1111 N。",
    "legal_source": "",
    "law_tags": [
@@ -139,7 +139,7 @@
    "mode": "review",
    "question": "下圖之梁 ABCD 受到分布載重作用：\n（一）求最大彎矩 M_max 及其位置。（15 分）\n（二）若 (V_B)右 為緊鄰 B 點右邊的剪力；(V_C)左 為緊鄰 C 點左邊的剪力，求 (V_C)左 − (V_B)右 之值。（5 分）\n（三）在 E 點（距 A 點 1 m），剪力圖上的斜率 ＝？彎矩圖上的斜率 ＝？（5 分）",
    "question_image": "img/112-rj-mech-3-q.png",
-   "answer_image": "img/112-rj-mech-3-a.png",
+   "answer_image": "img/112-rj-mech-3-a.svg",
    "reference_answer": "（一）最大彎矩 M_max 的大小與位置：\n1. 支承反力：ΣM_C ＝ 0，R_B × 2.4 ＝ (1/2 × 3.6 × 8000) × 0.6，得 R_B ＝ 3600 N（↑）；ΣF_y ＝ 0，R_B ＋ R_C ＝ 1/2 × 8000 × 3.6，得 R_C ＝ 10800 N（↑）。\n2. 設 M_max 發生在距離 A 點 x 處（該處斷面剪力為 0）：\n（1）1/2 × (8000/3.6 · x) × x ＝ R_B ＝ 3600，得 x ＝ 1.8 m。\n（2）ΣM_A ＝ 0：M_max ＋ R_B × 0.6 ＝ [1/2 × (8000/3.6 · x) × x] × (2x/3)\n　　M_max ＋ 3600 × 0.6 ＝ (8000/10.8) × 1.8³，得 M_max ＝ 2160 N-m。\n（二）由剪力彎矩圖可得知：(V_C)左 ＝ 6400 N、(V_B)右 ＝ 3200 N，故 (V_C)左 − (V_B)右 ＝ 6400 − 3200 ＝ 3200 N。\n（三）E 點的剪力圖斜率與彎矩圖斜率：\n1. 剪力圖斜率 t_V 大小 ＝ 該處均佈負載大小 ＝ 8000/3.6 ＝ 2222.2（為負斜率）。\n2. 彎矩圖斜率 t_m 大小 ＝ 該處剪力值大小：取 E 點左側自由體，ΣF_y ＝ 0，V_E ＋ 1/2 × (8000/3.6 × 1) × 1 ＝ R_B ＝ 3600，得 V_E ＝ 2488.9（為正斜率）。",
    "legal_source": "",
    "law_tags": [

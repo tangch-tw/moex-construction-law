@@ -1,0 +1,168 @@
+<svg width="1000" height="359" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 359" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+
+<svg x="0" y="0" width="548" height="359" viewBox="0 0 548 359" overflow="visible">
+  <defs>
+    <marker id="f1_112l4m1_ah" markerWidth="9" markerHeight="9" refX="8.2" refY="3.2" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8.4,3.2 L0,6.4 z" fill="#111"/>
+    </marker>
+    <marker id="f1_112l4m1_dh" markerWidth="8" markerHeight="8" refX="7" refY="2.6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,2.6 L0,5.2 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f1_112l4m1_ln{fill:none;stroke:#111;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+    .f1_112l4m1_th{fill:none;stroke:#111;stroke-width:1.2}
+    .f1_112l4m1_ar{fill:none;stroke:#111;stroke-width:2.4;marker-end:url(#f1_112l4m1_ah)}
+    .f1_112l4m1_dm{fill:none;stroke:#111;stroke-width:1.2;marker-start:url(#f1_112l4m1_dh);marker-end:url(#f1_112l4m1_dh)}
+    .f1_112l4m1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+    .f1_112l4m1_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px;font-style:italic}
+  </style>
+
+  <!-- frame a-b-c-e -->
+  <g class="f1_112l4m1_ln">
+    <line x1="163" y1="225" x2="163" y2="43"/>
+    <line x1="163" y1="43" x2="343" y2="43"/>
+    <line x1="343" y1="43" x2="433" y2="225"/>
+  </g>
+
+  <!-- roller support at a -->
+  <circle cx="163" cy="234" r="9" fill="#fff" stroke="#111" stroke-width="2.2"/>
+  <line x1="140" y1="245" x2="186" y2="245" class="f1_112l4m1_ln"/>
+  <g class="f1_112l4m1_th">
+    <line x1="146" y1="261" x2="162" y2="245"/>
+    <line x1="154" y1="261" x2="170" y2="245"/>
+    <line x1="162" y1="261" x2="178" y2="245"/>
+    <line x1="170" y1="261" x2="184" y2="246"/>
+    <line x1="140" y1="258" x2="153" y2="245"/>
+  </g>
+
+  <!-- pin support at e -->
+  <path d="M433,227 L420,246 L446,246 z" fill="#fff" stroke="#111" stroke-width="2.2"/>
+  <line x1="412" y1="246" x2="456" y2="246" class="f1_112l4m1_ln"/>
+  <g class="f1_112l4m1_th">
+    <line x1="416" y1="262" x2="432" y2="246"/>
+    <line x1="424" y1="262" x2="440" y2="246"/>
+    <line x1="432" y1="262" x2="448" y2="246"/>
+    <line x1="440" y1="262" x2="455" y2="247"/>
+    <line x1="412" y1="258" x2="424" y2="246"/>
+  </g>
+
+  <!-- reactions -->
+  <line x1="163" y1="298" x2="163" y2="250" class="f1_112l4m1_ar"/>
+  <line x1="433" y1="298" x2="433" y2="251" class="f1_112l4m1_ar"/>
+  <line x1="389" y1="226" x2="433" y2="226" class="f1_112l4m1_ar"/>
+
+  <!-- loads -->
+  <line x1="163" y1="43" x2="112" y2="43" class="f1_112l4m1_ar"/>
+  <line x1="388" y1="72" x2="388" y2="132" class="f1_112l4m1_ar"/>
+
+  <!-- horizontal dimension -->
+  <g class="f1_112l4m1_th">
+    <line x1="163" y1="252" x2="163" y2="308"/>
+    <line x1="343" y1="286" x2="343" y2="308"/>
+    <line x1="388" y1="286" x2="388" y2="308"/>
+    <line x1="433" y1="252" x2="433" y2="308"/>
+  </g>
+  <g class="f1_112l4m1_dm">
+    <line x1="163" y1="302" x2="343" y2="302"/>
+    <line x1="343" y1="302" x2="388" y2="302"/>
+    <line x1="388" y1="302" x2="433" y2="302"/>
+  </g>
+
+  <!-- vertical dimension -->
+  <g class="f1_112l4m1_th">
+    <line x1="441" y1="43" x2="483" y2="43"/>
+    <line x1="455" y1="133" x2="483" y2="133"/>
+    <line x1="441" y1="225" x2="483" y2="225"/>
+  </g>
+  <g class="f1_112l4m1_dm">
+    <line x1="470" y1="43" x2="470" y2="133"/>
+    <line x1="470" y1="133" x2="470" y2="225"/>
+  </g>
+
+  <!-- labels -->
+  <g class="f1_112l4m1_lb">
+    <text x="163" y="33" text-anchor="middle">b</text>
+    <text x="343" y="33" text-anchor="middle">c</text>
+    <text x="152" y="220" text-anchor="end">a</text>
+    <text x="444" y="220">e</text>
+  </g>
+  <text class="f1_112l4m1_lb" x="105" y="50" text-anchor="end">10<tspan font-style="italic">kN</tspan></text>
+  <text class="f1_112l4m1_lb" x="398" y="64" text-anchor="middle">8<tspan font-style="italic">kN</tspan></text>
+  <text class="f1_112l4m1_it" x="156" y="294" text-anchor="end">R<tspan dy="6" font-size="14">a</tspan><tspan dy="-6"> </tspan></text>
+  <text class="f1_112l4m1_it" x="442" y="294">R<tspan dy="6" font-size="14">e</tspan><tspan dy="-6"> </tspan></text>
+  <text class="f1_112l4m1_it" x="378" y="221" text-anchor="end">H<tspan dy="6" font-size="14">e</tspan><tspan dy="-6"> </tspan></text>
+  <text class="f1_112l4m1_it" x="492" y="95">2m</text>
+  <text class="f1_112l4m1_it" x="492" y="186">2m</text>
+  <text class="f1_112l4m1_it" x="253" y="296" text-anchor="middle">4m</text>
+  <text class="f1_112l4m1_it" x="365" y="296" text-anchor="middle">1m</text>
+  <text class="f1_112l4m1_it" x="411" y="296" text-anchor="middle">1m</text>
+</svg>
+
+<line x1="548" y1="25" x2="548" y2="306" stroke="#111" stroke-width="1"/>
+
+<svg x="548" y="0" width="452" height="359" viewBox="548 0 452 359" overflow="visible">
+  <defs>
+    <marker id="f2_112l4m1_ah" markerWidth="9" markerHeight="9" refX="8.2" refY="3.2" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8.4,3.2 L0,6.4 z" fill="#111"/>
+    </marker>
+    <marker id="f2_112l4m1_dh" markerWidth="8" markerHeight="8" refX="7" refY="2.6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,2.6 L0,5.2 z" fill="#111"/>
+    </marker>
+    <marker id="f2_112l4m1_mh" markerWidth="9" markerHeight="9" refX="7.5" refY="3.2" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8.4,3.2 L0,6.4 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f2_112l4m1_ln{fill:none;stroke:#111;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+    .f2_112l4m1_th{fill:none;stroke:#111;stroke-width:1.2}
+    .f2_112l4m1_ar{fill:none;stroke:#111;stroke-width:2.4;marker-end:url(#f2_112l4m1_ah)}
+    .f2_112l4m1_dm{fill:none;stroke:#111;stroke-width:1.2;marker-start:url(#f2_112l4m1_dh);marker-end:url(#f2_112l4m1_dh)}
+    .f2_112l4m1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+    .f2_112l4m1_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px;font-style:italic}
+  </style>
+
+  <!-- free body a-b-c -->
+  <g class="f2_112l4m1_ln">
+    <line x1="688" y1="225" x2="688" y2="43"/>
+    <line x1="688" y1="43" x2="868" y2="43"/>
+  </g>
+
+  <!-- roller support at a -->
+  <circle cx="688" cy="234" r="9" fill="#fff" stroke="#111" stroke-width="2.2"/>
+  <line x1="665" y1="245" x2="711" y2="245" class="f2_112l4m1_ln"/>
+  <g class="f2_112l4m1_th">
+    <line x1="671" y1="261" x2="687" y2="245"/>
+    <line x1="679" y1="261" x2="695" y2="245"/>
+    <line x1="687" y1="261" x2="703" y2="245"/>
+    <line x1="695" y1="261" x2="709" y2="246"/>
+    <line x1="665" y1="258" x2="678" y2="245"/>
+  </g>
+  <line x1="688" y1="298" x2="688" y2="250" class="f2_112l4m1_ar"/>
+
+  <!-- actions at cut c -->
+  <line x1="688" y1="43" x2="637" y2="43" class="f2_112l4m1_ar"/>
+  <line x1="869" y1="43" x2="928" y2="43" class="f2_112l4m1_ar"/>
+  <line x1="866" y1="50" x2="866" y2="99" class="f2_112l4m1_ar"/>
+  <path d="M893,68 C905,56 905,38 898,28" class="f2_112l4m1_th" stroke-width="2.4" marker-end="url(#f2_112l4m1_mh)"/>
+
+  <!-- dimension -->
+  <g class="f2_112l4m1_th">
+    <line x1="688" y1="252" x2="688" y2="308"/>
+    <line x1="868" y1="286" x2="868" y2="308"/>
+  </g>
+  <line x1="688" y1="302" x2="868" y2="302" class="f2_112l4m1_dm"/>
+
+  <!-- labels -->
+  <g class="f2_112l4m1_lb">
+    <text x="688" y="33" text-anchor="middle">b</text>
+    <text x="858" y="31" text-anchor="end">c</text>
+    <text x="698" y="220">a</text>
+  </g>
+  <text class="f2_112l4m1_lb" x="630" y="50" text-anchor="end">10<tspan font-style="italic">kN</tspan></text>
+  <text class="f2_112l4m1_it" x="681" y="294" text-anchor="end">R<tspan dy="6" font-size="14">a</tspan><tspan dy="-6"> = 8</tspan></text>
+  <text class="f2_112l4m1_it" x="884" y="92">M<tspan dy="6" font-size="14">c</tspan><tspan dy="-6"> </tspan></text>
+  <text class="f2_112l4m1_it" x="778" y="296" text-anchor="middle">4m</text>
+</svg>
+</svg>

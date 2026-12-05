@@ -1,0 +1,191 @@
+<svg width="1000" height="430" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="0" y="0" width="520" height="430" viewBox="0 0 520 430" overflow="visible">
+  <defs>
+    <marker id="f1_112rjm2_ah" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="7" markerHeight="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L12,5 L0,10 z" fill="#111"/>
+    </marker>
+    <marker id="f1_112rjm2_ahd" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="6" markerHeight="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L12,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f1_112rjm2_ln{fill:none;stroke:#111;stroke-width:2}
+    .f1_112rjm2_th{fill:none;stroke:#111;stroke-width:1.4}
+    .f1_112rjm2_ar{fill:none;stroke:#111;stroke-width:2;marker-end:url(#f1_112rjm2_ah)}
+    .f1_112rjm2_dm{fill:none;stroke:#111;stroke-width:1.4;marker-end:url(#f1_112rjm2_ahd)}
+    .f1_112rjm2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f1_112rjm2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <g class="f1_112rjm2_ln">
+    <path d="M103.1,72.1 L402.4,72.1" />
+    <path d="M103.1,82.1 L402.4,82.1" />
+    <path d="M103.1,72.1 A5.0,5.0 0 0 0 103.1,82.1" fill="none"/>
+    <line x1="110.4" y1="303.7" x2="419.7" y2="72.4"/>
+    <line x1="110.4" y1="314.9" x2="419.7" y2="83.6"/>
+    <path d="M110.4,303.7 A5.6,5.6 0 0 0 110.4,314.9"/>
+  </g>
+  <g class="f1_112rjm2_ln" fill="#fff">
+    <circle cx="264.6" cy="77.6" r="19.2"/>
+    <circle cx="264.6" cy="77.6" r="14.6" fill="none"/>
+    <circle cx="419.7" cy="78.0" r="19.6"/>
+    <circle cx="419.7" cy="78.0" r="16.4" fill="none"/>
+  </g>
+  <g class="f1_112rjm2_ln">
+    <line x1="241.8" y1="72.1" x2="402.4" y2="72.1"/>
+    <line x1="241.8" y1="82.1" x2="402.4" y2="82.1"/>
+  </g>
+  <g class="f1_112rjm2_th">
+    <circle cx="264.6" cy="77.6" r="3.4" fill="#fff"/>
+    <circle cx="419.7" cy="78.0" r="3.4" fill="#fff"/>
+    <circle cx="110.4" cy="77.1" r="4.2" fill="#fff"/>
+    <circle cx="110.4" cy="309.3" r="4.2" fill="#fff"/>
+  </g>
+  <g class="f1_112rjm2_ln">
+    <line x1="264.6" y1="58.4" x2="419.7" y2="58.4"/>
+    <line x1="245.0" y1="77.6" x2="245.0" y2="191.6"/>
+  </g>
+  <path class="f1_112rjm2_ln" d="M238.8,207.1 L238.8,192.8 A6.2,6.2 0 0 1 251.2,192.8 L251.2,202.6" fill="none"/>
+  <line class="f1_112rjm2_ar" x1="438.9" y1="78.0" x2="438.9" y2="130.5"/>
+  <g class="f1_112rjm2_th">
+    <line x1="100.4" y1="62.0" x2="100.4" y2="92.2"/>
+    <line x1="90.4" y1="62.0" x2="84.0" y2="68.4"/>
+    <line x1="96.8" y1="62.0" x2="84.0" y2="74.8"/>
+    <line x1="100.4" y1="64.8" x2="84.0" y2="81.2"/>
+    <line x1="100.4" y1="71.2" x2="84.0" y2="87.6"/>
+    <line x1="100.4" y1="77.6" x2="85.8" y2="92.2"/>
+    <line x1="100.4" y1="84.0" x2="92.2" y2="92.2"/>
+    <line x1="100.4" y1="90.4" x2="98.6" y2="92.2"/>
+    <line x1="98.5" y1="296.5" x2="98.5" y2="323.9"/>
+    <line x1="89.4" y1="296.5" x2="83.0" y2="302.9"/>
+    <line x1="95.8" y1="296.5" x2="83.0" y2="309.3"/>
+    <line x1="98.5" y1="300.2" x2="83.0" y2="315.7"/>
+    <line x1="98.5" y1="306.6" x2="83.0" y2="322.1"/>
+    <line x1="98.5" y1="313.0" x2="87.6" y2="323.9"/>
+    <line x1="98.5" y1="319.4" x2="94.0" y2="323.9"/>
+  </g>
+  <g class="f1_112rjm2_ar">
+    <line x1="86.7" y1="76.6" x2="46.5" y2="76.6"/>
+    <line x1="109.5" y1="123.2" x2="109.5" y2="84.9"/>
+    <line x1="46.5" y1="308.4" x2="84.9" y2="308.4"/>
+    <line x1="110.4" y1="356.8" x2="110.4" y2="313.9"/>
+  </g>
+  <g class="f1_112rjm2_dm">
+    <line x1="63.9" y1="182.5" x2="63.9" y2="77.6"/>
+    <line x1="63.9" y1="197.1" x2="63.9" y2="310.2"/>
+  </g>
+  <g class="f1_112rjm2_th">
+    <line x1="109.5" y1="34.7" x2="109.5" y2="50.2"/>
+    <line x1="264.1" y1="34.7" x2="264.1" y2="50.2"/>
+    <line x1="418.8" y1="34.7" x2="418.8" y2="50.2"/>
+    <line x1="438.0" y1="34.7" x2="438.0" y2="50.2"/>
+  </g>
+  <g class="f1_112rjm2_dm">
+    <line x1="186.1" y1="42.4" x2="109.5" y2="42.4"/>
+    <line x1="188.0" y1="42.4" x2="264.1" y2="42.4"/>
+    <line x1="339.4" y1="42.4" x2="264.1" y2="42.4"/>
+    <line x1="341.2" y1="42.4" x2="418.8" y2="42.4"/>
+    <line x1="408.8" y1="42.4" x2="418.8" y2="42.4"/>
+    <line x1="412.4" y1="42.4" x2="438.0" y2="42.4"/>
+  </g>
+  <g>
+    <text class="f1_112rjm2_lb" font-size="19" x="187.0" y="34.7" text-anchor="middle">0.8<tspan font-style="italic">m</tspan></text>
+    <text class="f1_112rjm2_lb" font-size="19" x="341.2" y="34.7" text-anchor="middle">0.8<tspan font-style="italic">m</tspan></text>
+    <text class="f1_112rjm2_lb" font-size="19" x="432.5" y="29.2" text-anchor="middle">0.1<tspan font-style="italic">m</tspan></text>
+    <text class="f1_112rjm2_lb" font-size="19" x="56.6" y="193.4" text-anchor="end">1.2<tspan font-style="italic">m</tspan></text>
+  </g>
+  <g class="f1_112rjm2_lb" font-size="19">
+    <text x="116.8" y="97.6">A</text>
+    <text x="288.3" y="103.1">B</text>
+    <text x="444.3" y="84.9">C</text>
+    <text x="131.4" y="317.5">D</text>
+    <text x="438.9" y="155.1" text-anchor="middle">80<tspan font-style="italic">g</tspan></text>
+  </g>
+  <g>
+    <text class="f1_112rjm2_it" font-size="19" x="42.9" y="82.1" text-anchor="end">A<tspan dy="6" font-size="13">x</tspan><tspan dy="-6"> </tspan></text>
+    <text class="f1_112rjm2_it" font-size="19" x="116.8" y="138.7" text-anchor="start">A<tspan dy="6" font-size="13">y</tspan><tspan dy="-6"> </tspan></text>
+    <text class="f1_112rjm2_it" font-size="19" x="42.9" y="314.8" text-anchor="end">D<tspan dy="6" font-size="13">x</tspan><tspan dy="-6"> </tspan></text>
+    <text class="f1_112rjm2_it" font-size="19" x="117.7" y="355.8" text-anchor="start">D<tspan dy="6" font-size="13">y</tspan><tspan dy="-6"> </tspan></text>
+  </g>
+</svg>
+<svg x="460" y="0" width="540" height="180" viewBox="460 0 540 180" overflow="visible">
+  <defs>
+    <marker id="f2_112rjm2_ah" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="7" markerHeight="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L12,5 L0,10 z" fill="#111"/>
+    </marker>
+    <marker id="f2_112rjm2_ahd" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="6" markerHeight="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L12,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f2_112rjm2_ln{fill:none;stroke:#111;stroke-width:2}
+    .f2_112rjm2_th{fill:none;stroke:#111;stroke-width:1.4}
+    .f2_112rjm2_ar{fill:none;stroke:#111;stroke-width:2;marker-end:url(#f2_112rjm2_ah)}
+    .f2_112rjm2_dm{fill:none;stroke:#111;stroke-width:1.4;marker-end:url(#f2_112rjm2_ahd)}
+    .f2_112rjm2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f2_112rjm2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <rect class="f2_112rjm2_ln" x="551.1" y="73.9" width="321.2" height="10.0" rx="5.0"/>
+  <g class="f2_112rjm2_ar">
+    <line x1="551.1" y1="78.9" x2="510.9" y2="78.9"/>
+    <line x1="558.4" y1="125.0" x2="558.4" y2="83.0"/>
+    <line x1="711.7" y1="35.6" x2="711.7" y2="74.8"/>
+    <line x1="715.3" y1="78.9" x2="755.5" y2="78.9"/>
+    <line x1="869.5" y1="125.0" x2="869.5" y2="83.9"/>
+    <line x1="877.7" y1="78.9" x2="917.9" y2="78.9"/>
+  </g>
+  <g class="f2_112rjm2_th">
+    <line x1="556.6" y1="151.5" x2="556.6" y2="166.1"/>
+    <line x1="711.7" y1="151.5" x2="711.7" y2="166.1"/>
+    <line x1="869.5" y1="151.5" x2="869.5" y2="166.1"/>
+  </g>
+  <g class="f2_112rjm2_dm">
+    <line x1="633.2" y1="158.8" x2="556.6" y2="158.8"/>
+    <line x1="635.0" y1="158.8" x2="711.7" y2="158.8"/>
+    <line x1="789.2" y1="158.8" x2="711.7" y2="158.8"/>
+    <line x1="791.1" y1="158.8" x2="869.5" y2="158.8"/>
+  </g>
+  <g class="f2_112rjm2_lb" font-size="19">
+    <text x="634.1" y="151.5" text-anchor="middle">0.8<tspan font-style="italic">m</tspan></text>
+    <text x="790.1" y="151.5" text-anchor="middle">0.8<tspan font-style="italic">m</tspan></text>
+    <text x="711.7" y="30.1" text-anchor="middle">80<tspan font-style="italic">g</tspan></text>
+    <text x="764.6" y="103.1" text-anchor="middle">80<tspan font-style="italic">g</tspan></text>
+    <text x="709.9" y="103.1" text-anchor="middle">B</text>
+    <text x="864.1" y="104.9" text-anchor="end">C</text>
+  </g>
+  <g>
+    <text class="f2_112rjm2_it" font-size="19" x="521.9" y="65.7" text-anchor="start">A<tspan dy="6" font-size="13">x</tspan><tspan dy="-6"> </tspan></text>
+    <text class="f2_112rjm2_it" font-size="19" x="565.7" y="133.2" text-anchor="start">A<tspan dy="6" font-size="13">y</tspan><tspan dy="-6"> </tspan></text>
+  </g>
+</svg>
+<svg x="560" y="180" width="440" height="250" viewBox="560 180 440 250" overflow="visible">
+  <defs>
+    <marker id="f3_112rjm2_ah" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="7" markerHeight="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L12,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f3_112rjm2_ln{fill:none;stroke:#111;stroke-width:2}
+    .f3_112rjm2_cb{fill:none;stroke:#111;stroke-width:3}
+    .f3_112rjm2_ar{fill:none;stroke:#111;stroke-width:2;marker-end:url(#f3_112rjm2_ah)}
+    .f3_112rjm2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <circle class="f3_112rjm2_ln" cx="711.2" cy="310.2" r="66.6"/>
+  <circle class="f3_112rjm2_ln" cx="711.2" cy="310.2" r="52.9"/>
+  <circle cx="711.2" cy="310.2" r="4.6" fill="#111"/>
+  <path class="f3_112rjm2_cb" d="M645.4,338.5 A71.6,71.6 0 0 1 736.8,243.3"/>
+  <g class="f3_112rjm2_ar">
+    <line x1="645.4" y1="338.5" x2="644.5" y2="383.2"/>
+    <line x1="742.7" y1="246.4" x2="781.0" y2="246.4"/>
+    <line x1="750.0" y1="312.0" x2="720.8" y2="312.0"/>
+    <line x1="712.6" y1="353.1" x2="712.6" y2="319.3"/>
+  </g>
+  <g class="f3_112rjm2_lb" font-size="19">
+    <text x="647.8" y="410.6" text-anchor="middle">80<tspan font-style="italic">g</tspan></text>
+    <text x="786.5" y="253.6">80<tspan font-style="italic">g</tspan></text>
+    <text x="744.5" y="299.3" text-anchor="middle">80<tspan font-style="italic">g</tspan></text>
+    <text x="708.0" y="354.0" text-anchor="end">80<tspan font-style="italic">g</tspan></text>
+    <text x="704.4" y="314.8" text-anchor="end">B</text>
+  </g>
+</svg>
+</svg>

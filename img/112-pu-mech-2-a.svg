@@ -1,0 +1,77 @@
+<svg width="1000" height="323" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 323" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+
+<svg x="0" y="0" width="480" height="323" viewBox="0 0 480 323" overflow="visible">
+  <defs>
+    <marker id="f1_112pum2_ah" markerWidth="9" markerHeight="9" refX="8.2" refY="3.2" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8.4,3.2 L0,6.4 z" fill="#111"/>
+    </marker>
+    <marker id="f1_112pum2_ca" markerWidth="8" markerHeight="8" refX="6.5" refY="2.4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L6.6,2.4 L0,4.8 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f1_112pum2_fr{fill:none;stroke:#111;stroke-width:3.4;marker-end:url(#f1_112pum2_ah)}
+    .f1_112pum2_arc{fill:none;stroke:#111;stroke-width:1.3;marker-start:url(#f1_112pum2_ca);marker-end:url(#f1_112pum2_ca)}
+    .f1_112pum2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:22px;font-style:italic}
+    .f1_112pum2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:22px}
+  </style>
+
+  <!-- angle arcs at joint E -->
+  <path d="M224,98 A50,50 0 0 1 297,113" class="f1_112pum2_arc"/>
+  <path d="M232,109 A36,36 0 0 0 254,174" class="f1_112pum2_arc"/>
+  <path d="M285,120 A36,36 0 0 1 254,174" class="f1_112pum2_arc"/>
+
+  <!-- force vectors at joint E -->
+  <line x1="247" y1="128" x2="195" y2="60" class="f1_112pum2_fr"/>
+  <line x1="264" y1="132" x2="339" y2="89" class="f1_112pum2_fr"/>
+  <line x1="254" y1="150" x2="254" y2="240" class="f1_112pum2_fr"/>
+  <circle cx="254" cy="138" r="7" fill="#111"/>
+
+  <!-- labels -->
+  <text class="f1_112pum2_it" x="201" y="48" text-anchor="end">T<tspan dy="7" font-size="16">BE</tspan><tspan dy="-7"> </tspan></text>
+  <text class="f1_112pum2_it" x="346" y="84">T<tspan dy="7" font-size="16">DE</tspan><tspan dy="-7"> </tspan></text>
+  <text class="f1_112pum2_it" x="256" y="126" text-anchor="middle">E</text>
+  <text class="f1_112pum2_it" x="254" y="264" text-anchor="middle">w</text>
+  <text class="f1_112pum2_lb" x="274" y="77" text-anchor="middle">96.87°</text>
+  <text class="f1_112pum2_lb" x="216" y="157" text-anchor="end">143.13°</text>
+  <text class="f1_112pum2_lb" x="296" y="159">120°</text>
+</svg>
+
+<svg x="480" y="0" width="520" height="323" viewBox="480 0 520 323" overflow="visible">
+  <defs>
+    <marker id="f2_112pum2_ah" markerWidth="9" markerHeight="9" refX="8.2" refY="3.2" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8.4,3.2 L0,6.4 z" fill="#111"/>
+    </marker>
+    <marker id="f2_112pum2_ca" markerWidth="8" markerHeight="8" refX="6.5" refY="2.4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L6.6,2.4 L0,4.8 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f2_112pum2_fr{fill:none;stroke:#111;stroke-width:3.4;marker-end:url(#f2_112pum2_ah)}
+    .f2_112pum2_arc{fill:none;stroke:#111;stroke-width:1.3;marker-start:url(#f2_112pum2_ca);marker-end:url(#f2_112pum2_ca)}
+    .f2_112pum2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:22px;font-style:italic}
+    .f2_112pum2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:22px}
+  </style>
+
+  <!-- angle arcs at joint B -->
+  <path d="M682,154 A50,50 0 0 1 775,129" class="f2_112pum2_arc"/>
+  <path d="M767,134 A41,41 0 0 1 757,187" class="f2_112pum2_arc"/>
+  <path d="M757,187 A41,41 0 0 1 691,154" class="f2_112pum2_arc"/>
+
+  <!-- force vectors at joint B -->
+  <line x1="720" y1="154" x2="630" y2="154" class="f2_112pum2_fr"/>
+  <line x1="741" y1="149" x2="817" y2="105" class="f2_112pum2_fr"/>
+  <line x1="739" y1="164" x2="791" y2="232" class="f2_112pum2_fr"/>
+  <circle cx="732" cy="154" r="7" fill="#111"/>
+
+  <!-- labels -->
+  <text class="f2_112pum2_it" x="627" y="149" text-anchor="end">T<tspan dy="7" font-size="16">AB</tspan><tspan dy="-7"> </tspan></text>
+  <text class="f2_112pum2_it" x="823" y="101">T<tspan dy="7" font-size="16">BC</tspan><tspan dy="-7"> </tspan></text>
+  <text class="f2_112pum2_it" x="796" y="257">T<tspan dy="7" font-size="16">BE</tspan><tspan dy="-7"> </tspan></text>
+  <text class="f2_112pum2_it" x="733" y="140" text-anchor="middle">B</text>
+  <text class="f2_112pum2_lb" x="729" y="93" text-anchor="middle">150°</text>
+  <text class="f2_112pum2_lb" x="775" y="169">83.13°</text>
+  <text class="f2_112pum2_lb" x="742" y="214" text-anchor="end">126.87°</text>
+</svg>
+</svg>

@@ -87,7 +87,7 @@
    "mode": "review",
    "question": "如圖所示之簡單桁架系統，D 點為滾支承而 F 點為鉸支承。若 A、B 及 C 三個節點上各承受一集中載重，各施力大小請參考下圖所示，試回答下列問題：\n（一）D 及 F 點之支承反力為何？（10 分）\n（二）各桿件內力分別為何？（15 分）",
    "question_image": "img/112-lo3-struct-2-q.png",
-   "answer_image": "img/112-lo3-struct-2-a.png",
+   "answer_image": "img/112-lo3-struct-2-a.svg",
    "reference_answer": "（一）計算支承反力：\n1. ΣM_D ＝ 0：R_F × 12 ＝ 2×6 ＋ 1×12，得 R_F ＝ 2 kN（↑）。\n2. ΣF_y ＝ 0：R_D ＋ 2 ＝ 1 ＋ 2 ＋ 1，得 R_D ＝ 2 kN（↑）。\n3. ΣF_x ＝ 0：H_F ＝ 0。\n（二）以節點法計算各桿內力（正號為拉力、負號為壓力）：\n上弦桿 AB ＝ 0、BC ＝ 0；\n豎桿 AD ＝ −1 kN、BE ＝ 0、CF ＝ −1 kN；\n下弦桿 DE ＝ ＋2 kN、EF ＝ ＋2 kN；\n斜桿 DB ＝ −√5 kN、BF ＝ −√5 kN。",
    "legal_source": "",
    "law_tags": [
