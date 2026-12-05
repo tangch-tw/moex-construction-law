@@ -1,0 +1,100 @@
+<svg width="546" height="250" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 546 250" role="img"
+     aria-label="客房層空調系統圖：外氣 OA 經外氣空調箱 MAU 處理後送風併入主管，回風 RA 經循環空調箱 RCU 處理後送入客房層送風主管，主管分送至各送風口 SA，右側設一台小風管式冷風機組 FCU">
+  <style>
+    .g3_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .g3_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .g3_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+    .g3_ts{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111}
+  </style>
+  <defs>
+    <marker id="g3_ch" viewBox="0 0 9 14" refX="8.5" refY="7" markerWidth="9" markerHeight="14"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0.5,0.5 L8.5,7 L0.5,13.5" fill="none" stroke="#111" stroke-width="1.4" stroke-linejoin="miter"/>
+    </marker>
+  </defs>
+  <g transform="translate(1,2)">
+
+  <!-- 客房層區塊 -->
+  <rect class="g3_ln" x="241.5" y="12" width="294" height="156.75"/>
+  <line class="g3_ln" x1="241.5" y1="58.1" x2="535.5" y2="58.1"/>
+
+  <!-- 循環空調箱 RCU -->
+  <rect class="g3_ln" x="96.8" y="8.3" width="83.3" height="51.7"/>
+  <text class="g3_tx" x="138.4" y="40" text-anchor="middle">RCU</text>
+
+  <!-- 回風進 RCU -->
+  <line class="g3_ln" x1="64.5" y1="33.8" x2="96.8" y2="33.8" marker-end="url(#g3_ch)"/>
+  <line class="g3_ln" x1="64.5" y1="33.8" x2="64.5" y2="82.5"/>
+  <line class="g3_ln" x1="223.5" y1="82.5" x2="159" y2="82.5" marker-end="url(#g3_ch)"/>
+  <line class="g3_ln" x1="159" y1="82.5" x2="64.5" y2="82.5"/>
+
+  <!-- 客房層回風 RA 回到主回風管 -->
+  <line class="g3_ln" x1="223.5" y1="50.3" x2="223.5" y2="82.5"/>
+  <line class="g3_ln" x1="223.5" y1="50.3" x2="268.5" y2="50.3"/>
+  <line class="g3_ln" x1="268.5" y1="50.3" x2="268.5" y2="66.8"/>
+
+  <!-- RCU 送風主管 -->
+  <line class="g3_ln" x1="180.1" y1="33" x2="229.5" y2="33" marker-end="url(#g3_ch)"/>
+  <line class="g3_ln" x1="229.5" y1="33" x2="404.3" y2="33"/>
+
+  <!-- 外氣空調箱 MAU -->
+  <rect class="g3_ln" x="69.8" y="103.5" width="106.5" height="66"/>
+  <text class="g3_tx" x="123" y="141" text-anchor="middle">MAU</text>
+  <text class="g3_tx" x="8.3" y="143.3">OA</text>
+  <line class="g3_ln" x1="38" y1="136.5" x2="51.8" y2="136.5" marker-end="url(#g3_ch)"/>
+
+  <!-- MAU 送風併入主回風管 -->
+  <line class="g3_ln" x1="176.3" y1="137.3" x2="204.8" y2="137.3"/>
+  <line class="g3_ln" x1="204.8" y1="137.3" x2="204.8" y2="82.5" marker-end="url(#g3_ch)"/>
+  <text class="g3_tx" x="203.3" y="157.5" text-anchor="middle">SA</text>
+
+  <!-- 各支管下降至天花送風口 -->
+  <line class="g3_ln" x1="313.9" y1="33" x2="313.9" y2="66.8"/>
+  <line class="g3_ln" x1="359.3" y1="33" x2="359.3" y2="66.8"/>
+  <line class="g3_ln" x1="404.3" y1="33" x2="404.3" y2="66.8"/>
+
+  <!-- FCU 及其兩側支管 -->
+  <rect class="g3_ln" x="455.3" y="23.3" width="42" height="21"/>
+  <text class="g3_ts" x="476.3" y="39" text-anchor="middle">FCU</text>
+  <line class="g3_ln" x1="445.9" y1="33.8" x2="455.3" y2="33.8"/>
+  <line class="g3_ln" x1="445.9" y1="33.8" x2="445.9" y2="66.8"/>
+  <line class="g3_ln" x1="497.3" y1="33.8" x2="507.4" y2="33.8"/>
+  <line class="g3_ln" x1="507.4" y1="33.8" x2="507.4" y2="66.8"/>
+
+  <!-- 送風口／回風口 -->
+  <g class="g3_hv">
+    <line x1="261" y1="66.8" x2="276" y2="66.8"/>
+    <line x1="306.4" y1="66.8" x2="321.4" y2="66.8"/>
+    <line x1="351.8" y1="66.8" x2="366.8" y2="66.8"/>
+    <line x1="396.8" y1="66.8" x2="411.8" y2="66.8"/>
+    <line x1="438.4" y1="66.8" x2="453.4" y2="66.8"/>
+    <line x1="499.9" y1="66.8" x2="514.9" y2="66.8"/>
+  </g>
+
+  <!-- 送風 SA -->
+  <g class="g3_ln">
+    <line x1="313.9" y1="69.8" x2="313.9" y2="83.3" marker-end="url(#g3_ch)"/>
+    <line x1="359.3" y1="69.8" x2="359.3" y2="83.3" marker-end="url(#g3_ch)"/>
+    <line x1="403.9" y1="69.8" x2="403.9" y2="83.3" marker-end="url(#g3_ch)"/>
+    <line x1="445.9" y1="69.8" x2="445.9" y2="83.3" marker-end="url(#g3_ch)"/>
+    <line x1="507.4" y1="69.8" x2="507.4" y2="83.3" marker-end="url(#g3_ch)"/>
+  </g>
+  <g class="g3_tx" text-anchor="middle">
+    <text x="313.9" y="103.5">SA</text>
+    <text x="359.3" y="103.5">SA</text>
+    <text x="403.9" y="103.5">SA</text>
+    <text x="445.9" y="103.5">SA</text>
+    <text x="507.4" y="103.5">SA</text>
+  </g>
+
+  <!-- 回風 RA -->
+  <path class="g3_ln" d="M273,103.5 Q257,92 268,79" marker-end="url(#g3_ch)"/>
+  <text class="g3_tx" x="279.8" y="123" text-anchor="middle">RA</text>
+
+  <!-- 圖例 -->
+  <text class="g3_tx" x="40.5" y="205.5">MAU</text>
+  <text class="g3_tx" x="103.5" y="205.5">外氣空調箱</text>
+  <text class="g3_tx" x="40.5" y="232.5">RCU</text>
+  <text class="g3_tx" x="103.5" y="232.5">循環空調箱</text>
+  </g>
+</svg>

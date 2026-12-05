@@ -1,0 +1,97 @@
+<svg width="458" height="508" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 458 508" role="img"
+     aria-label="圖一桁架。節點 A 與 B 位於底部相距 3 公尺，F 在 A 上方 2 公尺、C 在 B 上方 2 公尺，E 與 D 位於頂部、較 F 與 C 高 1 公尺，水平方向自左而右各相距 1 公尺。桿件為 A-F、B-C、F-E、E-D、D-C、F-D、E-C、A-D、B-E。節點 E 與 D 各承受 4 kN 向下集中載重。A 為鉸支承，B 為滾支承。">
+  <style>
+    .g36_mb{fill:none;stroke:#111;stroke-width:2.6}
+    .g36_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .g36_dim{fill:none;stroke:#111;stroke-width:1}
+    .g36_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .g36_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111}
+    .g36_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:21px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="g36_ar" viewBox="0 0 11 11" refX="11" refY="5.5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L11,5.5 L0,11 z" fill="#111"/>
+    </marker>
+    <marker id="g36_dm" viewBox="0 0 9 9" refX="9" refY="4.5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- 桿件 -->
+  <line class="g36_mb" x1="90" y1="410" x2="90" y2="230"/>
+  <line class="g36_mb" x1="360" y1="410" x2="360" y2="230"/>
+  <line class="g36_mb" x1="90" y1="230" x2="180" y2="140"/>
+  <line class="g36_mb" x1="270" y1="140" x2="360" y2="230"/>
+  <line class="g36_mb" x1="180" y1="140" x2="270" y2="140"/>
+  <line class="g36_mb" x1="90" y1="230" x2="270" y2="140"/>
+  <line class="g36_mb" x1="180" y1="140" x2="360" y2="230"/>
+  <line class="g36_mb" x1="90" y1="410" x2="270" y2="140"/>
+  <line class="g36_mb" x1="360" y1="410" x2="180" y2="140"/>
+
+  <!-- A 鉸支承 -->
+  <path class="g36_ln" d="M90,412 L78,440 L102,440 Z"/>
+  <line class="g36_hv" x1="66" y1="442" x2="114" y2="442"/>
+  <g class="g36_dim">
+    <line x1="67" y1="444" x2="57" y2="454"/>
+    <line x1="79" y1="444" x2="69" y2="454"/>
+    <line x1="91" y1="444" x2="81" y2="454"/>
+    <line x1="103" y1="444" x2="93" y2="454"/>
+    <line x1="114" y1="444" x2="104" y2="454"/>
+  </g>
+
+  <!-- B 滾支承 -->
+  <circle class="g36_ln" cx="360" cy="424" r="11"/>
+  <line class="g36_hv" x1="334" y1="442" x2="386" y2="442"/>
+  <g class="g36_dim">
+    <line x1="335" y1="444" x2="325" y2="454"/>
+    <line x1="347" y1="444" x2="337" y2="454"/>
+    <line x1="359" y1="444" x2="349" y2="454"/>
+    <line x1="371" y1="444" x2="361" y2="454"/>
+    <line x1="383" y1="444" x2="373" y2="454"/>
+  </g>
+
+  <!-- 節點標示 -->
+  <text class="g36_it" x="194" y="128">E</text>
+  <text class="g36_it" x="286" y="126">D</text>
+  <text class="g36_it" x="76" y="228" text-anchor="end">F</text>
+  <text class="g36_it" x="372" y="250">C</text>
+  <text class="g36_it" x="76" y="398" text-anchor="end">A</text>
+  <text class="g36_it" x="376" y="395">B</text>
+
+  <!-- 4 kN 集中載重 -->
+  <line class="g36_ln" x1="180" y1="66" x2="180" y2="136" marker-end="url(#g36_ar)"/>
+  <line class="g36_ln" x1="270" y1="66" x2="270" y2="136" marker-end="url(#g36_ar)"/>
+  <text class="g36_tx" x="180" y="55" text-anchor="middle">4 kN</text>
+  <text class="g36_tx" x="270" y="55" text-anchor="middle">4 kN</text>
+
+  <!-- 水平尺寸 1 m × 3 -->
+  <g class="g36_dim">
+    <line x1="90" y1="80" x2="90" y2="206"/>
+    <line x1="360" y1="80" x2="360" y2="206"/>
+    <line x1="118" y1="93" x2="92" y2="93" marker-end="url(#g36_dm)"/>
+    <line x1="152" y1="93" x2="178" y2="93" marker-end="url(#g36_dm)"/>
+    <line x1="208" y1="93" x2="182" y2="93" marker-end="url(#g36_dm)"/>
+    <line x1="242" y1="93" x2="268" y2="93" marker-end="url(#g36_dm)"/>
+    <line x1="298" y1="93" x2="272" y2="93" marker-end="url(#g36_dm)"/>
+    <line x1="332" y1="93" x2="358" y2="93" marker-end="url(#g36_dm)"/>
+  </g>
+  <text class="g36_tx" x="135" y="100" text-anchor="middle">1 m</text>
+  <text class="g36_tx" x="225" y="100" text-anchor="middle">1 m</text>
+  <text class="g36_tx" x="315" y="100" text-anchor="middle">1 m</text>
+
+  <!-- 垂直尺寸 1 m、2 m -->
+  <g class="g36_dim">
+    <line x1="287" y1="140" x2="423" y2="140"/>
+    <line x1="376" y1="230" x2="423" y2="230"/>
+    <line x1="100" y1="410" x2="423" y2="410"/>
+    <line x1="399" y1="175" x2="399" y2="143" marker-end="url(#g36_dm)"/>
+    <line x1="399" y1="205" x2="399" y2="227" marker-end="url(#g36_dm)"/>
+    <line x1="399" y1="305" x2="399" y2="233" marker-end="url(#g36_dm)"/>
+    <line x1="399" y1="335" x2="399" y2="407" marker-end="url(#g36_dm)"/>
+  </g>
+  <text class="g36_tx" x="399" y="196" text-anchor="middle">1 m</text>
+  <text class="g36_tx" x="399" y="326" text-anchor="middle">2 m</text>
+
+  <!-- 圖號 -->
+  <text class="g36_tx" x="225" y="496" text-anchor="middle">圖一</text>
+</svg>

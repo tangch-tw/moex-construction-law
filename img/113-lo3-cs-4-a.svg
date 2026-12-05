@@ -1,0 +1,410 @@
+<svg width="840" height="3943.23" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840.00 3943.23" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="10.00" y="10.00" width="820.00" height="336.00" viewBox="0 0 820 336" overflow="visible">
+  <style>
+    .f1_g123_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f1_g123_hv{fill:none;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f1_g123_dim{fill:none;stroke:#111;stroke-width:1}
+    .f1_g123_crk{fill:none;stroke:#111;stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round}
+    .f1_g123_wf{fill:#fff;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f1_g123_wh{fill:#fff;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f1_g123_sol{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .f1_g123_lite{fill:#4a4a4a;fill-opacity:0.18;stroke:#111;stroke-width:1.6}
+    .f1_g123_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f1_g123_txs{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <defs>
+    <marker id="f1_g123_ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <!-- 遠側牆內面 -->
+  <polygon class="f1_g123_wf" points="350.9,94.3 143.0,16.3 143.0,181.3 350.9,259.3"/>
+  <polygon class="f1_g123_wf" points="35.6,60.5 188.6,18.4 188.6,183.4 35.6,225.5"/>
+  <!-- 遠側牆頂面 -->
+  <polygon class="f1_g123_wf" points="374.0,87.9 166.1,10.0 143.0,16.3 350.9,94.3"/>
+  <polygon class="f1_g123_wf" points="13.1,52.0 166.1,10.0 188.6,18.4 35.6,60.5"/>
+  <!-- 近側牆外面 -->
+  <polygon class="f1_g123_wf" points="221.0,295.0 13.1,217.0 13.1,52.0 221.0,130.0"/>
+  <polygon class="f1_g123_wf" points="221.0,295.0 374.0,252.9 374.0,87.9 221.0,130.0"/>
+  <!-- 近側牆頂面 -->
+  <polygon class="f1_g123_wf" points="221.0,130.0 13.1,52.0 36.3,45.7 244.1,123.6"/>
+  <polygon class="f1_g123_wf" points="221.0,130.0 374.0,87.9 351.5,79.5 198.5,121.6"/>
+  <!-- 門開口 -->
+  <polygon class="f1_g123_wf" points="91.3,246.4 48.0,230.1 48.0,147.1 91.3,163.4"/>
+  <polygon class="f1_g123_wf" points="48.0,230.1 71.2,223.8 71.2,140.8 48.0,147.1"/>
+  <polygon class="f1_g123_wf" points="91.3,163.4 48.0,147.1 71.2,140.8 114.4,157.0"/>
+  <!-- 窗開口 -->
+  <polygon class="f1_g123_wf" points="269.7,205.6 328.0,189.6 328.0,134.6 269.7,150.6"/>
+  <polygon class="f1_g123_wf" points="328.0,189.6 305.5,181.2 305.5,126.2 328.0,134.6"/>
+  <polygon class="f1_g123_wf" points="269.7,205.6 328.0,189.6 305.5,181.2 247.2,197.2"/>
+  <!-- 裂縫（右前牆面內） -->
+  <polyline class="f1_g123_crk" points="359.8,91.8 329.0,135.3"/>
+  <polyline class="f1_g123_crk" points="269.2,205.8 234.5,291.3"/>
+  <!-- 水平力 -->
+  <line x1="335.1" y1="91.3" x2="279.2" y2="106.7" stroke="#111" stroke-width="3" marker-end="url(#f1_g123_ar)"/>
+  <text class="f1_g123_tx" x="268.0" y="78.0" text-anchor="middle" font-size="16">水平力(面內方向)</text>
+  <!-- 遠側牆內面 -->
+  <polygon class="f1_g123_wf" points="777.9,119.0 570.0,41.0 570.0,206.0 777.9,284.0"/>
+  <polygon class="f1_g123_wf" points="462.6,85.2 615.6,43.1 615.6,208.1 462.6,250.2"/>
+  <!-- 遠側牆頂面 -->
+  <polygon class="f1_g123_wf" points="801.0,112.6 593.1,34.7 570.0,41.0 777.9,119.0"/>
+  <polygon class="f1_g123_wf" points="440.1,76.7 593.1,34.7 615.6,43.1 462.6,85.2"/>
+  <!-- 近側牆外面 -->
+  <polygon class="f1_g123_wf" points="648.0,319.7 440.1,241.7 440.1,76.7 648.0,154.7"/>
+  <polygon class="f1_g123_wf" points="648.0,319.7 801.0,277.6 801.0,112.6 648.0,154.7"/>
+  <!-- 近側牆頂面 -->
+  <polygon class="f1_g123_wf" points="648.0,154.7 440.1,76.7 463.3,70.4 671.1,148.3"/>
+  <polygon class="f1_g123_wf" points="648.0,154.7 801.0,112.6 778.5,104.2 625.5,146.3"/>
+  <!-- 門開口 -->
+  <polygon class="f1_g123_wf" points="518.3,271.1 475.0,254.8 475.0,171.8 518.3,188.1"/>
+  <polygon class="f1_g123_wf" points="475.0,254.8 498.2,248.5 498.2,165.5 475.0,171.8"/>
+  <polygon class="f1_g123_wf" points="518.3,188.1 475.0,171.8 498.2,165.5 541.4,181.7"/>
+  <!-- 窗開口 -->
+  <polygon class="f1_g123_wf" points="696.7,230.3 755.0,214.3 755.0,159.3 696.7,175.3"/>
+  <polygon class="f1_g123_wf" points="755.0,214.3 732.5,205.9 732.5,150.9 755.0,159.3"/>
+  <polygon class="f1_g123_wf" points="696.7,230.3 755.0,214.3 732.5,205.9 674.2,221.9"/>
+  <!-- 裂縫（左前牆面內） -->
+  <polyline class="f1_g123_crk" points="449.6,80.3 464.5,114.9 461.7,134.9 473.0,158.1 481.4,174.2"/>
+  <polyline class="f1_g123_crk" points="521.6,191.3 545.0,215.1 567.5,237.5 575.0,251.3 604.9,271.6 634.9,311.8"/>
+  <!-- 水平力 -->
+  <line x1="518.2" y1="98.5" x2="595.9" y2="127.7" stroke="#111" stroke-width="3" marker-end="url(#f1_g123_ar)"/>
+  <text class="f1_g123_tx" x="610.0" y="96.0" text-anchor="middle" font-size="16">水平力(面內方向)</text>
+</svg>
+<svg x="10.00" y="372.00" width="820.00" height="656.00" viewBox="0 0 400 320" overflow="visible">
+  <style>
+    .f2_g124_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f2_g124_hv{fill:none;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f2_g124_dim{fill:none;stroke:#111;stroke-width:1}
+    .f2_g124_crk{fill:none;stroke:#111;stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round}
+    .f2_g124_wf{fill:#fff;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f2_g124_wh{fill:#fff;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f2_g124_sol{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .f2_g124_lite{fill:#4a4a4a;fill-opacity:0.18;stroke:#111;stroke-width:1.6}
+    .f2_g124_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f2_g124_txs{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <defs>
+    <marker id="f2_g124_ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+    <marker id="f2_g124_dm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <!-- 遠側牆內面 -->
+  <polygon class="f2_g124_wf" points="359.9,99.3 152.0,21.3 152.0,186.3 359.9,264.3"/>
+  <polygon class="f2_g124_wf" points="44.6,65.5 197.6,23.4 197.6,188.4 44.6,230.5"/>
+  <!-- 遠側牆頂面 -->
+  <polygon class="f2_g124_wf" points="383.0,92.9 175.1,15.0 152.0,21.3 359.9,99.3"/>
+  <polygon class="f2_g124_wf" points="22.1,57.0 175.1,15.0 197.6,23.4 44.6,65.5"/>
+  <!-- 近側牆外面 -->
+  <polygon class="f2_g124_wf" points="230.0,300.0 22.1,222.0 22.1,57.0 230.0,135.0"/>
+  <polygon class="f2_g124_wf" points="230.0,300.0 383.0,257.9 383.0,92.9 230.0,135.0"/>
+  <!-- 近側牆頂面 -->
+  <polygon class="f2_g124_wf" points="230.0,135.0 22.1,57.0 45.3,50.7 253.1,128.6"/>
+  <polygon class="f2_g124_wf" points="230.0,135.0 383.0,92.9 360.5,84.5 207.5,126.6"/>
+  <!-- 門開口 -->
+  <polygon class="f2_g124_wf" points="100.3,251.4 57.0,235.1 57.0,152.1 100.3,168.4"/>
+  <polygon class="f2_g124_wf" points="57.0,235.1 80.2,228.8 80.2,145.8 57.0,152.1"/>
+  <polygon class="f2_g124_wf" points="100.3,168.4 57.0,152.1 80.2,145.8 123.4,162.0"/>
+  <!-- 窗開口 -->
+  <polygon class="f2_g124_wf" points="278.7,210.6 337.0,194.6 337.0,139.6 278.7,155.6"/>
+  <polygon class="f2_g124_wf" points="337.0,194.6 314.5,186.2 314.5,131.2 337.0,139.6"/>
+  <polygon class="f2_g124_wf" points="278.7,210.6 337.0,194.6 314.5,186.2 256.2,202.2"/>
+  <!-- 裂縫（左前牆面內） -->
+  <polyline class="f2_g124_crk" points="22.1,57.0 22.1,127.0 46.5,165.2"/>
+  <polyline class="f2_g124_crk" points="124.2,95.3 124.2,155.3"/>
+  <polyline class="f2_g124_crk" points="96.2,84.8 96.2,98.8"/>
+  <polyline class="f2_g124_crk" points="154.2,106.6 154.2,120.6"/>
+  <polyline class="f2_g124_crk" points="220.6,131.5 220.6,278.5"/>
+  <polyline class="f2_g124_crk" points="92.4,234.4 136.4,258.9 177.6,270.3 220.6,278.5"/>
+  <text class="f2_g124_tx" x="37.1" y="109.7" text-anchor="middle" font-size="26">2</text>
+  <text class="f2_g124_tx" x="115.8" y="161.2" text-anchor="middle" font-size="26">1</text>
+  <text class="f2_g124_tx" x="207.5" y="229.6" text-anchor="middle" font-size="26">2</text>
+  <text class="f2_g124_tx" x="149.5" y="235.8" text-anchor="middle" font-size="26">3</text>
+  <!-- 水平力（面外方向）箭頭 -->
+  <line class="f2_g124_dim" x1="269.4" y1="105.9" x2="227.0" y2="117.6" marker-end="url(#f2_g124_dm)"/>
+  <line class="f2_g124_dim" x1="242.3" y1="95.7" x2="199.8" y2="107.4" marker-end="url(#f2_g124_dm)"/>
+  <line class="f2_g124_dim" x1="215.1" y1="85.6" x2="172.7" y2="97.2" marker-end="url(#f2_g124_dm)"/>
+  <line class="f2_g124_dim" x1="188.0" y1="75.4" x2="145.6" y2="87.0" marker-end="url(#f2_g124_dm)"/>
+  <line class="f2_g124_dim" x1="160.8" y1="65.2" x2="118.4" y2="76.9" marker-end="url(#f2_g124_dm)"/>
+  <line class="f2_g124_dim" x1="133.7" y1="55.0" x2="91.3" y2="66.7" marker-end="url(#f2_g124_dm)"/>
+  <line class="f2_g124_dim" x1="106.5" y1="44.8" x2="64.1" y2="56.5" marker-end="url(#f2_g124_dm)"/>
+  <text class="f2_g124_tx" x="252" y="52" text-anchor="middle" font-size="16">水平力(面外方向)</text>
+</svg>
+<svg x="10.00" y="1054.00" width="820.00" height="656.00" viewBox="0 0 400 320" overflow="visible">
+  <style>
+    .f3_g125_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f3_g125_hv{fill:none;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f3_g125_dim{fill:none;stroke:#111;stroke-width:1}
+    .f3_g125_crk{fill:none;stroke:#111;stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round}
+    .f3_g125_wf{fill:#fff;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f3_g125_wh{fill:#fff;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f3_g125_sol{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .f3_g125_lite{fill:#4a4a4a;fill-opacity:0.18;stroke:#111;stroke-width:1.6}
+    .f3_g125_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f3_g125_txs{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <defs>
+    <marker id="f3_g125_ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <polygon class="f3_g125_wf" points="359.9,99.3 152.0,21.3 152.0,186.3 359.9,264.3"/>
+  <polygon class="f3_g125_wf" points="44.6,65.5 197.6,23.4 197.6,188.4 44.6,230.5"/>
+  <polygon class="f3_g125_wf" points="383.0,92.9 175.1,15.0 152.0,21.3 359.9,99.3"/>
+  <polygon class="f3_g125_wf" points="22.1,57.0 175.1,15.0 197.6,23.4 44.6,65.5"/>
+  <polygon class="f3_g125_wf" points="230.0,300.0 22.1,222.0 22.1,57.0 230.0,135.0"/>
+  <polygon class="f3_g125_wf" points="230.0,300.0 383.0,257.9 383.0,92.9 230.0,135.0"/>
+  <polygon class="f3_g125_wf" points="230.0,135.0 22.1,57.0 45.3,50.7 253.1,128.6"/>
+  <polygon class="f3_g125_wf" points="230.0,135.0 383.0,92.9 360.5,84.5 207.5,126.6"/>
+  <polygon class="f3_g125_wf" points="100.3,251.4 57.0,235.1 57.0,152.1 100.3,168.4"/>
+  <polygon class="f3_g125_wf" points="278.7,210.6 337.0,194.6 337.0,139.6 278.7,155.6"/>
+  <!-- 門開口鋼框 -->
+  <polygon class="f3_g125_ln" points="108.7,254.5 108.7,162.5 48.6,140.0 48.6,232.0 57.0,235.1 57.0,152.1 100.3,168.4 100.3,251.4"/>
+  <clipPath id="f3_g125_h7"><polygon points="108.7,254.5 108.7,162.5 48.6,140.0 48.6,232.0 57.0,235.1 57.0,152.1 100.3,168.4 100.3,251.4"/></clipPath>
+  <g clip-path="url(#f3_g125_h7)" class="f3_g125_dim" stroke-width="1.0">
+    <line x1="-155.6" y1="344.2" x2="225.6" y2="-37.0"/>
+    <line x1="-150.6" y1="349.1" x2="230.5" y2="-32.0"/>
+    <line x1="-145.7" y1="354.1" x2="235.5" y2="-27.1"/>
+    <line x1="-140.7" y1="359.0" x2="240.4" y2="-22.1"/>
+    <line x1="-135.8" y1="364.0" x2="245.4" y2="-17.2"/>
+    <line x1="-130.8" y1="368.9" x2="250.3" y2="-12.2"/>
+    <line x1="-125.9" y1="373.9" x2="255.3" y2="-7.3"/>
+    <line x1="-120.9" y1="378.8" x2="260.2" y2="-2.3"/>
+    <line x1="-116.0" y1="383.8" x2="265.2" y2="2.6"/>
+    <line x1="-111.0" y1="388.7" x2="270.1" y2="7.6"/>
+    <line x1="-106.1" y1="393.7" x2="275.1" y2="12.5"/>
+    <line x1="-101.1" y1="398.6" x2="280.0" y2="17.5"/>
+    <line x1="-96.2" y1="403.6" x2="285.0" y2="22.4"/>
+    <line x1="-91.2" y1="408.5" x2="289.9" y2="27.4"/>
+    <line x1="-86.3" y1="413.5" x2="294.9" y2="32.3"/>
+    <line x1="-81.3" y1="418.4" x2="299.8" y2="37.3"/>
+    <line x1="-76.4" y1="423.4" x2="304.8" y2="42.2"/>
+    <line x1="-71.4" y1="428.3" x2="309.7" y2="47.2"/>
+  </g>
+  <!-- 窗開口鋼框 -->
+  <polygon class="f3_g125_ln" points="270.0,222.0 345.7,201.2 345.7,128.2 270.0,149.0 270.0,222.0 278.7,210.6 278.7,155.6 337.0,139.6 337.0,194.6 278.7,210.6"/>
+  <clipPath id="f3_g125_h8"><polygon points="270.0,222.0 345.7,201.2 345.7,128.2 270.0,149.0 270.0,222.0 278.7,210.6 278.7,155.6 337.0,139.6 337.0,194.6 278.7,210.6"/></clipPath>
+  <g clip-path="url(#f3_g125_h8)" class="f3_g125_dim" stroke-width="1.0">
+    <line x1="97.5" y1="321.5" x2="454.3" y2="-35.3"/>
+    <line x1="102.4" y1="326.5" x2="459.2" y2="-30.3"/>
+    <line x1="107.4" y1="331.4" x2="464.2" y2="-25.4"/>
+    <line x1="112.3" y1="336.4" x2="469.1" y2="-20.4"/>
+    <line x1="117.3" y1="341.3" x2="474.1" y2="-15.5"/>
+    <line x1="122.2" y1="346.3" x2="479.0" y2="-10.5"/>
+    <line x1="127.2" y1="351.2" x2="484.0" y2="-5.6"/>
+    <line x1="132.1" y1="356.2" x2="488.9" y2="-0.6"/>
+    <line x1="137.1" y1="361.1" x2="493.9" y2="4.3"/>
+    <line x1="142.0" y1="366.1" x2="498.8" y2="9.3"/>
+    <line x1="147.0" y1="371.0" x2="503.8" y2="14.2"/>
+    <line x1="151.9" y1="376.0" x2="508.7" y2="19.2"/>
+    <line x1="156.9" y1="380.9" x2="513.7" y2="24.1"/>
+  </g>
+  <line class="f3_g125_ln" x1="307.8" y1="121.6" x2="307.8" y2="228.6"/>
+  <line class="f3_g125_ln" x1="307.8" y1="121.6" x2="341.8" y2="121.6" marker-end="url(#f3_g125_ar)"/>
+  <text class="f3_g125_tx" x="347.8" y="127.6" font-size="16">a</text>
+  <line class="f3_g125_ln" x1="307.8" y1="228.6" x2="341.8" y2="228.6" marker-end="url(#f3_g125_ar)"/>
+  <text class="f3_g125_tx" x="347.8" y="234.6" font-size="16">a</text>
+</svg>
+<svg x="10.00" y="1736.00" width="820.00" height="833.23" viewBox="0 0 310 315" overflow="visible">
+  <style>
+    .f4_g126_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f4_g126_hv{fill:none;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f4_g126_dim{fill:none;stroke:#111;stroke-width:1}
+    .f4_g126_crk{fill:none;stroke:#111;stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round}
+    .f4_g126_wf{fill:#fff;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f4_g126_wh{fill:#fff;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f4_g126_sol{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .f4_g126_lite{fill:#4a4a4a;fill-opacity:0.18;stroke:#111;stroke-width:1.6}
+    .f4_g126_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f4_g126_txs{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <!-- 磚牆剖面 -->
+  <rect class="f4_g126_wf" x="26.0" y="30.0" width="35.4" height="275.0"/>
+  <line class="f4_g126_ln" x1="26.0" y1="42.0" x2="61.4" y2="42.0"/>
+  <line class="f4_g126_ln" x1="26.0" y1="54.0" x2="61.4" y2="54.0"/>
+  <line class="f4_g126_ln" x1="26.0" y1="66.0" x2="61.4" y2="66.0"/>
+  <line class="f4_g126_ln" x1="26.0" y1="78.0" x2="61.4" y2="78.0"/>
+  <line class="f4_g126_ln" x1="26.0" y1="90.0" x2="61.4" y2="90.0"/>
+  <line class="f4_g126_ln" x1="45.5" y1="30.0" x2="45.5" y2="42.0"/>
+  <line class="f4_g126_ln" x1="38.4" y1="42.0" x2="38.4" y2="54.0"/>
+  <line class="f4_g126_ln" x1="45.5" y1="54.0" x2="45.5" y2="66.0"/>
+  <line class="f4_g126_ln" x1="38.4" y1="66.0" x2="38.4" y2="78.0"/>
+  <line class="f4_g126_ln" x1="45.5" y1="78.0" x2="45.5" y2="90.0"/>
+  <line class="f4_g126_ln" x1="26.0" y1="107.7" x2="61.4" y2="107.7"/>
+  <line class="f4_g126_ln" x1="26.0" y1="119.7" x2="61.4" y2="119.7"/>
+  <line class="f4_g126_ln" x1="38.4" y1="95.7" x2="38.4" y2="107.7"/>
+  <line class="f4_g126_ln" x1="45.5" y1="107.7" x2="45.5" y2="119.7"/>
+  <line class="f4_g126_ln" x1="26.0" y1="230.0" x2="61.4" y2="230.0"/>
+  <line class="f4_g126_ln" x1="26.0" y1="242.0" x2="61.4" y2="242.0"/>
+  <line class="f4_g126_ln" x1="38.4" y1="218.0" x2="38.4" y2="230.0"/>
+  <line class="f4_g126_ln" x1="45.5" y1="230.0" x2="45.5" y2="242.0"/>
+  <line class="f4_g126_ln" x1="26.0" y1="263.4" x2="61.4" y2="263.4"/>
+  <line class="f4_g126_ln" x1="26.0" y1="275.4" x2="61.4" y2="275.4"/>
+  <line class="f4_g126_ln" x1="26.0" y1="287.4" x2="61.4" y2="287.4"/>
+  <line class="f4_g126_ln" x1="26.0" y1="299.4" x2="61.4" y2="299.4"/>
+  <line class="f4_g126_ln" x1="45.5" y1="251.4" x2="45.5" y2="263.4"/>
+  <line class="f4_g126_ln" x1="38.4" y1="263.4" x2="38.4" y2="275.4"/>
+  <line class="f4_g126_ln" x1="45.5" y1="275.4" x2="45.5" y2="287.4"/>
+  <line class="f4_g126_ln" x1="38.4" y1="287.4" x2="38.4" y2="299.4"/>
+  <!-- 鋼板 -->
+  <rect class="f4_g126_hv" x="26.0" y="95.7" width="35.4" height="34.3"/>
+  <rect class="f4_g126_hv" x="26.0" y="218.0" width="35.4" height="33.4"/>
+  <!-- 鋼板與磚牆間縫隙填充 -->
+  <polygon class="f4_g126_ln" points="26.0,130.0 61.4,130.0 61.4,218.0 26.0,218.0"/>
+  <clipPath id="f4_g126_h9"><polygon points="26.0,130.0 61.4,130.0 61.4,218.0 26.0,218.0"/></clipPath>
+  <g clip-path="url(#f4_g126_h9)" class="f4_g126_dim" stroke-width="1.0">
+    <line x1="-128.7" y1="284.7" x2="154.4" y2="1.6"/>
+    <line x1="-122.3" y1="291.1" x2="160.8" y2="8.0"/>
+    <line x1="-116.0" y1="297.4" x2="167.1" y2="14.3"/>
+    <line x1="-109.6" y1="303.8" x2="173.5" y2="20.7"/>
+    <line x1="-103.2" y1="310.1" x2="179.8" y2="27.1"/>
+    <line x1="-96.9" y1="316.5" x2="186.2" y2="33.4"/>
+    <line x1="-90.5" y1="322.9" x2="192.6" y2="39.8"/>
+    <line x1="-84.1" y1="329.2" x2="198.9" y2="46.2"/>
+    <line x1="-77.8" y1="335.6" x2="205.3" y2="52.5"/>
+    <line x1="-71.4" y1="342.0" x2="211.7" y2="58.9"/>
+  </g>
+  <!-- 錨栓 -->
+  <line class="f4_g126_hv" x1="29.0" y1="101.0" x2="46.0" y2="101.0"/>
+  <line class="f4_g126_hv" x1="29.0" y1="124.0" x2="46.0" y2="124.0"/>
+  <line class="f4_g126_hv" x1="29.0" y1="223.0" x2="46.0" y2="223.0"/>
+  <line class="f4_g126_hv" x1="29.0" y1="246.0" x2="46.0" y2="246.0"/>
+  <!-- 標註 -->
+  <text class="f4_g126_tx" x="24" y="22" font-size="17">磚牆</text>
+  <line class="f4_g126_dim" x1="62" y1="97" x2="84" y2="66"/>
+  <text class="f4_g126_tx" x="88" y="62" font-size="17">錨栓</text>
+  <line class="f4_g126_dim" x1="62" y1="122" x2="84" y2="120"/>
+  <text class="f4_g126_tx" x="88" y="125" font-size="17">鋼板</text>
+  <line class="f4_g126_dim" x1="62" y1="142" x2="74" y2="162"/>
+  <text class="f4_g126_tx" x="76" y="170" font-size="17">鋼板與磚牆間縫隙</text>
+  <text class="f4_g126_tx" x="76" y="192" font-size="17">填無收縮水泥或 EPOXY</text>
+</svg>
+<svg x="10.00" y="2595.23" width="820.00" height="656.00" viewBox="0 0 400 320" overflow="visible">
+  <style>
+    .f5_g127_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f5_g127_hv{fill:none;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f5_g127_dim{fill:none;stroke:#111;stroke-width:1}
+    .f5_g127_crk{fill:none;stroke:#111;stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round}
+    .f5_g127_wf{fill:#fff;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f5_g127_wh{fill:#fff;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f5_g127_sol{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .f5_g127_lite{fill:#4a4a4a;fill-opacity:0.18;stroke:#111;stroke-width:1.6}
+    .f5_g127_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f5_g127_txs{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <polygon class="f5_g127_wf" points="359.9,99.3 152.0,21.3 152.0,186.3 359.9,264.3"/>
+  <polygon class="f5_g127_wf" points="44.6,65.5 197.6,23.4 197.6,188.4 44.6,230.5"/>
+  <polygon class="f5_g127_wf" points="383.0,92.9 175.1,15.0 152.0,21.3 359.9,99.3"/>
+  <polygon class="f5_g127_wf" points="22.1,57.0 175.1,15.0 197.6,23.4 44.6,65.5"/>
+  <polygon class="f5_g127_wf" points="230.0,300.0 22.1,222.0 22.1,57.0 230.0,135.0"/>
+  <polygon class="f5_g127_wf" points="230.0,300.0 383.0,257.9 383.0,92.9 230.0,135.0"/>
+  <polygon class="f5_g127_wf" points="230.0,135.0 22.1,57.0 45.3,50.7 253.1,128.6"/>
+  <polygon class="f5_g127_wf" points="230.0,135.0 383.0,92.9 360.5,84.5 207.5,126.6"/>
+  <polygon class="f5_g127_wf" points="100.3,251.4 57.0,235.1 57.0,152.1 100.3,168.4"/>
+  <polygon class="f5_g127_wf" points="278.7,210.6 337.0,194.6 337.0,139.6 278.7,155.6"/>
+  <polygon class="f5_g127_wf" points="57.0,235.1 80.2,228.8 80.2,145.8 57.0,152.1"/>
+  <polygon class="f5_g127_wf" points="100.3,168.4 57.0,152.1 80.2,145.8 123.4,162.0"/>
+  <polygon class="f5_g127_wf" points="337.0,194.6 314.5,186.2 314.5,131.2 337.0,139.6"/>
+  <polygon class="f5_g127_wf" points="278.7,210.6 337.0,194.6 314.5,186.2 256.2,202.2"/>
+  <!-- 鋼帽（牆頂三面鋼板） -->
+  <polygon class="f5_g127_ln" points="230.0,135.0 22.1,57.0 45.3,50.7 253.1,128.6"/>
+  <clipPath id="f5_g127_h10"><polygon points="230.0,135.0 22.1,57.0 45.3,50.7 253.1,128.6"/></clipPath>
+  <g clip-path="url(#f5_g127_h10)" class="f5_g127_dim" stroke-width="1.0">
+    <line x1="-177.6" y1="-302.1" x2="532.5" y2="408.0"/>
+    <line x1="-181.8" y1="-297.8" x2="528.3" y2="412.3"/>
+    <line x1="-186.1" y1="-293.6" x2="524.1" y2="416.5"/>
+    <line x1="-190.3" y1="-289.4" x2="519.8" y2="420.8"/>
+    <line x1="-194.6" y1="-285.1" x2="515.6" y2="425.0"/>
+    <line x1="-198.8" y1="-280.9" x2="511.3" y2="429.3"/>
+    <line x1="-203.0" y1="-276.6" x2="507.1" y2="433.5"/>
+    <line x1="-207.3" y1="-272.4" x2="502.8" y2="437.7"/>
+    <line x1="-211.5" y1="-268.1" x2="498.6" y2="442.0"/>
+    <line x1="-215.8" y1="-263.9" x2="494.4" y2="446.2"/>
+    <line x1="-220.0" y1="-259.7" x2="490.1" y2="450.5"/>
+    <line x1="-224.3" y1="-255.4" x2="485.9" y2="454.7"/>
+    <line x1="-228.5" y1="-251.2" x2="481.6" y2="459.0"/>
+    <line x1="-232.7" y1="-246.9" x2="477.4" y2="463.2"/>
+    <line x1="-237.0" y1="-242.7" x2="473.1" y2="467.4"/>
+    <line x1="-241.2" y1="-238.4" x2="468.9" y2="471.7"/>
+    <line x1="-245.5" y1="-234.2" x2="464.7" y2="475.9"/>
+    <line x1="-249.7" y1="-230.0" x2="460.4" y2="480.2"/>
+    <line x1="-253.9" y1="-225.7" x2="456.2" y2="484.4"/>
+  </g>
+  <polygon class="f5_g127_sol" points="230.0,135.0 22.1,57.0 22.1,62.0 230.0,140.0"/>
+</svg>
+<svg x="10.00" y="3277.23" width="820.00" height="656.00" viewBox="0 0 400 320" overflow="visible">
+  <style>
+    .f6_g128_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f6_g128_hv{fill:none;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f6_g128_dim{fill:none;stroke:#111;stroke-width:1}
+    .f6_g128_crk{fill:none;stroke:#111;stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round}
+    .f6_g128_wf{fill:#fff;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f6_g128_wh{fill:#fff;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f6_g128_sol{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .f6_g128_lite{fill:#4a4a4a;fill-opacity:0.18;stroke:#111;stroke-width:1.6}
+    .f6_g128_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f6_g128_txs{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <polygon class="f6_g128_wf" points="359.9,99.3 152.0,21.3 152.0,186.3 359.9,264.3"/>
+  <polygon class="f6_g128_wf" points="44.6,65.5 197.6,23.4 197.6,188.4 44.6,230.5"/>
+  <polygon class="f6_g128_wf" points="383.0,92.9 175.1,15.0 152.0,21.3 359.9,99.3"/>
+  <polygon class="f6_g128_wf" points="22.1,57.0 175.1,15.0 197.6,23.4 44.6,65.5"/>
+  <polygon class="f6_g128_wf" points="230.0,300.0 22.1,222.0 22.1,57.0 230.0,135.0"/>
+  <polygon class="f6_g128_wf" points="230.0,300.0 383.0,257.9 383.0,92.9 230.0,135.0"/>
+  <polygon class="f6_g128_wf" points="230.0,135.0 22.1,57.0 45.3,50.7 253.1,128.6"/>
+  <polygon class="f6_g128_wf" points="230.0,135.0 383.0,92.9 360.5,84.5 207.5,126.6"/>
+  <polygon class="f6_g128_wf" points="100.3,251.4 57.0,235.1 57.0,152.1 100.3,168.4"/>
+  <polygon class="f6_g128_wf" points="278.7,210.6 337.0,194.6 337.0,139.6 278.7,155.6"/>
+  <polygon class="f6_g128_wf" points="57.0,235.1 80.2,228.8 80.2,145.8 57.0,152.1"/>
+  <polygon class="f6_g128_wf" points="100.3,168.4 57.0,152.1 80.2,145.8 123.4,162.0"/>
+  <polygon class="f6_g128_wf" points="337.0,194.6 314.5,186.2 314.5,131.2 337.0,139.6"/>
+  <polygon class="f6_g128_wf" points="278.7,210.6 337.0,194.6 314.5,186.2 256.2,202.2"/>
+  <!-- 鋼絲網（或碳纖維）補強範圍 -->
+  <polygon class="f6_g128_ln" points="230.0,135.0 22.1,57.0 22.1,95.0 230.0,173.0"/>
+  <clipPath id="f6_g128_h11"><polygon points="230.0,135.0 22.1,57.0 22.1,95.0 230.0,173.0"/></clipPath>
+  <g clip-path="url(#f6_g128_h11)" class="f6_g128_dim" stroke-width="1.0">
+    <line x1="-299.2" y1="378.4" x2="389.4" y2="-310.3"/>
+    <line x1="-295.0" y1="382.6" x2="393.7" y2="-306.0"/>
+    <line x1="-290.8" y1="386.9" x2="397.9" y2="-301.8"/>
+    <line x1="-286.5" y1="391.1" x2="402.2" y2="-297.6"/>
+    <line x1="-282.3" y1="395.4" x2="406.4" y2="-293.3"/>
+    <line x1="-278.0" y1="399.6" x2="410.7" y2="-289.1"/>
+    <line x1="-273.8" y1="403.9" x2="414.9" y2="-284.8"/>
+    <line x1="-269.5" y1="408.1" x2="419.1" y2="-280.6"/>
+    <line x1="-265.3" y1="412.3" x2="423.4" y2="-276.3"/>
+    <line x1="-261.1" y1="416.6" x2="427.6" y2="-272.1"/>
+    <line x1="-256.8" y1="420.8" x2="431.9" y2="-267.9"/>
+    <line x1="-252.6" y1="425.1" x2="436.1" y2="-263.6"/>
+    <line x1="-248.3" y1="429.3" x2="440.3" y2="-259.4"/>
+    <line x1="-244.1" y1="433.6" x2="444.6" y2="-255.1"/>
+    <line x1="-239.8" y1="437.8" x2="448.8" y2="-250.9"/>
+    <line x1="-235.6" y1="442.0" x2="453.1" y2="-246.6"/>
+    <line x1="-231.4" y1="446.3" x2="457.3" y2="-242.4"/>
+    <line x1="-227.1" y1="450.5" x2="461.6" y2="-238.2"/>
+    <line x1="-222.9" y1="454.8" x2="465.8" y2="-233.9"/>
+    <line x1="-218.6" y1="459.0" x2="470.0" y2="-229.7"/>
+    <line x1="-214.4" y1="463.3" x2="474.3" y2="-225.4"/>
+    <line x1="-210.1" y1="467.5" x2="478.5" y2="-221.2"/>
+    <line x1="-205.9" y1="471.7" x2="482.8" y2="-216.9"/>
+    <line x1="-201.7" y1="476.0" x2="487.0" y2="-212.7"/>
+    <line x1="-197.4" y1="480.2" x2="491.3" y2="-208.5"/>
+    <line x1="-193.2" y1="484.5" x2="495.5" y2="-204.2"/>
+    <line x1="-188.9" y1="488.7" x2="499.7" y2="-200.0"/>
+    <line x1="-184.7" y1="493.0" x2="504.0" y2="-195.7"/>
+    <line x1="-180.5" y1="497.2" x2="508.2" y2="-191.5"/>
+    <line x1="-176.2" y1="501.4" x2="512.5" y2="-187.2"/>
+    <line x1="-172.0" y1="505.7" x2="516.7" y2="-183.0"/>
+    <line x1="-167.7" y1="509.9" x2="521.0" y2="-178.8"/>
+    <line x1="-163.5" y1="514.2" x2="525.2" y2="-174.5"/>
+    <line x1="-159.2" y1="518.4" x2="529.4" y2="-170.3"/>
+    <line x1="-155.0" y1="522.7" x2="533.7" y2="-166.0"/>
+    <line x1="-150.8" y1="526.9" x2="537.9" y2="-161.8"/>
+    <line x1="-146.5" y1="531.1" x2="542.2" y2="-157.5"/>
+    <line x1="-142.3" y1="535.4" x2="546.4" y2="-153.3"/>
+    <line x1="-138.0" y1="539.6" x2="550.7" y2="-149.1"/>
+  </g>
+</svg>
+</svg>

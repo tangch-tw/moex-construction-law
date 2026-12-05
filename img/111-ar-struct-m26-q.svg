@@ -1,0 +1,82 @@
+<svg width="474" height="232" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 474 232" role="img"
+     aria-label="桁架結構示意圖。下弦由左至右為節點 A、B、C、D，各節間距 10 公尺；上弦節點 G 位於 B 正上方 10 公尺，節點 E 位於 C 正上方 10 公尺。桿件包括 A-G、G-E、E-D、G-B、E-C、G-C 及下弦 A-B-C-D。A 為鉸支承，D 為滾支承，節點 C 受向下 1000 N 集中載重。">
+  <style>
+    .g67_mb{fill:none;stroke:#111;stroke-width:2.6}
+    .g67_nd{fill:#fff;stroke:#111;stroke-width:1.6}
+    .g67_dim{fill:none;stroke:#111;stroke-width:1}
+    .g67_sol{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .g67_hol{fill:none;stroke:#111;stroke-width:1.6}
+    .g67_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111}
+  </style>
+  <defs>
+    <marker id="g67_dm" viewBox="0 0 9 9" refX="9" refY="4.5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#111"/>
+    </marker>
+    <marker id="g67_ld" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L8,4 L0,8 z" fill="#111"/>
+    </marker>
+  </defs>
+  <g transform="translate(-61,6)">
+
+    <!-- 桿件 -->
+    <line class="g67_mb" x1="132" y1="147" x2="492" y2="147"/>
+    <line class="g67_mb" x1="252" y1="27" x2="372" y2="27"/>
+    <line class="g67_mb" x1="132" y1="147" x2="252" y2="27"/>
+    <line class="g67_mb" x1="372" y1="27" x2="492" y2="147"/>
+    <line class="g67_mb" x1="252" y1="27" x2="252" y2="147"/>
+    <line class="g67_mb" x1="372" y1="27" x2="372" y2="147"/>
+    <line class="g67_mb" x1="252" y1="27" x2="372" y2="147"/>
+
+    <!-- A 鉸支承 -->
+    <path class="g67_hol" d="M132,151 L123,161 L141,161 Z"/>
+    <rect class="g67_sol" x="117" y="161" width="30" height="6"/>
+    <g class="g67_dim">
+      <line x1="122" y1="167" x2="111" y2="178"/>
+      <line x1="130" y1="167" x2="119" y2="178"/>
+      <line x1="138" y1="167" x2="127" y2="178"/>
+      <line x1="146" y1="167" x2="135" y2="178"/>
+    </g>
+
+    <!-- D 滾支承 -->
+    <circle class="g67_nd" cx="492" cy="154.5" r="7.5"/>
+    <rect class="g67_sol" x="477" y="161" width="30" height="6"/>
+    <g class="g67_dim">
+      <line x1="482" y1="167" x2="471" y2="178"/>
+      <line x1="490" y1="167" x2="479" y2="178"/>
+      <line x1="498" y1="167" x2="487" y2="178"/>
+      <line x1="506" y1="167" x2="495" y2="178"/>
+    </g>
+
+    <!-- 節點 -->
+
+    <!-- 節點標示 -->
+    <text class="g67_tx" x="109" y="155" text-anchor="middle">A</text>
+    <text class="g67_tx" x="268" y="139" text-anchor="middle">B</text>
+    <text class="g67_tx" x="391" y="140" text-anchor="middle">C</text>
+    <text class="g67_tx" x="518" y="149" text-anchor="middle">D</text>
+    <text class="g67_tx" x="252" y="18" text-anchor="middle">G</text>
+    <text class="g67_tx" x="372" y="18" text-anchor="middle">E</text>
+
+    <!-- 集中載重 -->
+    <line class="g67_mb" x1="372" y1="153" x2="372" y2="190" marker-end="url(#g67_ld)"/>
+    <text class="g67_tx" x="383" y="215" text-anchor="middle">1000 N</text>
+
+    <!-- 垂直尺寸 10 m -->
+    <g class="g67_dim">
+      <line x1="71" y1="27" x2="91" y2="27"/>
+      <line x1="72" y1="147" x2="93" y2="147"/>
+      <line x1="81" y1="29" x2="81" y2="145" marker-start="url(#g67_dm)" marker-end="url(#g67_dm)"/>
+    </g>
+    <text class="g67_tx" x="112" y="94" text-anchor="middle">10 m</text>
+
+    <!-- 水平尺寸 10 m × 3 -->
+    <g class="g67_dim">
+      <line x1="133" y1="173" x2="251" y2="173" marker-start="url(#g67_dm)" marker-end="url(#g67_dm)"/>
+      <line x1="253" y1="173" x2="371" y2="173" marker-start="url(#g67_dm)" marker-end="url(#g67_dm)"/>
+      <line x1="373" y1="173" x2="491" y2="173" marker-start="url(#g67_dm)" marker-end="url(#g67_dm)"/>
+    </g>
+    <text class="g67_tx" x="192" y="195" text-anchor="middle">10 m</text>
+    <text class="g67_tx" x="316" y="195" text-anchor="middle">10 m</text>
+    <text class="g67_tx" x="443" y="195" text-anchor="middle">10 m</text>
+  </g>
+</svg>

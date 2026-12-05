@@ -1,0 +1,32 @@
+<svg width="316" height="252" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 316 252" role="img"
+     aria-label="圖二：簡支構架 ABCD，A 為鉸支承、D 為滾動支承，B、C 為頂部兩角隅，水平載重 8 N 由左側作用於 B 點">
+  <style>
+    .g17_mb{fill:none;stroke:#111;stroke-width:2.6}
+    .g17_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .g17_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:24px;fill:#111}
+  </style>
+
+  <!-- 水平載重 8 N -->
+  <text class="g17_tx" x="8" y="29">8 N</text>
+  <path class="g17_ln" d="M41,47 L77,47 L77,43 L89,50 L77,57 L77,53 L41,53 Z"/>
+
+  <!-- 構架 -->
+  <line class="g17_mb" x1="95.5" y1="50" x2="276.5" y2="50"/>
+  <line class="g17_mb" x1="95.5" y1="50" x2="95.5" y2="169"/>
+  <line class="g17_mb" x1="276.5" y1="50" x2="276.5" y2="169"/>
+
+  <!-- 節點標註 -->
+  <text class="g17_tx" x="95.5" y="30" text-anchor="middle">B</text>
+  <text class="g17_tx" x="275" y="30" text-anchor="middle">C</text>
+  <text class="g17_tx" x="88" y="170" text-anchor="end">A</text>
+  <text class="g17_tx" x="290" y="170">D</text>
+
+  <!-- A 鉸支承 -->
+  <path class="g17_ln" d="M95.5,169 L77.5,188 L113.5,188 Z"/>
+
+  <!-- D 滾動支承 -->
+  <circle class="g17_ln" cx="277" cy="180.5" r="11.5"/>
+
+  <!-- 圖號 -->
+  <text class="g17_tx" x="166" y="240" text-anchor="middle">圖二</text>
+</svg>

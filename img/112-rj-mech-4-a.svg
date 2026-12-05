@@ -1,0 +1,198 @@
+<svg width="882" height="384" xmlns="http://www.w3.org/2000/svg" viewBox="31 -4 882 384" role="img"
+     aria-label="工字型斷面簡支梁解題圖：左上為跨度 1 公尺之簡支梁，承受均佈載重 q 等於 40 N/m，兩端支承反力各為 20 N，距右端 0.25 公尺處標示 A-A 斷面。左下為取右側 0.25 公尺之自由體圖，均佈載重 q 等於 40 N/m、右端反力 20 N，斷面處剪力為 10 N。右側為工字型斷面尺寸圖：翼板寬 240、上下翼板厚各 30、腹板厚 30，中性軸上下各 220，全高為 250 加 250，底翼板上 B 點距右緣 80。">
+  <style>
+    .g101_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .g101_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .g101_dim{fill:none;stroke:#111;stroke-width:1}
+    .g101_nd{fill:#fff;stroke:#111;stroke-width:1.6}
+    .g101_sld{fill:#4a4a4a;stroke:#111;stroke-width:1.2}
+    .g101_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111}
+  </style>
+  <defs>
+    <marker id="g101_qa" viewBox="0 0 10 8" refX="10" refY="4" markerWidth="8" markerHeight="6.4"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#111"/>
+    </marker>
+    <marker id="g101_fa" viewBox="0 0 10 8" refX="10" refY="4" markerWidth="12" markerHeight="9.6"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#111"/>
+    </marker>
+    <marker id="g101_dm" viewBox="0 0 10 8" refX="10" refY="4" markerWidth="9" markerHeight="7.2"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,4 L0,8 z" fill="#111"/>
+    </marker>
+    <marker id="g101_ds" viewBox="0 0 10 8" refX="10" refY="4" markerWidth="7" markerHeight="5.6"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,4 L0,8 z" fill="#111"/>
+    </marker>
+    <clipPath id="g101_h1"><rect x="42" y="146" width="36" height="7"/></clipPath>
+    <clipPath id="g101_h2"><rect x="352" y="146" width="36" height="7"/></clipPath>
+    <clipPath id="g101_h3"><rect x="352" y="273" width="36" height="7"/></clipPath>
+  </defs>
+
+  <!-- ========== 圖 (a) 簡支梁 ========== -->
+  <rect class="g101_hv" x="60" y="113" width="310" height="12"/>
+  <line class="g101_dim" x1="60.0" y1="96.0" x2="370.0" y2="96.0"/>
+  <line class="g101_dim" x1="60.0" y1="96.0" x2="60.0" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="80.7" y1="96.0" x2="80.7" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="101.3" y1="96.0" x2="101.3" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="122.0" y1="96.0" x2="122.0" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="142.7" y1="96.0" x2="142.7" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="163.3" y1="96.0" x2="163.3" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="184.0" y1="96.0" x2="184.0" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="204.7" y1="96.0" x2="204.7" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="225.3" y1="96.0" x2="225.3" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="246.0" y1="96.0" x2="246.0" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="266.7" y1="96.0" x2="266.7" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="287.3" y1="96.0" x2="287.3" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="308.0" y1="96.0" x2="308.0" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="328.7" y1="96.0" x2="328.7" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="349.3" y1="96.0" x2="349.3" y2="113.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="370.0" y1="96.0" x2="370.0" y2="113.0" marker-end="url(#g101_qa)"/>
+  <text class="g101_tx" x="120" y="88">q = 40 N/m</text>
+  <text class="g101_tx" x="120" y="149">1 m</text>
+
+  <!-- A 端鉸支承 -->
+  <path class="g101_ln" d="M60,125 L48,141 L72,141 Z"/>
+  <rect class="g101_sld" x="42" y="141" width="36" height="5"/>
+  <g class="g101_dim" clip-path="url(#g101_h1)">
+    <line x1="35.0" y1="153.0" x2="42.0" y2="146.0"/>
+    <line x1="40.0" y1="153.0" x2="47.0" y2="146.0"/>
+    <line x1="45.0" y1="153.0" x2="52.0" y2="146.0"/>
+    <line x1="50.0" y1="153.0" x2="57.0" y2="146.0"/>
+    <line x1="55.0" y1="153.0" x2="62.0" y2="146.0"/>
+    <line x1="60.0" y1="153.0" x2="67.0" y2="146.0"/>
+    <line x1="65.0" y1="153.0" x2="72.0" y2="146.0"/>
+    <line x1="70.0" y1="153.0" x2="77.0" y2="146.0"/>
+    <line x1="75.0" y1="153.0" x2="82.0" y2="146.0"/>
+  </g>
+  <line class="g101_ln" x1="60" y1="188" x2="60" y2="154" marker-end="url(#g101_fa)"/>
+  <text class="g101_tx" x="68" y="183">20</text>
+
+  <!-- B 端滾支承 -->
+  <circle class="g101_nd" cx="370" cy="133" r="8"/>
+  <rect class="g101_sld" x="352" y="141" width="36" height="5"/>
+  <g class="g101_dim" clip-path="url(#g101_h2)">
+    <line x1="345.0" y1="153.0" x2="352.0" y2="146.0"/>
+    <line x1="350.0" y1="153.0" x2="357.0" y2="146.0"/>
+    <line x1="355.0" y1="153.0" x2="362.0" y2="146.0"/>
+    <line x1="360.0" y1="153.0" x2="367.0" y2="146.0"/>
+    <line x1="365.0" y1="153.0" x2="372.0" y2="146.0"/>
+    <line x1="370.0" y1="153.0" x2="377.0" y2="146.0"/>
+    <line x1="375.0" y1="153.0" x2="382.0" y2="146.0"/>
+    <line x1="380.0" y1="153.0" x2="387.0" y2="146.0"/>
+    <line x1="385.0" y1="153.0" x2="392.0" y2="146.0"/>
+  </g>
+  <line class="g101_ln" x1="370" y1="188" x2="370" y2="154" marker-end="url(#g101_fa)"/>
+  <text class="g101_tx" x="378" y="183">20</text>
+
+  <!-- A-A 斷面位置 -->
+  <g class="g101_dim">
+    <line x1="292.5" y1="74" x2="292.5" y2="148"/>
+    <line x1="292.5" y1="74" x2="268" y2="74" marker-end="url(#g101_dm)"/>
+    <line x1="292.5" y1="148" x2="268" y2="148" marker-end="url(#g101_dm)"/>
+  </g>
+  <text class="g101_tx" x="262" y="81" text-anchor="end">A</text>
+  <text class="g101_tx" x="262" y="155" text-anchor="end">A</text>
+
+  <!-- ========== 圖 (b) 右半自由體 ========== -->
+  <rect class="g101_hv" x="292.5" y="240" width="77.5" height="12"/>
+  <line class="g101_dim" x1="292.5" y1="223.0" x2="370.0" y2="223.0"/>
+  <line class="g101_dim" x1="292.5" y1="223.0" x2="292.5" y2="240.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="311.9" y1="223.0" x2="311.9" y2="240.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="331.2" y1="223.0" x2="331.2" y2="240.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="350.6" y1="223.0" x2="350.6" y2="240.0" marker-end="url(#g101_qa)"/>
+  <line class="g101_dim" x1="370.0" y1="223.0" x2="370.0" y2="240.0" marker-end="url(#g101_qa)"/>
+  <text class="g101_tx" x="290" y="215">q = 40 N/m</text>
+
+  <line class="g101_ln" x1="280" y1="228" x2="280" y2="268" marker-end="url(#g101_fa)"/>
+  <text class="g101_tx" x="272" y="252" text-anchor="end">10</text>
+
+  <circle class="g101_nd" cx="370" cy="260" r="8"/>
+  <rect class="g101_sld" x="352" y="268" width="36" height="5"/>
+  <g class="g101_dim" clip-path="url(#g101_h3)">
+    <line x1="345.0" y1="280.0" x2="352.0" y2="273.0"/>
+    <line x1="350.0" y1="280.0" x2="357.0" y2="273.0"/>
+    <line x1="355.0" y1="280.0" x2="362.0" y2="273.0"/>
+    <line x1="360.0" y1="280.0" x2="367.0" y2="273.0"/>
+    <line x1="365.0" y1="280.0" x2="372.0" y2="273.0"/>
+    <line x1="370.0" y1="280.0" x2="377.0" y2="273.0"/>
+    <line x1="375.0" y1="280.0" x2="382.0" y2="273.0"/>
+    <line x1="380.0" y1="280.0" x2="387.0" y2="273.0"/>
+    <line x1="385.0" y1="280.0" x2="392.0" y2="273.0"/>
+  </g>
+  <line class="g101_ln" x1="370" y1="332" x2="370" y2="281" marker-end="url(#g101_fa)"/>
+  <text class="g101_tx" x="378" y="324">20</text>
+
+  <g class="g101_dim">
+    <line x1="292.5" y1="298" x2="292.5" y2="312"/>
+    <line x1="370" y1="298" x2="370" y2="312"/>
+    <line x1="292.5" y1="305" x2="370" y2="305" marker-start="url(#g101_dm)" marker-end="url(#g101_dm)"/>
+  </g>
+  <text class="g101_tx" x="331" y="299" text-anchor="middle">0.25 m</text>
+
+  <!-- ========== 圖 (c) 工字斷面 ========== -->
+  <path class="g101_hv" d="M640.0,42.0 L779.2,42.0 L779.2,59.4 L718.3,59.4 L718.3,314.6 L779.2,314.6 L779.2,332.0 L640.0,332.0 L640.0,314.6 L700.9,314.6 L700.9,59.4 L640.0,59.4 Z"/>
+
+  <!-- 中性軸 -->
+  <line class="g101_dim" x1="620.0" y1="187.0" x2="799.2" y2="187.0" stroke-dasharray="3 4"/>
+  <text class="g101_tx" x="614.0" y="193.0" text-anchor="end">N.A</text>
+
+  <!-- B 點 -->
+  <circle cx="732.8" cy="323.3" r="2.8" fill="#111"/>
+  <text class="g101_tx" x="723.8" y="330.3" text-anchor="end">B</text>
+
+  <!-- 240 -->
+  <g class="g101_dim">
+    <line x1="640.0" y1="12" x2="640.0" y2="38"/>
+    <line x1="779.2" y1="12" x2="779.2" y2="38"/>
+    <line x1="640.0" y1="26" x2="779.2" y2="26" marker-start="url(#g101_dm)" marker-end="url(#g101_dm)"/>
+  </g>
+  <text class="g101_tx" x="709.6" y="20" text-anchor="middle">240</text>
+
+  <!-- 上下翼板厚 30 -->
+  <g class="g101_dim">
+    <line x1="603" y1="42.0" x2="621" y2="42.0"/>
+    <line x1="603" y1="59.4" x2="621" y2="59.4"/>
+    <line x1="612" y1="42.0" x2="612" y2="59.4" marker-start="url(#g101_ds)" marker-end="url(#g101_ds)"/>
+    <line x1="603" y1="314.6" x2="621" y2="314.6"/>
+    <line x1="603" y1="332.0" x2="621" y2="332.0"/>
+    <line x1="612" y1="314.6" x2="612" y2="332.0" marker-start="url(#g101_ds)" marker-end="url(#g101_ds)"/>
+  </g>
+  <text class="g101_tx" x="597" y="57.7" text-anchor="end">30</text>
+  <text class="g101_tx" x="597" y="330.3" text-anchor="end">30</text>
+
+  <!-- 腹板厚 30 -->
+  <g class="g101_dim">
+    <line x1="680" y1="250" x2="700.9" y2="250" marker-end="url(#g101_ds)"/>
+    <line x1="742" y1="250" x2="718.3" y2="250" marker-end="url(#g101_ds)"/>
+  </g>
+  <text class="g101_tx" x="674" y="256" text-anchor="end">30</text>
+
+  <!-- 220、220 -->
+  <g class="g101_dim">
+    <line x1="752" y1="59.4" x2="752" y2="187.0" marker-start="url(#g101_dm)" marker-end="url(#g101_dm)"/>
+    <line x1="752" y1="187.0" x2="752" y2="314.6" marker-start="url(#g101_dm)" marker-end="url(#g101_dm)"/>
+  </g>
+  <text class="g101_tx" x="760" y="130.2">220</text>
+  <text class="g101_tx" x="760" y="257.8">220</text>
+
+  <!-- 250、250 -->
+  <g class="g101_dim">
+    <line x1="838" y1="42.0" x2="862" y2="42.0"/>
+    <line x1="838" y1="187.0" x2="862" y2="187.0"/>
+    <line x1="838" y1="332.0" x2="862" y2="332.0"/>
+    <line x1="850" y1="42.0" x2="850" y2="187.0" marker-start="url(#g101_dm)" marker-end="url(#g101_dm)"/>
+    <line x1="850" y1="187.0" x2="850" y2="332.0" marker-start="url(#g101_dm)" marker-end="url(#g101_dm)"/>
+  </g>
+  <text class="g101_tx" x="870" y="121.5">250</text>
+  <text class="g101_tx" x="870" y="266.5">250</text>
+
+  <!-- 80 -->
+  <g class="g101_dim">
+    <line x1="732.8" y1="338.0" x2="732.8" y2="352"/>
+    <line x1="779.2" y1="338.0" x2="779.2" y2="352"/>
+    <line x1="732.8" y1="345" x2="779.2" y2="345" marker-start="url(#g101_dm)" marker-end="url(#g101_dm)"/>
+  </g>
+  <text class="g101_tx" x="756.0" y="370" text-anchor="middle">80</text>
+</svg>

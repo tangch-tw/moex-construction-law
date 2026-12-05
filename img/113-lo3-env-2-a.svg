@@ -1,0 +1,84 @@
+<svg width="990" height="340" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990.00 340.00" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="10.00" y="10.00" width="970.00" height="320.00" viewBox="0 0 970 320" overflow="visible">
+  <defs>
+    <marker id="f1_g134_hd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 L3,5 z" fill="#111"/>
+    </marker>
+    <marker id="f1_g134_hs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 L3,5 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f1_g134_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f1_g134_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f1_g134_thin{fill:none;stroke:#111;stroke-width:1}
+    .f1_g134_sol{fill:#4a4a4a;stroke:none}
+    .f1_g134_lite{fill:#4a4a4a;fill-opacity:0.18;stroke:none}
+    .f1_g134_dsh{fill:none;stroke:#111;stroke-width:1.6;stroke-dasharray:4 4}
+    .f1_g134_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:24px}
+  </style>
+  <rect x="0" y="0" width="970" height="320" fill="#fff"/>
+  <g transform="translate(-95,-540)">
+    <rect class="f1_g134_lite" x="105" y="786" width="723" height="27"/>
+    <rect class="f1_g134_lite" x="828" y="786" width="205" height="31"/>
+    <path class="f1_g134_lite" d="M828.0,817.0 L833.6,824.7 L844.0,819.0 L849.6,829.5 L860.0,819.0 L865.6,834.2 L876.0,819.0 L881.6,839.0 L892.0,819.0 L897.6,827.1 L908.0,819.0 L913.6,831.9 L924.0,819.0 L929.6,836.6 L940.0,819.0 L945.6,824.7 L956.0,819.0 L961.6,829.5 L972.0,819.0 L977.6,834.2 L988.0,819.0 L993.6,839.0 L1004.0,819.0 L1009.6,827.1 L1020.0,819.0 L1025.6,831.9 L1033.0,819.0 L1033,817 L828,817 Z"/>
+    <circle class="f1_g134_sol" cx="186" cy="653" r="18"/>
+    <line class="f1_g134_hv" x1="209.0" y1="653.0" x2="219.0" y2="653.0"/>
+    <line class="f1_g134_hv" x1="202.3" y1="669.3" x2="209.3" y2="676.3"/>
+    <line class="f1_g134_hv" x1="186.0" y1="676.0" x2="186.0" y2="686.0"/>
+    <line class="f1_g134_hv" x1="169.7" y1="669.3" x2="162.7" y2="676.3"/>
+    <line class="f1_g134_hv" x1="163.0" y1="653.0" x2="153.0" y2="653.0"/>
+    <line class="f1_g134_hv" x1="169.7" y1="636.7" x2="162.7" y2="629.7"/>
+    <line class="f1_g134_hv" x1="186.0" y1="630.0" x2="186.0" y2="620.0"/>
+    <line class="f1_g134_hv" x1="202.3" y1="636.7" x2="209.3" y2="629.7"/>
+    <path class="f1_g134_ln" d="M205,700 C219,722 218,732 234,746 C250,760 251,768 263,792" marker-end="url(#f1_g134_hd)"/>
+    <path class="f1_g134_ln" d="M260,673 C274,695 275,721 291,735 C307,749 310,774 322,798" marker-end="url(#f1_g134_hd)"/>
+    <path class="f1_g134_ln" d="M308,670 C322,692 321,713 337,727 C353,741 355,761 367,785" marker-end="url(#f1_g134_hd)"/>
+    <path class="f1_g134_ln" d="M403,694 L427,694 L427,688 L440,699 L427,710 L427,704 L403,704 Z"/>
+    <path class="f1_g134_ln" d="M710,701 L734,701 L734,695 L747,706 L734,717 L734,711 L710,711 Z"/>
+    <path class="f1_g134_sol" d="M487,667 A13,13 0 0 1 487,641 A15,15 0 0 1 512,632 A13,13 0 0 1 528,648 A11,11 0 0 1 524,667 Z"/>
+    <path class="f1_g134_sol" d="M515,633 A15,15 0 0 1 532,607 A20,20 0 0 0 515,633 Z"/>
+    <path class="f1_g134_ln" d="M547,786 C539,770 553,756 545,742 C541,734 549,728 547,724" marker-end="url(#f1_g134_hd)"/>
+    <path class="f1_g134_ln" d="M598,786 C590,770 604,756 596,742 C592,734 600,728 598,724" marker-end="url(#f1_g134_hd)"/>
+    <path class="f1_g134_ln" d="M650,786 C642,770 656,756 648,742 C644,734 652,728 650,724" marker-end="url(#f1_g134_hd)"/>
+    <path class="f1_g134_ln" d="M702,786 C694,770 708,756 700,742 C696,734 704,728 702,724" marker-end="url(#f1_g134_hd)"/>
+    <text class="f1_g134_tx" x="557" y="705">二次輻射</text>
+    <text class="f1_g134_tx" x="369" y="807" style="font-size:23px">瀝清鋪面（不透水）</text>
+    <text class="f1_g134_tx" x="240" y="840" style="font-size:23px">高熱容量</text>
+    <text class="f1_g134_tx" x="777" y="703" text-anchor="middle">蒸</text>
+    <text class="f1_g134_tx" x="777" y="734" text-anchor="middle">發</text>
+    <text class="f1_g134_tx" x="932" y="573">反射</text>
+    <text class="f1_g134_tx" x="892" y="810" style="font-size:23px">土壤</text>
+    <circle class="f1_g134_sol" cx="820" cy="602" r="13"/>
+    <line class="f1_g134_hv" x1="837.0" y1="602.0" x2="845.0" y2="602.0"/>
+    <line class="f1_g134_hv" x1="832.0" y1="614.0" x2="837.7" y2="619.7"/>
+    <line class="f1_g134_hv" x1="820.0" y1="619.0" x2="820.0" y2="627.0"/>
+    <line class="f1_g134_hv" x1="808.0" y1="614.0" x2="802.3" y2="619.7"/>
+    <line class="f1_g134_hv" x1="803.0" y1="602.0" x2="795.0" y2="602.0"/>
+    <line class="f1_g134_hv" x1="808.0" y1="590.0" x2="802.3" y2="584.3"/>
+    <line class="f1_g134_hv" x1="820.0" y1="585.0" x2="820.0" y2="577.0"/>
+    <line class="f1_g134_hv" x1="832.0" y1="590.0" x2="837.7" y2="584.3"/>
+    <path class="f1_g134_ln" d="M840,650 C850,657 860,664 868,670"/>
+    <path class="f1_g134_ln" d="M861,617 C875,635 890,655 902,672"/>
+    <path class="f1_g134_ln" d="M898,616 C918,633 940,650 958,666"/>
+    <line class="f1_g134_ln" x1="864" y1="676" x2="900" y2="586" marker-end="url(#f1_g134_hd)"/>
+    <line class="f1_g134_ln" x1="903" y1="671" x2="936" y2="598" marker-end="url(#f1_g134_hd)"/>
+    <line class="f1_g134_ln" x1="958" y1="666" x2="994" y2="604" marker-end="url(#f1_g134_hd)"/>
+    <path class="f1_g134_ln" d="M1012,700 C1006,688 1020,680 1016,670 C1014,664 1026,662 1031,657" marker-end="url(#f1_g134_hd)"/>
+    <path class="f1_g134_ln" d="M858.0,663.0 Q868.4,658.4 875.7,667.6 Q887.0,668.5 889.3,680.3 Q899.0,686.6 895.7,698.2 Q901.6,708.6 893.5,717.2 Q894.1,729.2 883.2,732.9 Q878.3,743.7 867.1,741.8 Q858.0,748.9 848.9,741.8 Q837.7,743.7 832.8,732.9 Q821.9,729.2 822.5,717.2 Q814.4,708.6 820.3,698.2 Q817.0,686.6 826.7,680.3 Q829.0,668.5 840.3,667.6 Q847.6,658.4 858.0,663.0 Z" fill="#fff"/>
+    <path class="f1_g134_ln" d="M933.0,665.0 Q944.0,660.5 951.6,669.6 Q963.4,670.7 965.9,682.3 Q975.9,688.7 972.7,700.2 Q978.5,710.5 970.4,719.2 Q970.8,731.1 959.5,734.9 Q954.3,745.6 942.6,743.8 Q933.0,750.9 923.4,743.8 Q911.7,745.6 906.5,734.9 Q895.2,731.1 895.6,719.2 Q887.5,710.5 893.3,700.2 Q890.1,688.7 900.1,682.3 Q902.6,670.7 914.4,669.6 Q922.0,660.5 933.0,665.0 Z" fill="#fff"/>
+    <path class="f1_g134_ln" d="M1006.0,667.0 Q1016.2,662.4 1023.2,671.6 Q1034.3,672.5 1036.5,684.3 Q1046.1,690.6 1042.7,702.2 Q1048.6,712.6 1040.6,721.2 Q1041.2,733.3 1030.5,736.9 Q1025.8,747.7 1014.9,745.8 Q1006.0,752.9 997.1,745.8 Q986.2,747.7 981.5,736.9 Q970.8,733.3 971.4,721.2 Q963.4,712.6 969.3,702.2 Q965.9,690.6 975.5,684.3 Q977.7,672.5 988.8,671.6 Q995.8,662.4 1006.0,667.0 Z" fill="#fff"/>
+    <path class="f1_g134_sol" d="M856,700 L864,700 L869,788 L851,788 Z"/>
+    <path class="f1_g134_sol" d="M856,716 L834,706 L854,730 Z M864,716 L886,706 L866,730 Z"/>
+    <path class="f1_g134_sol" d="M925,702 L933,702 L938,788 L920,788 Z"/>
+    <path class="f1_g134_sol" d="M925,718 L903,708 L923,732 Z M933,718 L955,708 L935,732 Z"/>
+    <path class="f1_g134_sol" d="M995,704 L1003,704 L1008,788 L990,788 Z"/>
+    <path class="f1_g134_sol" d="M995,720 L973,710 L993,734 Z M1003,720 L1025,710 L1005,734 Z"/>
+    <path class="f1_g134_dsh" d="M850,748 C838,734 826,712 816,700" marker-end="url(#f1_g134_hs)"/>
+    <path class="f1_g134_dsh" d="M852,766 C842,760 828,752 816,746" marker-end="url(#f1_g134_hs)"/>
+    <path class="f1_g134_dsh" d="M880,806 C872,792 890,780 886,762" marker-end="url(#f1_g134_hs)"/>
+    <path class="f1_g134_dsh" d="M974,806 C966,792 980,780 971,762" marker-end="url(#f1_g134_hs)"/>
+  </g>
+</svg>
+</svg>

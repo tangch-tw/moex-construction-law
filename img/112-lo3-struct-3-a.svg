@@ -1,0 +1,133 @@
+<svg width="1000" height="790" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 790" role="img"
+     aria-label="剪力牆配置示意圖。上半部為六個平面配置示意：第一列為牆交於一點（抗扭性不佳）、單側ㄈ形配置（不對稱）、中央剪力核（良好配置）；第二列為交叉斜牆交於一點（抗扭性不佳）、頂側ㄇ形配置（不對稱）、四角落配置（良好配置）。下半部為四個立面示意：剪力牆面內不連續、剪力牆面外不連續之力量傳遞立體圖（含樓版標註）、剪力牆中斷不連續、剪力牆自底層至頂層連續配置。">
+  <style>
+    .g90_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .g90_wall{stroke:#111;stroke-width:6;stroke-linecap:butt;fill:none}
+    .g90_gl{fill:none;stroke:#111;stroke-width:2.6}
+    .g90_sol{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .g90_hol{fill:#fff;stroke:#111;stroke-width:1.6}
+    .g90_hat{fill:none;stroke:#111;stroke-width:1}
+    .g90_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:22px;fill:#111}
+  </style>
+  <rect class="g90_ln" x="176" y="15" width="176" height="100"/>
+  <line class="g90_wall" x1="264" y1="15" x2="264" y2="55"/>
+  <line class="g90_wall" x1="264" y1="75" x2="264" y2="115"/>
+  <line class="g90_wall" x1="225" y1="65" x2="303" y2="65"/>
+  <rect class="g90_ln" x="442" y="15" width="176" height="100"/>
+  <line class="g90_wall" x1="445" y1="15" x2="445" y2="115"/>
+  <line class="g90_wall" x1="442" y1="18" x2="483" y2="18"/>
+  <line class="g90_wall" x1="442" y1="112" x2="483" y2="112"/>
+  <rect class="g90_ln" x="731" y="15" width="176" height="100"/>
+  <rect class="g90_wall" x="798.5" y="46.5" width="41" height="37"/>
+  <rect class="g90_ln" x="176" y="201" width="176" height="100"/>
+  <g stroke="#111" stroke-width="7" fill="none">
+    <line x1="236" y1="230" x2="292" y2="272"/>
+    <line x1="236" y1="272" x2="292" y2="230"/>
+  </g>
+  <rect class="g90_ln" x="442" y="201" width="176" height="100"/>
+  <line class="g90_wall" x1="442" y1="204" x2="618" y2="204"/>
+  <line class="g90_wall" x1="445" y1="201" x2="445" y2="243"/>
+  <line class="g90_wall" x1="615" y1="201" x2="615" y2="243"/>
+  <rect class="g90_ln" x="731" y="201" width="176" height="100"/>
+  <line class="g90_wall" x1="731" y1="204" x2="772" y2="204"/>
+  <line class="g90_wall" x1="866" y1="204" x2="907" y2="204"/>
+  <line class="g90_wall" x1="731" y1="298" x2="772" y2="298"/>
+  <line class="g90_wall" x1="866" y1="298" x2="907" y2="298"/>
+  <line class="g90_wall" x1="734" y1="201" x2="734" y2="243"/>
+  <line class="g90_wall" x1="734" y1="259" x2="734" y2="301"/>
+  <line class="g90_wall" x1="904" y1="201" x2="904" y2="243"/>
+  <line class="g90_wall" x1="904" y1="259" x2="904" y2="301"/>
+  <text class="g90_tx" x="264" y="148" text-anchor="middle">抗扭性不佳（交於一點）</text>
+  <text class="g90_tx" x="530" y="148" text-anchor="middle">不對稱-不佳</text>
+  <text class="g90_tx" x="819" y="148" text-anchor="middle">良好配置（剪力核）</text>
+  <text class="g90_tx" x="264" y="333" text-anchor="middle">抗扭性不佳（交於一點）</text>
+  <text class="g90_tx" x="530" y="333" text-anchor="middle">不對稱-不佳</text>
+  <text class="g90_tx" x="819" y="333" text-anchor="middle">良好配置</text>
+  <text class="g90_tx" x="541" y="377" text-anchor="middle">剪力牆（粗線）的平面配置示意</text>
+  <line class="g90_ln" x1="47.5" y1="435.5" x2="47.5" y2="641"/>
+  <line class="g90_ln" x1="98.1667" y1="435.5" x2="98.1667" y2="641"/>
+  <line class="g90_ln" x1="148.833" y1="435.5" x2="148.833" y2="641"/>
+  <line class="g90_ln" x1="199.5" y1="435.5" x2="199.5" y2="641"/>
+  <line class="g90_ln" x1="47.5" y1="435.5" x2="199.5" y2="435.5"/>
+  <line class="g90_ln" x1="47.5" y1="469.75" x2="199.5" y2="469.75"/>
+  <line class="g90_ln" x1="47.5" y1="504" x2="199.5" y2="504"/>
+  <line class="g90_ln" x1="47.5" y1="538.25" x2="199.5" y2="538.25"/>
+  <line class="g90_ln" x1="47.5" y1="572.5" x2="199.5" y2="572.5"/>
+  <line class="g90_ln" x1="47.5" y1="606.75" x2="199.5" y2="606.75"/>
+  <line class="g90_ln" x1="47.5" y1="641" x2="199.5" y2="641"/>
+  <rect class="g90_sol" x="47.5" y="435.5" width="50.6667" height="102.75"/>
+  <rect class="g90_sol" x="148.833" y="538.25" width="50.6667" height="102.75"/>
+  <line class="g90_gl" x1="30" y1="643" x2="216" y2="643"/>
+  <line class="g90_ln" x1="562" y1="430" x2="562" y2="638.5"/>
+  <line class="g90_ln" x1="611.167" y1="430" x2="611.167" y2="638.5"/>
+  <line class="g90_ln" x1="660.333" y1="430" x2="660.333" y2="638.5"/>
+  <line class="g90_ln" x1="709.5" y1="430" x2="709.5" y2="638.5"/>
+  <line class="g90_ln" x1="562" y1="430" x2="709.5" y2="430"/>
+  <line class="g90_ln" x1="562" y1="464.75" x2="709.5" y2="464.75"/>
+  <line class="g90_ln" x1="562" y1="499.5" x2="709.5" y2="499.5"/>
+  <line class="g90_ln" x1="562" y1="534.25" x2="709.5" y2="534.25"/>
+  <line class="g90_ln" x1="562" y1="569" x2="709.5" y2="569"/>
+  <line class="g90_ln" x1="562" y1="603.75" x2="709.5" y2="603.75"/>
+  <line class="g90_ln" x1="562" y1="638.5" x2="709.5" y2="638.5"/>
+  <rect class="g90_sol" x="611.167" y="430" width="49.1667" height="104.25"/>
+  <rect class="g90_sol" x="611.167" y="569" width="49.1667" height="69.5"/>
+  <line class="g90_gl" x1="530" y1="639" x2="726" y2="639"/>
+  <line class="g90_ln" x1="807.5" y1="428.5" x2="807.5" y2="632"/>
+  <line class="g90_ln" x1="856.333" y1="428.5" x2="856.333" y2="632"/>
+  <line class="g90_ln" x1="905.167" y1="428.5" x2="905.167" y2="632"/>
+  <line class="g90_ln" x1="954" y1="428.5" x2="954" y2="632"/>
+  <line class="g90_ln" x1="807.5" y1="428.5" x2="954" y2="428.5"/>
+  <line class="g90_ln" x1="807.5" y1="457.571" x2="954" y2="457.571"/>
+  <line class="g90_ln" x1="807.5" y1="486.643" x2="954" y2="486.643"/>
+  <line class="g90_ln" x1="807.5" y1="515.714" x2="954" y2="515.714"/>
+  <line class="g90_ln" x1="807.5" y1="544.786" x2="954" y2="544.786"/>
+  <line class="g90_ln" x1="807.5" y1="573.857" x2="954" y2="573.857"/>
+  <line class="g90_ln" x1="807.5" y1="602.929" x2="954" y2="602.929"/>
+  <line class="g90_ln" x1="807.5" y1="632" x2="954" y2="632"/>
+  <rect class="g90_sol" x="807.5" y="428.5" width="48.8333" height="203.5"/>
+  <rect class="g90_sol" x="905.167" y="428.5" width="48.8333" height="203.5"/>
+  <line class="g90_gl" x1="783" y1="632" x2="988" y2="632"/>
+  <polygon class="g90_hol" points="832,600 845,568 837,568 837,478 827,478 827,568 819,568"/>
+  <polygon class="g90_hol" points="928.5,600 941.5,568 933.5,568 933.5,478 923.5,478 923.5,568 915.5,568"/>
+  <line class="g90_ln" x1="265" y1="549" x2="372" y2="549"/>
+  <line class="g90_ln" x1="372" y1="549" x2="372" y2="605"/>
+  <line class="g90_ln" x1="372" y1="605" x2="265" y2="605"/>
+  <line class="g90_ln" x1="265" y1="605" x2="265" y2="549"/>
+  <line class="g90_ln" x1="373" y1="474" x2="480" y2="474"/>
+  <line class="g90_ln" x1="480" y1="474" x2="480" y2="530"/>
+  <line class="g90_ln" x1="480" y1="530" x2="373" y2="530"/>
+  <line class="g90_ln" x1="373" y1="530" x2="373" y2="474"/>
+  <line class="g90_ln" x1="265" y1="549" x2="373" y2="474"/>
+  <line class="g90_ln" x1="372" y1="549" x2="480" y2="474"/>
+  <line class="g90_ln" x1="265" y1="605" x2="373" y2="530"/>
+  <line class="g90_ln" x1="372" y1="605" x2="480" y2="530"/>
+  <defs><clipPath id="g90_slab"><polygon points="265,577 372,577 480,502 373,502"/></clipPath></defs>
+  <polygon points="265,577 372,577 480,502 373,502" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <g class="g90_hat" clip-path="url(#g90_slab)">
+    <line x1="265" y1="577" x2="373" y2="502"/>
+    <line x1="274" y1="577" x2="382" y2="502"/>
+    <line x1="283" y1="577" x2="391" y2="502"/>
+    <line x1="292" y1="577" x2="400" y2="502"/>
+    <line x1="301" y1="577" x2="409" y2="502"/>
+    <line x1="310" y1="577" x2="418" y2="502"/>
+    <line x1="319" y1="577" x2="427" y2="502"/>
+    <line x1="328" y1="577" x2="436" y2="502"/>
+    <line x1="337" y1="577" x2="445" y2="502"/>
+    <line x1="346" y1="577" x2="454" y2="502"/>
+    <line x1="355" y1="577" x2="463" y2="502"/>
+    <line x1="364" y1="577" x2="472" y2="502"/>
+    <line x1="373" y1="577" x2="481" y2="502"/>
+  </g>
+  <rect class="g90_sol" x="319" y="511.5" width="107" height="28"/>
+  <rect class="g90_sol" x="265" y="577" width="107" height="28"/>
+  <text class="g90_tx" x="290" y="505" text-anchor="end">樓版</text>
+  <polyline class="g90_ln" points="295,497 312,497 312,550"/>
+  <text class="g90_tx" x="123.5" y="741" text-anchor="middle">剪力牆不連續</text>
+  <text class="g90_tx" x="123.5" y="771" text-anchor="middle">（面內不連續）-不佳</text>
+  <text class="g90_tx" x="365" y="711" text-anchor="middle">剪力牆不連續</text>
+  <text class="g90_tx" x="365" y="741" text-anchor="middle">之力量傳遞</text>
+  <text class="g90_tx" x="365" y="771" text-anchor="middle">（面外不連續）-不佳</text>
+  <text class="g90_tx" x="636" y="741" text-anchor="middle">剪力牆中斷不連續-</text>
+  <text class="g90_tx" x="636" y="771" text-anchor="middle">不佳</text>
+  <text class="g90_tx" x="881" y="756" text-anchor="middle">剪力牆連續配置-佳</text>
+</svg>

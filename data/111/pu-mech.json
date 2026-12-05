@@ -85,7 +85,7 @@
    "type": "申論題（作圖／計算）",
    "mode": "review",
    "question": "桁架承受載重如圖所示，試求支承 A 的反力及桿件 BC、BD、AB、AD 所承受的力。（25 分）",
-   "question_image": "img/111-pu-mech-2-q.png",
+   "question_image": "img/111-pu-mech-2-q.svg",
    "answer_image": "img/111-pu-mech-2-a.png",
    "reference_answer": "令彎矩順時針為正、水平方向右為正、垂直方向上為正、桿件內力拉力為正。\n\n（一）整體力平衡\n1. ΣM_A ＝ 0：10×4 ＋ 15×8 ＋ R_E×3 ＝ 0　∴ R_E ＝ −53.33 kN\n2. ΣF_x ＝ 0：20 ＋ R_E（＝−53.33）＋ A_x ＝ 0　∴ A_x ＝ 33.33 kN\n3. ΣF_y ＝ 0：−10 − 15 ＋ A_y ＝ 0　∴ A_y ＝ 25 kN\n\n（二）C 節點水平力平衡\nΣF_y ＝ 0：−(3／5) S_BC − 15 ＝ 0　∴ S_BC ＝ −25 kN\n\n（三）B 節點垂直力平衡\nΣF_y ＝ 0：S_BD − (3／5) × S_BC（＝−25）＝ 0　∴ S_BD ＝ 15 kN\n\n（四）A 節點力平衡\nΣF_y ＝ 0：25 ＋ (3／5) S_AD ＝ 0　∴ S_AD ＝ −41.67 kN\nΣF_x ＝ 0：A_x（＝33.33）＋ S_AB ＋ (4／5) S_AD（＝−41.67）＝ 0　∴ S_AB ＝ 0 kN",
    "legal_source": "靜力學；桁架分析",

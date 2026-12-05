@@ -1,0 +1,47 @@
+<svg width="502" height="376" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 502 376" role="img"
+     aria-label="多層多跨鋼構架梁柱銜接示意圖。左右各一支鋼柱，上下各一層鋼梁。上層鋼梁之工地接頭設置在柱面；下層鋼梁先於柱側伸出一段托梁，工地接頭設置在離柱面一段距離處。四處接頭均以虛線引線標示「工地接頭」。">
+  <style>
+    .g35_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .g35_ld{fill:none;stroke:#111;stroke-width:1.6;stroke-dasharray:9 6}
+    .g35_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111}
+  </style>
+  <defs>
+    <marker id="g35_ar" viewBox="0 0 11 11" refX="10" refY="5.5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L11,5.5 L0,11 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- 鋼柱 -->
+  <rect class="g35_ln" x="64" y="43" width="15" height="317"/>
+  <rect class="g35_ln" x="422" y="43" width="16" height="317"/>
+
+  <!-- 上層鋼梁：接頭設於柱面 -->
+  <rect class="g35_ln" x="15" y="106" width="47" height="18"/>
+  <rect class="g35_ln" x="82" y="106" width="336" height="18"/>
+  <rect class="g35_ln" x="445" y="106" width="45" height="18"/>
+  <line class="g35_ln" x1="64" y1="106" x2="79" y2="106"/>
+  <line class="g35_ln" x1="64" y1="124" x2="79" y2="124"/>
+  <line class="g35_ln" x1="422" y1="106" x2="438" y2="106"/>
+  <line class="g35_ln" x1="422" y1="124" x2="438" y2="124"/>
+
+  <!-- 下層鋼梁：接頭離柱面一段距離 -->
+  <rect class="g35_ln" x="18" y="282" width="112" height="18"/>
+  <rect class="g35_ln" x="137" y="282" width="241" height="18"/>
+  <rect class="g35_ln" x="385" y="282" width="106" height="18"/>
+
+  <!-- 標註文字 -->
+  <text class="g35_tx" x="70" y="32" text-anchor="middle">鋼柱</text>
+  <text class="g35_tx" x="433" y="32" text-anchor="middle">鋼柱</text>
+  <text class="g35_tx" x="237" y="94" text-anchor="middle">鋼梁</text>
+  <text class="g35_tx" x="255" y="328" text-anchor="middle">鋼梁</text>
+  <text class="g35_tx" x="248" y="182" text-anchor="middle">工地接頭</text>
+  <text class="g35_tx" x="248" y="246" text-anchor="middle">工地接頭</text>
+
+  <!-- 上層引線 -->
+  <line class="g35_ld" x1="185" y1="163" x2="87" y2="129" marker-end="url(#g35_ar)"/>
+  <line class="g35_ld" x1="311" y1="165" x2="411" y2="129" marker-end="url(#g35_ar)"/>
+
+  <!-- 下層引線 -->
+  <line class="g35_ld" x1="188" y1="242" x2="140" y2="275" marker-end="url(#g35_ar)"/>
+  <line class="g35_ld" x1="308" y1="243" x2="375" y2="277" marker-end="url(#g35_ar)"/>
+</svg>

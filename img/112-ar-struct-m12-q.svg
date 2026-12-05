@@ -1,0 +1,54 @@
+<svg width="540" height="216" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 216" role="img"
+     aria-label="立體構件示意圖。一長方形斷面構件以斜面切斷，左端垂直斷面標示 A₀ ＝ 100 平方公分，斜面與水平方向夾角標示 θ ＝ 45 度；構件左右兩端各受一軸向拉力 P ＝ 1000 N，左端向左、右端向右，作用線通過斷面中心，構件內部隱藏段以虛線表示。">
+  <style>
+    .g80_ol{fill:none;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .g80_hd{fill:none;stroke:#111;stroke-width:1.6;stroke-dasharray:9 6}
+    .g80_fc{fill:none;stroke:#111;stroke-width:3.4}
+    .g80_fd{fill:none;stroke:#111;stroke-width:3.4;stroke-dasharray:7 5}
+    .g80_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+  </style>
+  <defs>
+    <marker id="g80_bg" viewBox="0 0 13 13" refX="13" refY="6.5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L13,6.5 L0,13 L3.2,6.5 z" fill="#111"/>
+    </marker>
+    <marker id="g80_sm" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L8,4 L0,8 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- 隱藏稜線 -->
+  <g class="g80_hd">
+    <line x1="206"   y1="33.3" x2="206"   y2="148"/>
+    <line x1="127.7" y1="205.5" x2="206"  y2="148"/>
+    <line x1="206"   y1="148"  x2="445.8" y2="148"/>
+  </g>
+
+  <!-- 可見輪廓 -->
+  <g class="g80_ol">
+    <!-- 左端面（可見兩邊） -->
+    <line x1="127.7" y1="90.8" x2="127.7" y2="205.5"/>
+    <line x1="127.7" y1="90.8" x2="206"   y2="33.3"/>
+    <!-- 頂面 -->
+    <line x1="206"   y1="33.3" x2="366"   y2="33.3"/>
+    <line x1="127.7" y1="90.8" x2="287.7" y2="90.8"/>
+    <!-- 底面前緣 -->
+    <line x1="127.7" y1="205.5" x2="367.5" y2="205.5"/>
+    <!-- 斜切面 -->
+    <path d="M287.7,90.8 L366,33.3 L445.8,148 L367.5,205.5 Z"/>
+  </g>
+
+  <!-- 左端軸力 P -->
+  <line class="g80_fd" x1="166.9" y1="119.4" x2="129" y2="119.4"/>
+  <line class="g80_fc" x1="129"   y1="119.4" x2="71"  y2="119.4" marker-end="url(#g80_bg)"/>
+  <line class="g80_fc" x1="160"   y1="119.4" x2="166.9" y2="119.4" marker-end="url(#g80_sm)"/>
+
+  <!-- 右端軸力 P -->
+  <line class="g80_fc" x1="366.8" y1="119.4" x2="484" y2="119.4" marker-end="url(#g80_bg)"/>
+  <line class="g80_fc" x1="373.7" y1="119.4" x2="366.8" y2="119.4" marker-end="url(#g80_sm)"/>
+
+  <!-- 標註 -->
+  <text class="g80_tx" x="10"  y="104">P=1000 N</text>
+  <text class="g80_tx" x="430" y="104">P=1000 N</text>
+  <text class="g80_tx" x="16"  y="178">A<tspan font-size="13" dy="4">0</tspan><tspan dy="-4">=100 cm</tspan><tspan font-size="13" dy="-8">2</tspan></text>
+  <text class="g80_tx" x="278" y="193">θ=45°</text>
+</svg>

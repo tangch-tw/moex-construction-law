@@ -1,0 +1,402 @@
+<svg width="720" height="3349.22" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720.00 3349.22" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="10.00" y="10.00" width="700.00" height="270.97" viewBox="0 0 620 240" overflow="visible">
+  <style>
+    .f1_g105_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f1_g105_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f1_g105_dim{fill:none;stroke:#111;stroke-width:1}
+    .f1_g105_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .f1_g105_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:16px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f1_g105_ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+    <marker id="f1_g105_am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 左分離體 AB -->
+  <line class="f1_g105_ln" x1="40" y1="66" x2="220" y2="66"/>
+  <g class="f1_g105_ln" marker-end="url(#f1_g105_am)">
+    <line x1="40" y1="66" x2="40" y2="98"/>
+    <line x1="85" y1="66" x2="85" y2="98"/>
+    <line x1="130" y1="66" x2="130" y2="98"/>
+    <line x1="175" y1="66" x2="175" y2="98"/>
+    <line x1="220" y1="66" x2="220" y2="98"/>
+  </g>
+  <line class="f1_g105_hv" x1="40" y1="105" x2="220" y2="105"/>
+  <text class="f1_g105_tx" x="130" y="58" text-anchor="middle">W</text>
+  <text class="f1_g105_tx" x="34" y="128" text-anchor="middle">A</text>
+  <text class="f1_g105_tx" x="220" y="128" text-anchor="middle">B</text>
+  <line class="f1_g105_ln" x1="248" y1="128" x2="248" y2="76" marker-end="url(#f1_g105_ar)"/>
+
+  <!-- 切口彎矩 M_BA -->
+  <path class="f1_g105_ln" d="M 272,72 C 290,80 290,106 274,118" marker-end="url(#f1_g105_ar)"/>
+  <text class="f1_g105_it" x="288" y="62">M<tspan font-size="11" dy="4">BA</tspan></text>
+  <path class="f1_g105_ln" d="M 336,72 C 318,80 318,106 334,118" marker-end="url(#f1_g105_ar)"/>
+  <line class="f1_g105_ln" x1="356" y1="70" x2="356" y2="126" marker-end="url(#f1_g105_ar)"/>
+
+  <!-- 右分離體 BC -->
+  <text class="f1_g105_tx" x="382" y="52" text-anchor="middle">B</text>
+  <line class="f1_g105_ln" x1="382" y1="66" x2="508" y2="66"/>
+  <g class="f1_g105_ln" marker-end="url(#f1_g105_am)">
+    <line x1="382" y1="66" x2="382" y2="98"/>
+    <line x1="445" y1="66" x2="445" y2="98"/>
+    <line x1="508" y1="66" x2="508" y2="98"/>
+  </g>
+  <line class="f1_g105_hv" x1="382" y1="105" x2="508" y2="105"/>
+  <line class="f1_g105_dim" x1="382" y1="93" x2="382" y2="117"/>
+
+  <!-- C 鉸支承 -->
+  <g transform="translate(508,105)">
+    <path d="M0,0 L-9,15 L9,15 Z" fill="none" stroke="#111" stroke-width="1.6"/>
+    <rect x="-15" y="15" width="30" height="3" fill="#4a4a4a"/>
+    <g class="f1_g105_dim">
+      <line x1="-15" y1="28" x2="-7" y2="18"/>
+      <line x1="-8" y1="28" x2="0" y2="18"/>
+      <line x1="-1" y1="28" x2="7" y2="18"/>
+      <line x1="6" y1="28" x2="14" y2="18"/>
+    </g>
+  </g>
+  <line class="f1_g105_ln" x1="518" y1="105" x2="606" y2="105" marker-end="url(#f1_g105_ar)"/>
+  <text class="f1_g105_it" x="548" y="96">H<tspan font-size="11" dy="4">C</tspan></text>
+  <text class="f1_g105_tx" x="532" y="134" text-anchor="middle">C</text>
+  <line class="f1_g105_ln" x1="508" y1="198" x2="508" y2="142" marker-end="url(#f1_g105_ar)"/>
+  <text class="f1_g105_it" x="474" y="180">R<tspan font-size="11" dy="4">C</tspan></text>
+
+  <!-- B 端柱 BE 傳來之力 -->
+  <line class="f1_g105_ln" x1="374" y1="170" x2="374" y2="124" marker-end="url(#f1_g105_ar)"/>
+  <line class="f1_g105_ln" x1="400" y1="142" x2="348" y2="142" marker-end="url(#f1_g105_ar)"/>
+  <text class="f1_g105_it" x="406" y="147">V<tspan font-size="11" dy="4">BE</tspan></text>
+  <path class="f1_g105_ln" d="M 398,156 C 396,178 358,182 350,164" marker-end="url(#f1_g105_ar)"/>
+  <text class="f1_g105_it" x="356" y="200">M<tspan font-size="11" dy="4">BE</tspan></text>
+</svg>
+<svg x="10.00" y="306.97" width="700.00" height="341.67" viewBox="0 0 420 205" overflow="visible">
+  <style>
+    .f2_g106_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f2_g106_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f2_g106_dim{fill:none;stroke:#111;stroke-width:1}
+    .f2_g106_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .f2_g106_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:16px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f2_g106_ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+    <marker id="f2_g106_am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 固端（牆） -->
+  <line class="f2_g106_hv" x1="112" y1="42" x2="112" y2="158"/>
+  <g class="f2_g106_dim">
+    <line x1="112" y1="56" x2="88" y2="80"/>
+    <line x1="112" y1="78" x2="88" y2="102"/>
+    <line x1="112" y1="100" x2="88" y2="124"/>
+    <line x1="112" y1="122" x2="88" y2="146"/>
+  </g>
+  <text class="f2_g106_tx" x="112" y="182" text-anchor="middle">固端</text>
+
+  <!-- 均布載重 -->
+  <line class="f2_g106_ln" x1="112" y1="66" x2="330" y2="66"/>
+  <g class="f2_g106_ln" marker-end="url(#f2_g106_am)">
+    <line x1="112" y1="66" x2="112" y2="98"/>
+    <line x1="166" y1="66" x2="166" y2="98"/>
+    <line x1="221" y1="66" x2="221" y2="98"/>
+    <line x1="276" y1="66" x2="276" y2="98"/>
+    <line x1="330" y1="66" x2="330" y2="98"/>
+  </g>
+  <text class="f2_g106_tx" x="221" y="56" text-anchor="middle">W</text>
+  <text class="f2_g106_tx" x="112" y="34" text-anchor="middle">B</text>
+
+  <!-- 梁 -->
+  <line class="f2_g106_hv" x1="112" y1="105" x2="330" y2="105"/>
+
+  <!-- 固端彎矩 -->
+  <path class="f2_g106_ln" d="M 78,54 C 96,68 96,132 80,152" marker-end="url(#f2_g106_ar)"/>
+  <text class="f2_g106_it" x="14" y="110">M<tspan font-size="11" dy="-7">F</tspan><tspan font-size="11" dy="12" dx="-10">BC</tspan></text>
+
+  <!-- C 鉸支承 -->
+  <g transform="translate(330,105)">
+    <path d="M0,0 L-11,18 L11,18 Z" fill="none" stroke="#111" stroke-width="1.6"/>
+    <rect x="-18" y="18" width="36" height="3" fill="#4a4a4a"/>
+    <g class="f2_g106_dim">
+      <line x1="-18" y1="32" x2="-9" y2="21"/>
+      <line x1="-9" y1="32" x2="0" y2="21"/>
+      <line x1="0" y1="32" x2="9" y2="21"/>
+      <line x1="9" y1="32" x2="18" y2="21"/>
+    </g>
+  </g>
+  <text class="f2_g106_tx" x="358" y="142" text-anchor="middle">C</text>
+</svg>
+<svg x="10.00" y="674.63" width="700.00" height="466.67" viewBox="0 0 270 180" overflow="visible">
+  <style>
+    .f3_g107_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f3_g107_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .f3_g107_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:16px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f3_g107_ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 節點 B -->
+  <text class="f3_g107_tx" x="135" y="58" text-anchor="middle">B</text>
+  <line class="f3_g107_ln" x1="115" y1="74" x2="155" y2="74"/>
+  <line class="f3_g107_ln" x1="135" y1="74" x2="135" y2="98"/>
+
+  <!-- M_BA -->
+  <path class="f3_g107_ln" d="M 108,40 C 92,56 92,92 104,106" marker-end="url(#f3_g107_ar)"/>
+  <text class="f3_g107_it" x="36" y="80">M<tspan font-size="11" dy="4">BA</tspan></text>
+  <!-- M_BC -->
+  <path class="f3_g107_ln" d="M 162,40 C 178,56 178,92 166,106" marker-end="url(#f3_g107_ar)"/>
+  <text class="f3_g107_it" x="186" y="80">M<tspan font-size="11" dy="4">BC</tspan></text>
+  <!-- M_BE -->
+  <path class="f3_g107_ln" d="M 164,116 C 158,136 114,140 104,124" marker-end="url(#f3_g107_ar)"/>
+  <text class="f3_g107_it" x="112" y="166">M<tspan font-size="11" dy="4">BE</tspan></text>
+</svg>
+<svg x="10.00" y="1167.30" width="700.00" height="252.00" viewBox="0 0 700 252" overflow="visible">
+  <style>
+    .f4_g108_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:round}
+    .f4_g108_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .f4_g108_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111;font-style:italic}
+    .f4_g108_cap{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+  </style>
+
+  <!-- 左圖：M_BC 較小 -->
+  <line class="f4_g108_ln" x1="50" y1="60" x2="300" y2="60"/>
+  <text class="f4_g108_tx" x="40" y="80" text-anchor="middle">A</text>
+  <text class="f4_g108_tx" x="206" y="48" text-anchor="middle">B</text>
+  <text class="f4_g108_tx" x="312" y="80" text-anchor="middle">C</text>
+  <path class="f4_g108_ln" d="M 50,60 C 110,66 170,98 206,170"/>
+  <line class="f4_g108_ln" x1="206" y1="170" x2="206" y2="87"/>
+  <path class="f4_g108_ln" d="M 206,87 C 222,70 232,52 252,50 C 272,48 288,53 300,60"/>
+  <text class="f4_g108_it" x="214" y="104">M<tspan font-size="11" dy="4">BC</tspan></text>
+  <text class="f4_g108_it" x="150" y="196">M<tspan font-size="11" dy="4">BA</tspan><tspan font-size="16" dy="-4" font-style="normal">=12.5w</tspan></text>
+
+  <!-- 右圖：M_BC 較大 -->
+  <line class="f4_g108_ln" x1="390" y1="60" x2="640" y2="60"/>
+  <text class="f4_g108_tx" x="380" y="80" text-anchor="middle">A</text>
+  <text class="f4_g108_tx" x="546" y="48" text-anchor="middle">B</text>
+  <text class="f4_g108_tx" x="652" y="80" text-anchor="middle">C</text>
+  <path class="f4_g108_ln" d="M 390,60 C 450,66 510,98 546,170"/>
+  <line class="f4_g108_ln" x1="546" y1="170" x2="546" y2="125"/>
+  <path class="f4_g108_ln" d="M 546,125 C 560,102 590,72 640,60"/>
+  <text class="f4_g108_it" x="556" y="146">M<tspan font-size="11" dy="4">BC</tspan></text>
+  <text class="f4_g108_it" x="474" y="196">M<tspan font-size="11" dy="4">BA</tspan><tspan font-size="16" dy="-4" font-style="normal">=12.5w</tspan></text>
+
+  <text class="f4_g108_cap" x="350" y="236" text-anchor="middle">水平桿件 ABC 可能彎矩圖（繪於壓力側）</text>
+</svg>
+<svg x="10.00" y="1445.30" width="700.00" height="250.00" viewBox="0 0 700 250" overflow="visible">
+  <style>
+    .f5_g109_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f5_g109_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f5_g109_dim{fill:none;stroke:#111;stroke-width:1}
+    .f5_g109_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .f5_g109_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:16px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f5_g109_ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+    <marker id="f5_g109_am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 左分離體 DE -->
+  <line class="f5_g109_ln" x1="40" y1="86" x2="300" y2="86"/>
+  <g class="f5_g109_ln" marker-end="url(#f5_g109_am)">
+    <line x1="40" y1="86" x2="40" y2="118"/>
+    <line x1="83" y1="86" x2="83" y2="118"/>
+    <line x1="127" y1="86" x2="127" y2="118"/>
+    <line x1="170" y1="86" x2="170" y2="118"/>
+    <line x1="213" y1="86" x2="213" y2="118"/>
+    <line x1="257" y1="86" x2="257" y2="118"/>
+    <line x1="300" y1="86" x2="300" y2="118"/>
+  </g>
+  <line class="f5_g109_hv" x1="40" y1="125" x2="300" y2="125"/>
+  <text class="f5_g109_tx" x="170" y="78" text-anchor="middle">W</text>
+  <text class="f5_g109_tx" x="36" y="148" text-anchor="middle">D</text>
+  <text class="f5_g109_tx" x="300" y="148" text-anchor="middle">E</text>
+  <line class="f5_g109_ln" x1="325" y1="148" x2="325" y2="96" marker-end="url(#f5_g109_ar)"/>
+
+  <!-- 切口彎矩 M_ED -->
+  <path class="f5_g109_ln" d="M 350,92 C 368,100 368,126 352,138" marker-end="url(#f5_g109_ar)"/>
+  <text class="f5_g109_it" x="340" y="80">M<tspan font-size="11" dy="4">ED</tspan></text>
+  <path class="f5_g109_ln" d="M 414,92 C 396,100 396,126 412,138" marker-end="url(#f5_g109_ar)"/>
+  <line class="f5_g109_ln" x1="434" y1="90" x2="434" y2="146" marker-end="url(#f5_g109_ar)"/>
+
+  <!-- 右分離體 EF：柱 EB 傳來之彎矩與軸力 -->
+  <path class="f5_g109_ln" d="M 438,64 C 444,42 486,40 494,58" marker-end="url(#f5_g109_ar)"/>
+  <text class="f5_g109_it" x="432" y="30">M<tspan font-size="11" dy="4">EB</tspan></text>
+  <line class="f5_g109_ln" x1="462" y1="56" x2="462" y2="118" marker-end="url(#f5_g109_ar)"/>
+
+  <line class="f5_g109_ln" x1="462" y1="86" x2="582" y2="86"/>
+  <g class="f5_g109_ln" marker-end="url(#f5_g109_am)">
+    <line x1="492" y1="86" x2="492" y2="118"/>
+    <line x1="522" y1="86" x2="522" y2="118"/>
+    <line x1="552" y1="86" x2="552" y2="118"/>
+    <line x1="582" y1="86" x2="582" y2="118"/>
+  </g>
+  <line class="f5_g109_hv" x1="462" y1="125" x2="582" y2="125"/>
+  <line class="f5_g109_dim" x1="462" y1="112" x2="462" y2="142"/>
+  <line class="f5_g109_ln" x1="436" y1="108" x2="494" y2="108" marker-end="url(#f5_g109_ar)"/>
+  <text class="f5_g109_tx" x="474" y="148" text-anchor="middle">E</text>
+
+  <!-- F 鉸支承 -->
+  <g transform="translate(582,125)">
+    <path d="M0,0 L-9,15 L9,15 Z" fill="none" stroke="#111" stroke-width="1.6"/>
+    <rect x="-15" y="15" width="30" height="3" fill="#4a4a4a"/>
+    <g class="f5_g109_dim">
+      <line x1="-15" y1="28" x2="-7" y2="18"/>
+      <line x1="-8" y1="28" x2="0" y2="18"/>
+      <line x1="-1" y1="28" x2="7" y2="18"/>
+      <line x1="6" y1="28" x2="14" y2="18"/>
+    </g>
+  </g>
+  <text class="f5_g109_tx" x="606" y="152" text-anchor="middle">F</text>
+  <line class="f5_g109_ln" x1="676" y1="125" x2="594" y2="125" marker-end="url(#f5_g109_ar)"/>
+  <text class="f5_g109_it" x="632" y="112">H<tspan font-size="11" dy="4">F</tspan></text>
+  <line class="f5_g109_ln" x1="582" y1="218" x2="582" y2="162" marker-end="url(#f5_g109_ar)"/>
+  <text class="f5_g109_it" x="548" y="202">R<tspan font-size="11" dy="4">F</tspan></text>
+
+  <!-- E 端柱 EG 傳來之力 -->
+  <line class="f5_g109_ln" x1="454" y1="192" x2="454" y2="146" marker-end="url(#f5_g109_ar)"/>
+  <line class="f5_g109_ln" x1="482" y1="164" x2="428" y2="164" marker-end="url(#f5_g109_ar)"/>
+  <text class="f5_g109_it" x="488" y="170">V<tspan font-size="11" dy="4">EG</tspan></text>
+  <path class="f5_g109_ln" d="M 480,178 C 478,200 438,204 430,186" marker-end="url(#f5_g109_ar)"/>
+  <text class="f5_g109_it" x="436" y="222">M<tspan font-size="11" dy="4">EG</tspan></text>
+</svg>
+<svg x="10.00" y="1721.30" width="700.00" height="510.00" viewBox="0 0 280 204" overflow="visible">
+  <style>
+    .f6_g110_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f6_g110_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .f6_g110_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:16px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f6_g110_ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 節點 E -->
+  <line class="f6_g110_ln" x1="118" y1="104" x2="158" y2="104"/>
+  <line class="f6_g110_ln" x1="138" y1="84" x2="138" y2="124"/>
+  <text class="f6_g110_tx" x="166" y="92" text-anchor="middle">E</text>
+
+  <!-- M_EB 上 -->
+  <path class="f6_g110_ln" d="M 104,74 C 112,54 160,50 172,66" marker-end="url(#f6_g110_ar)"/>
+  <text class="f6_g110_it" x="112" y="42">M<tspan font-size="11" dy="4">EB</tspan></text>
+  <!-- M_ED 左 -->
+  <path class="f6_g110_ln" d="M 94,72 C 78,86 78,118 90,134" marker-end="url(#f6_g110_ar)"/>
+  <text class="f6_g110_it" x="14" y="104">M<tspan font-size="11" dy="4">ED</tspan></text>
+  <!-- M_EF 右 -->
+  <path class="f6_g110_ln" d="M 182,72 C 198,86 198,118 186,134" marker-end="url(#f6_g110_ar)"/>
+  <text class="f6_g110_it" x="204" y="112">M<tspan font-size="11" dy="4">EF</tspan></text>
+  <!-- M_EG 下 -->
+  <path class="f6_g110_ln" d="M 172,142 C 164,162 116,166 104,150" marker-end="url(#f6_g110_ar)"/>
+  <text class="f6_g110_it" x="114" y="188">M<tspan font-size="11" dy="4">EG</tspan></text>
+</svg>
+<svg x="10.00" y="2257.30" width="700.00" height="597.92" viewBox="0 0 480 410" overflow="visible">
+  <style>
+    .f7_g111_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f7_g111_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f7_g111_dim{fill:none;stroke:#111;stroke-width:1}
+    .f7_g111_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .f7_g111_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:16px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f7_g111_ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- BE 桿 -->
+  <line class="f7_g111_hv" x1="130" y1="100" x2="130" y2="300"/>
+  <line class="f7_g111_ln" x1="130" y1="46" x2="130" y2="96" marker-end="url(#f7_g111_ar)"/>
+  <text class="f7_g111_it" x="104" y="36">N<tspan font-size="11" dy="4">BE</tspan></text>
+  <path class="f7_g111_ln" d="M 164,98 C 170,64 106,60 98,86" marker-end="url(#f7_g111_ar)"/>
+  <text class="f7_g111_it" x="34" y="84">M<tspan font-size="11" dy="4">BE</tspan></text>
+  <line class="f7_g111_ln" x1="100" y1="106" x2="162" y2="106" marker-end="url(#f7_g111_ar)"/>
+  <text class="f7_g111_it" x="168" y="114">V<tspan font-size="11" dy="4">BE</tspan></text>
+  <text class="f7_g111_tx" x="112" y="128" text-anchor="middle">B</text>
+
+  <text class="f7_g111_tx" x="112" y="272" text-anchor="middle">E</text>
+  <line class="f7_g111_ln" x1="196" y1="300" x2="100" y2="300" marker-end="url(#f7_g111_ar)"/>
+  <text class="f7_g111_it" x="202" y="294">V<tspan font-size="11" dy="4">EB</tspan></text>
+  <line class="f7_g111_ln" x1="130" y1="352" x2="130" y2="306" marker-end="url(#f7_g111_ar)"/>
+  <text class="f7_g111_it" x="104" y="384">N<tspan font-size="11" dy="4">EB</tspan></text>
+  <path class="f7_g111_ln" d="M 100,316 C 104,344 158,348 168,326" marker-end="url(#f7_g111_ar)"/>
+  <text class="f7_g111_it" x="34" y="320">M<tspan font-size="11" dy="4">EB</tspan></text>
+
+  <!-- EG 桿 -->
+  <line class="f7_g111_hv" x1="350" y1="100" x2="350" y2="300"/>
+  <line class="f7_g111_ln" x1="350" y1="46" x2="350" y2="96" marker-end="url(#f7_g111_ar)"/>
+  <text class="f7_g111_it" x="324" y="36">N<tspan font-size="11" dy="4">EG</tspan></text>
+  <path class="f7_g111_ln" d="M 384,98 C 390,64 326,60 318,86" marker-end="url(#f7_g111_ar)"/>
+  <text class="f7_g111_it" x="392" y="66">M<tspan font-size="11" dy="4">EG</tspan></text>
+  <line class="f7_g111_ln" x1="300" y1="106" x2="382" y2="106" marker-end="url(#f7_g111_ar)"/>
+  <text class="f7_g111_it" x="240" y="100">V<tspan font-size="11" dy="4">EG</tspan></text>
+  <text class="f7_g111_tx" x="372" y="128" text-anchor="middle">E</text>
+
+  <text class="f7_g111_tx" x="376" y="294" text-anchor="middle">G</text>
+  <g transform="translate(350,300)">
+    <path d="M0,0 L-11,18 L11,18 Z" fill="none" stroke="#111" stroke-width="1.6"/>
+    <rect x="-18" y="18" width="36" height="3" fill="#4a4a4a"/>
+    <g class="f7_g111_dim">
+      <line x1="-18" y1="32" x2="-9" y2="21"/>
+      <line x1="-9" y1="32" x2="0" y2="21"/>
+      <line x1="0" y1="32" x2="9" y2="21"/>
+      <line x1="9" y1="32" x2="18" y2="21"/>
+    </g>
+  </g>
+  <line class="f7_g111_ln" x1="348" y1="302" x2="246" y2="302" marker-end="url(#f7_g111_ar)"/>
+  <text class="f7_g111_it" x="276" y="292">H<tspan font-size="11" dy="4">G</tspan></text>
+  <line class="f7_g111_ln" x1="350" y1="392" x2="350" y2="340" marker-end="url(#f7_g111_ar)"/>
+  <text class="f7_g111_it" x="314" y="382">R<tspan font-size="11" dy="4">G</tspan></text>
+</svg>
+<svg x="10.00" y="2881.22" width="700.00" height="252.00" viewBox="0 0 700 252" overflow="visible">
+  <style>
+    .f8_g112_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:round}
+    .f8_g112_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .f8_g112_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111;font-style:italic}
+    .f8_g112_cap{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+  </style>
+
+  <!-- 左圖：M_EF 較小 -->
+  <line class="f8_g112_ln" x1="50" y1="60" x2="300" y2="60"/>
+  <text class="f8_g112_tx" x="40" y="48" text-anchor="middle">D</text>
+  <text class="f8_g112_tx" x="225" y="48" text-anchor="middle">E</text>
+  <text class="f8_g112_tx" x="300" y="48" text-anchor="middle">F</text>
+  <path class="f8_g112_ln" d="M 50,60 C 115,66 185,98 225,170"/>
+  <line class="f8_g112_ln" x1="225" y1="170" x2="225" y2="76"/>
+  <path class="f8_g112_ln" d="M 225,76 C 238,64 246,51 262,50 C 278,49 292,54 300,60"/>
+  <text class="f8_g112_it" x="233" y="94">M<tspan font-size="11" dy="4">EF</tspan></text>
+  <text class="f8_g112_it" x="168" y="196">M<tspan font-size="11" dy="4">ED</tspan><tspan font-size="16" dy="-4" font-style="normal">=24.5w</tspan></text>
+
+  <!-- 右圖：M_EF 較大 -->
+  <line class="f8_g112_ln" x1="390" y1="60" x2="640" y2="60"/>
+  <text class="f8_g112_tx" x="380" y="48" text-anchor="middle">D</text>
+  <text class="f8_g112_tx" x="565" y="48" text-anchor="middle">E</text>
+  <text class="f8_g112_tx" x="640" y="48" text-anchor="middle">F</text>
+  <path class="f8_g112_ln" d="M 390,60 C 455,66 525,98 565,170"/>
+  <line class="f8_g112_ln" x1="565" y1="170" x2="565" y2="125"/>
+  <path class="f8_g112_ln" d="M 565,125 C 578,104 600,76 640,60"/>
+  <text class="f8_g112_it" x="575" y="146">M<tspan font-size="11" dy="4">EF</tspan></text>
+  <text class="f8_g112_it" x="508" y="196">M<tspan font-size="11" dy="4">ED</tspan><tspan font-size="16" dy="-4" font-style="normal">=24.5w</tspan></text>
+
+  <text class="f8_g112_cap" x="350" y="236" text-anchor="middle">水平桿件 DEF 可能彎矩圖（繪於壓力側）</text>
+</svg>
+<svg x="10.00" y="3159.22" width="700.00" height="180.00" viewBox="0 0 700 180" overflow="visible">
+  <style>
+    .f9_g113_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f9_g113_bar{fill:none;stroke:#111;stroke-width:3.4;stroke-linecap:butt}
+    .f9_g113_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .f9_g113_cap{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+  </style>
+
+  <!-- 左圖 -->
+  <rect class="f9_g113_ln" x="50" y="60" width="250" height="42"/>
+  <text class="f9_g113_tx" x="50" y="50" text-anchor="middle">D</text>
+  <text class="f9_g113_tx" x="225" y="50" text-anchor="middle">E</text>
+  <text class="f9_g113_tx" x="300" y="50" text-anchor="middle">F</text>
+  <line class="f9_g113_bar" x1="58" y1="70" x2="260" y2="70"/>
+  <line class="f9_g113_bar" x1="239" y1="92" x2="292" y2="92"/>
+
+  <!-- 右圖 -->
+  <rect class="f9_g113_ln" x="390" y="60" width="250" height="42"/>
+  <text class="f9_g113_tx" x="390" y="50" text-anchor="middle">D</text>
+  <text class="f9_g113_tx" x="565" y="50" text-anchor="middle">E</text>
+  <text class="f9_g113_tx" x="640" y="50" text-anchor="middle">F</text>
+  <line class="f9_g113_bar" x1="398" y1="70" x2="632" y2="70"/>
+
+  <text class="f9_g113_cap" x="350" y="150" text-anchor="middle">水平桿件 DEF 可能主要拉力鋼筋（粗線）配置</text>
+</svg>
+</svg>

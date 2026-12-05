@@ -1,0 +1,82 @@
+<svg width="996" height="392" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 996 392" role="img"
+     aria-label="玻璃能量收支示意圖兩則。左圖為 3 mm 透明玻璃單層玻璃：入射太陽光 100%，反射 7%，透射能量 85%，玻璃吸收後再以輻射與對流向室外釋出 6%、向室內釋出 2%。右圖為 6mm/12mm/6mm 普通中空玻璃複層玻璃，四個玻璃面由室外至室內編號 1 至 4：入射太陽光 100%，反射 8% 與 8%，穿透能量 84%；室內輻射 100%，室內輻射損失 80%，反射和對流 10%，輻射 10%。">
+  <style>
+    .g77_gy{fill:#4a4a4a;stroke:#111;stroke-width:1.6;stroke-linejoin:round}
+    .g77_gy2{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .g77_gl{fill:#fff;stroke:#111;stroke-width:1.6}
+    .g77_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .g77_dsh{fill:none;stroke:#111;stroke-width:1.6;stroke-dasharray:7 5}
+    .g77_t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+    .g77_tw{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:13px;fill:#fff}
+    .g77_tn{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:13px;fill:#111}
+  </style>
+  <!-- 左圖：單層玻璃 -->
+  <polygon class="g77_gy" points="195.0,37.0 308.0,37.0 308.0,60.0 293.0,75.0 277.0,75.0 277.0,50.0 230.0,50.0 230.0,75.0 210.0,75.0 195.0,60.0"/>
+  <polygon class="g77_gy" points="195.0,336.0 308.0,336.0 308.0,311.0 293.0,296.0 277.0,296.0 277.0,320.0 230.0,320.0 230.0,296.0 210.0,296.0 195.0,311.0"/>
+  <polygon class="g77_gy" points="161.0,76.0 230.0,108.0 230.0,128.0 152.0,92.0"/>
+  <polygon class="g77_gy" points="231.1,134.4 166.2,157.8 161.5,144.7 131.0,178.0 175.8,184.2 171.0,171.0 235.9,147.6"/>
+  <polygon class="g77_gy" points="273.4,148.2 348.8,184.0 342.6,197.1 394.0,196.0 362.3,155.5 356.1,168.6 280.6,132.8"/>
+  <polygon class="g77_gy" points="228.1,230.8 167.0,251.5 162.5,238.2 131.0,270.0 175.3,276.1 170.8,262.9 231.9,242.2"/>
+  <polygon class="g77_gy" points="275.2,242.7 351.2,266.6 346.7,280.9 395.0,274.0 359.3,240.8 354.8,255.1 278.8,231.3"/>
+  <rect class="g77_gl" x="230.0" y="50.0" width="47.0" height="270.0"/>
+  <line class="g77_ln" x1="260.0" y1="50.0" x2="275.0" y2="75.0"/>
+  <line class="g77_ln" x1="264.0" y1="50.0" x2="277.0" y2="68.0"/>
+  <line class="g77_ln" x1="234.0" y1="298.0" x2="258.0" y2="318.0"/>
+  <line class="g77_ln" x1="235.0" y1="307.0" x2="248.0" y2="318.0"/>
+  <line class="g77_dsh" x1="231.0" y1="108.0" x2="277.0" y2="131.0"/>
+  <path class="g77_dsh" d="M237.0,142.0 L246.0,149.0 L246.0,222.0 L236.0,229.0"/>
+  <path class="g77_dsh" d="M270.0,145.0 L259.0,152.0 L259.0,222.0 L270.0,229.0"/>
+  <text class="g77_t" x="252.0" y="28.0" text-anchor="middle">3 mm 透明玻璃</text>
+  <text class="g77_t" x="85.0" y="65.0" text-anchor="middle">入射太陽光</text>
+  <text class="g77_t" x="85.0" y="89.0" text-anchor="middle">100%</text>
+  <text class="g77_t" x="80.0" y="172.0" text-anchor="middle">反射</text>
+  <text class="g77_t" x="80.0" y="196.0" text-anchor="middle">7%</text>
+  <text class="g77_t" x="439.0" y="188.0" text-anchor="middle">透射能量</text>
+  <text class="g77_t" x="444.0" y="212.0" text-anchor="middle">85%</text>
+  <text class="g77_t" x="59.0" y="265.0" text-anchor="middle">輻射與對流</text>
+  <text class="g77_t" x="59.0" y="290.0" text-anchor="middle">6%</text>
+  <text class="g77_t" x="455.0" y="265.0" text-anchor="middle">輻射與對流</text>
+  <text class="g77_t" x="455.0" y="290.0" text-anchor="middle">2%</text>
+  <text class="g77_t" x="161.0" y="324.0" text-anchor="middle">室外</text>
+  <text class="g77_t" x="349.0" y="324.0" text-anchor="middle">室內</text>
+  <text class="g77_t" x="245.0" y="382.0" text-anchor="middle">單層玻璃之玻璃參數示意圖</text>
+  <!-- 右圖：複層玻璃 -->
+  <polygon class="g77_gy" points="702.0,34.0 815.0,34.0 815.0,58.0 800.0,73.0 783.0,73.0 783.0,58.0 733.0,58.0 733.0,73.0 717.0,73.0 702.0,58.0"/>
+  <polygon class="g77_gy" points="702.0,333.0 815.0,333.0 815.0,309.0 800.0,294.0 783.0,294.0 783.0,318.0 733.0,318.0 733.0,294.0 717.0,294.0 702.0,309.0"/>
+  <polygon class="g77_gy" points="673.0,102.0 823.0,102.0 823.0,89.0 866.0,115.0 823.0,141.0 823.0,128.0 673.0,128.0"/>
+  <polygon class="g77_gy" points="855.0,231.0 706.0,231.0 706.0,219.0 664.0,244.5 706.0,270.0 706.0,258.0 855.0,258.0"/>
+  <rect class="g77_gy2" x="733.0" y="58.0" width="13.0" height="260.0"/>
+  <rect class="g77_gl" x="746.0" y="58.0" width="24.0" height="260.0"/>
+  <rect class="g77_gy2" x="770.0" y="58.0" width="12.0" height="260.0"/>
+  <line class="g77_dsh" x1="733.0" y1="102.0" x2="782.0" y2="102.0"/>
+  <line class="g77_dsh" x1="733.0" y1="128.0" x2="782.0" y2="128.0"/>
+  <line class="g77_dsh" x1="733.0" y1="231.0" x2="782.0" y2="231.0"/>
+  <line class="g77_dsh" x1="733.0" y1="258.0" x2="782.0" y2="258.0"/>
+  <polygon class="g77_gy" points="732.0,125.6 675.2,142.1 673.4,135.8 657.0,151.0 679.0,155.0 677.2,148.8 734.0,132.4"/>
+  <polygon class="g77_gy" points="745.5,133.8 686.4,161.5 683.3,154.7 668.0,174.0 692.6,174.6 689.4,167.8 748.5,140.2"/>
+  <polygon class="g77_gy" points="780.7,235.2 851.4,264.8 848.5,271.7 873.0,270.0 856.9,251.4 854.0,258.3 783.3,228.8"/>
+  <polygon class="g77_gy" points="780.4,257.1 839.8,287.2 836.4,293.9 861.0,294.0 846.3,274.2 843.0,280.9 783.6,250.9"/>
+  <text class="g77_t" x="757.0" y="26.0" text-anchor="middle">6mm/12mm/6mm 普通中空玻璃</text>
+  <text class="g77_t" x="626.0" y="98.0" text-anchor="middle">入射太陽光</text>
+  <text class="g77_t" x="635.0" y="124.0" text-anchor="middle">100%</text>
+  <text class="g77_t" x="637.0" y="150.0" text-anchor="middle">反射</text>
+  <text class="g77_t" x="634.0" y="177.0" text-anchor="middle">8%</text>
+  <text class="g77_t" x="665.0" y="199.0" text-anchor="middle">8%</text>
+  <text class="g77_t" x="711.0" y="199.0" text-anchor="middle">室外</text>
+  <text class="g77_t" x="809.0" y="199.0" text-anchor="middle">室內</text>
+  <text class="g77_t" x="922.0" y="102.0" text-anchor="middle">穿透能量</text>
+  <text class="g77_t" x="922.0" y="127.0" text-anchor="middle">84%</text>
+  <text class="g77_t" x="624.0" y="239.0" text-anchor="middle">室內輻射損失</text>
+  <text class="g77_t" x="634.0" y="261.0" text-anchor="middle">80%</text>
+  <text class="g77_t" x="922.0" y="237.0" text-anchor="middle">室內輻射</text>
+  <text class="g77_t" x="924.0" y="262.0" text-anchor="middle">100%</text>
+  <text class="g77_t" x="937.0" y="292.0" text-anchor="middle">反射和對流</text>
+  <text class="g77_t" x="937.0" y="316.0" text-anchor="middle">10%</text>
+  <text class="g77_t" x="880.0" y="317.0" text-anchor="middle">輻射</text>
+  <text class="g77_t" x="887.0" y="347.0" text-anchor="middle">10%</text>
+  <text class="g77_tw" x="736.0" y="333.0" text-anchor="middle">1</text>
+  <text class="g77_tw" x="746.0" y="333.0" text-anchor="middle">2</text>
+  <text class="g77_tw" x="765.0" y="333.0" text-anchor="middle">3</text>
+  <text class="g77_tw" x="776.0" y="333.0" text-anchor="middle">4</text>
+  <text class="g77_t" x="776.0" y="379.0" text-anchor="middle">複層玻璃之玻璃參數示意圖</text>
+</svg>

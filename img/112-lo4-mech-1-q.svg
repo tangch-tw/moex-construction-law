@@ -1,0 +1,83 @@
+<svg width="571" height="348" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 571 348" role="img"
+     aria-label="平面構架示意圖。左側 a 點為滾支承，其上為鉛直桿件 a-b，b 點在支承面上方 4 公尺。自 b 向右為水平桿件 b-c，長 4 公尺。自 c 向右下斜向桿件 c-e 接至右側 e 點鉸支承，e 與 a 同在支承面且水平距離 6 公尺。10 kN 水平外力於 b 點向左作用；8 kN 鉛直外力向下作用於 c-e 桿件上距 e 點水平 1 公尺處。右側標註高度 2 公尺加 2 公尺，下方標註水平距離 4 公尺、1 公尺、1 公尺。">
+  <style>
+    .g91_mb{fill:none;stroke:#111;stroke-width:2.6}
+    .g91_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .g91_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .g91_nd{fill:#fff;stroke:#111;stroke-width:2.6}
+    .g91_dim{fill:none;stroke:#111;stroke-width:1}
+    .g91_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:24px;fill:#111}
+  </style>
+  <defs>
+    <marker id="g91_ld" viewBox="0 0 14 12" refX="13" refY="6" markerWidth="14" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L14,6 L0,12 z" fill="#111"/>
+    </marker>
+    <marker id="g91_dm" viewBox="0 0 9 9" refX="9" refY="4.5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#111"/>
+    </marker>
+  </defs>
+  <g transform="translate(34,-10)">
+
+    <!-- 桿件 -->
+    <path class="g91_mb" d="M94,252 L94,63.5 L282.7,63.5 L377,252"/>
+
+    <!-- a 滾支承 -->
+    <circle class="g91_nd" cx="94" cy="263.5" r="11.5"/>
+    <line class="g91_hv" x1="60" y1="275.5" x2="131" y2="275.5"/>
+    <g class="g91_dim">
+      <line x1="74" y1="277" x2="61" y2="290"/>
+      <line x1="88" y1="277" x2="75" y2="290"/>
+      <line x1="102" y1="277" x2="89" y2="290"/>
+      <line x1="116" y1="277" x2="103" y2="290"/>
+    </g>
+
+    <!-- e 鉸支承 -->
+    <path class="g91_ln" d="M377,254 L365,275.5 L389,275.5 Z" stroke-width="2.6"/>
+    <line class="g91_hv" x1="339" y1="275.5" x2="416" y2="275.5"/>
+    <g class="g91_dim">
+      <line x1="355" y1="277" x2="342" y2="290"/>
+      <line x1="369" y1="277" x2="356" y2="290"/>
+      <line x1="383" y1="277" x2="370" y2="290"/>
+      <line x1="397" y1="277" x2="384" y2="290"/>
+    </g>
+
+    <!-- 10 kN 水平外力 -->
+    <line class="g91_ln" x1="94" y1="63.5" x2="8" y2="63.5" marker-end="url(#g91_ld)"/>
+    <text class="g91_tx" x="-26" y="41">10 kN</text>
+
+    <!-- 8 kN 鉛直外力 -->
+    <line class="g91_ln" x1="329.8" y1="66" x2="329.8" y2="157.7" marker-end="url(#g91_ld)"/>
+    <text class="g91_tx" x="339" y="84">8 kN</text>
+
+    <!-- 節點標示 -->
+    <text class="g91_tx" x="112" y="92">b</text>
+    <text class="g91_tx" x="274" y="57" text-anchor="middle">c</text>
+    <text class="g91_tx" x="117" y="250" text-anchor="middle">a</text>
+    <text class="g91_tx" x="396" y="250" text-anchor="middle">e</text>
+
+    <!-- 垂直尺寸 2 m + 2 m -->
+    <g class="g91_dim">
+      <line x1="466" y1="63.5" x2="488" y2="63.5"/>
+      <line x1="466" y1="157.75" x2="488" y2="157.75"/>
+      <line x1="466" y1="252" x2="488" y2="252"/>
+      <line x1="477" y1="65.5" x2="477" y2="155.75" marker-start="url(#g91_dm)" marker-end="url(#g91_dm)"/>
+      <line x1="477" y1="159.75" x2="477" y2="250" marker-start="url(#g91_dm)" marker-end="url(#g91_dm)"/>
+    </g>
+    <text class="g91_tx" x="490" y="119">2 m</text>
+    <text class="g91_tx" x="490" y="198">2 m</text>
+
+    <!-- 水平尺寸 4 m + 1 m + 1 m -->
+    <g class="g91_dim">
+      <line x1="94" y1="331" x2="94" y2="346"/>
+      <line x1="282.7" y1="331" x2="282.7" y2="346"/>
+      <line x1="329.8" y1="331" x2="329.8" y2="346"/>
+      <line x1="377" y1="331" x2="377" y2="346"/>
+      <line x1="95.5" y1="338.5" x2="281.2" y2="338.5" marker-start="url(#g91_dm)" marker-end="url(#g91_dm)"/>
+      <line x1="284.2" y1="338.5" x2="328.3" y2="338.5" marker-start="url(#g91_dm)" marker-end="url(#g91_dm)"/>
+      <line x1="331.3" y1="338.5" x2="375.5" y2="338.5" marker-start="url(#g91_dm)" marker-end="url(#g91_dm)"/>
+    </g>
+    <text class="g91_tx" x="188" y="330" text-anchor="middle">4 m</text>
+    <text class="g91_tx" x="306" y="330" text-anchor="middle">1 m</text>
+    <text class="g91_tx" x="353.4" y="330" text-anchor="middle">1 m</text>
+  </g>
+</svg>

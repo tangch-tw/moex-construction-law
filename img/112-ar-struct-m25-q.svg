@@ -1,0 +1,74 @@
+<svg width="410" height="350" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 350" role="img"
+     aria-label="三鉸拱示意圖。左支承 A 與右支承 B 均為鉸支承，兩者水平距離 6 公尺（左右各 3 公尺），拱頂 C 為內部鉸，位於跨度中央、較支承高 4 公尺。C 點同時受向下 100 kN 之垂直力與向右 45 kN 之水平力。">
+  <style>
+    .g84_mb{fill:none;stroke:#111;stroke-width:2.6}
+    .g84_nd{fill:#fff;stroke:#111;stroke-width:1.6}
+    .g84_dim{fill:none;stroke:#111;stroke-width:1}
+    .g84_sol{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .g84_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+  </style>
+  <defs>
+    <marker id="g84_ld" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+    <marker id="g84_dm" viewBox="0 0 9 9" refX="9" refY="4.5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- 拱（半橢圓，跨度 6 m、拱高 4 m） -->
+  <path class="g84_mb" d="M40,263 A126,168 0 0 1 292,263"/>
+
+  <!-- A 鉸支承 -->
+  <path class="g84_sol" d="M40,263 L31,275 L49,275 Z"/>
+  <rect class="g84_sol" x="22" y="275" width="36" height="5"/>
+  <g class="g84_dim">
+    <line x1="27" y1="280" x2="17" y2="291"/>
+    <line x1="36" y1="280" x2="26" y2="291"/>
+    <line x1="45" y1="280" x2="35" y2="291"/>
+    <line x1="54" y1="280" x2="44" y2="291"/>
+  </g>
+
+  <!-- B 鉸支承 -->
+  <path class="g84_sol" d="M292,263 L283,275 L301,275 Z"/>
+  <rect class="g84_sol" x="274" y="275" width="36" height="5"/>
+  <g class="g84_dim">
+    <line x1="279" y1="280" x2="269" y2="291"/>
+    <line x1="288" y1="280" x2="278" y2="291"/>
+    <line x1="297" y1="280" x2="287" y2="291"/>
+    <line x1="306" y1="280" x2="296" y2="291"/>
+  </g>
+
+  <!-- C 內部鉸 -->
+  <circle class="g84_nd" cx="166" cy="95" r="7"/>
+
+  <!-- 100 kN 垂直力 -->
+  <line class="g84_mb" x1="166" y1="35" x2="166" y2="86" marker-end="url(#g84_ld)"/>
+  <text class="g84_tx" x="174" y="28">100 kN</text>
+
+  <!-- 45 kN 水平力 -->
+  <line class="g84_mb" x1="90" y1="95" x2="156" y2="95" marker-end="url(#g84_ld)"/>
+  <text class="g84_tx" x="100" y="74" text-anchor="end">45 kN</text>
+
+  <!-- 節點標示 -->
+  <text class="g84_tx" x="182" y="88">C</text>
+  <text class="g84_tx" x="56"  y="254">A</text>
+  <text class="g84_tx" x="276" y="254" text-anchor="end">B</text>
+
+  <!-- 垂直尺寸 4 m -->
+  <g class="g84_dim">
+    <line x1="350" y1="97" x2="350" y2="261" marker-start="url(#g84_dm)" marker-end="url(#g84_dm)"/>
+  </g>
+  <text class="g84_tx" x="362" y="186">4 m</text>
+
+  <!-- 水平尺寸 3 m + 3 m -->
+  <g class="g84_dim">
+    <line x1="40"  y1="322" x2="40"  y2="338"/>
+    <line x1="166" y1="322" x2="166" y2="338"/>
+    <line x1="292" y1="322" x2="292" y2="338"/>
+    <line x1="42"  y1="330" x2="164" y2="330" marker-start="url(#g84_dm)" marker-end="url(#g84_dm)"/>
+    <line x1="168" y1="330" x2="290" y2="330" marker-start="url(#g84_dm)" marker-end="url(#g84_dm)"/>
+  </g>
+  <text class="g84_tx" x="103" y="318" text-anchor="middle">3 m</text>
+  <text class="g84_tx" x="229" y="318" text-anchor="middle">3 m</text>
+</svg>

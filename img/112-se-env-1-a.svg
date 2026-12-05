@@ -1,0 +1,200 @@
+<svg width="1050" height="469.85" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050.00 469.85" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="10.00" y="10.00" width="1030.00" height="220.00" viewBox="0 0 1030 220" overflow="visible">
+  <style>
+    .f1_g102_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f1_g102_th{fill:none;stroke:#111;stroke-width:1}
+    .f1_g102_so{fill:none;stroke:#111;stroke-width:1.6}
+    .f1_g102_fl{fill:#4a4a4a;stroke:#111;stroke-width:1}
+    .f1_g102_lt{fill:#4a4a4a;fill-opacity:0.18;stroke:#111;stroke-width:1.6}
+    .f1_g102_wh{fill:#fff;stroke:#111;stroke-width:1.6}
+    .f1_g102_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+    .f1_g102_cp{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+  </style>
+  <defs>
+    <marker id="f1_g102_a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <g transform="translate(10,-585)">
+
+  <!-- 1 東西避免無遮陽開口（平面） -->
+  <line class="f1_g102_th" x1="4" y1="624" x2="199" y2="740"/>
+  <rect class="f1_g102_wh" x="47.5" y="659.5" width="10" height="89"/>
+  <rect class="f1_g102_wh" x="194" y="659.5" width="13" height="89"/>
+  <rect class="f1_g102_wh" x="85" y="659" width="90" height="15" rx="7"/>
+  <line class="f1_g102_ln" x1="57.5" y1="667" x2="85" y2="667"/>
+  <line class="f1_g102_ln" x1="175" y1="667" x2="194" y2="667"/>
+  <line class="f1_g102_ln" x1="57.5" y1="739" x2="194" y2="739"/>
+  <text class="f1_g102_tx" x="130" y="654" text-anchor="middle">北</text>
+  <text class="f1_g102_tx" x="36" y="712" text-anchor="middle">西</text>
+  <text class="f1_g102_tx" x="223" y="712" text-anchor="middle">東</text>
+  <text class="f1_g102_tx" x="130" y="768" text-anchor="middle">南</text>
+
+  <!-- 2 以遮陽減少開口日射得熱（剖面） -->
+  <g class="f1_g102_th">
+    <line x1="317.5" y1="618.5" x2="362.5" y2="661"/>
+    <line x1="342.5" y1="618.5" x2="387.5" y2="661"/>
+    <line x1="367.5" y1="618.5" x2="398" y2="647.5"/>
+  </g>
+  <line class="f1_g102_th" x1="391" y1="618.5" x2="404" y2="631" marker-end="url(#f1_g102_a1)"/>
+  <g class="f1_g102_ln">
+    <line x1="404" y1="637.5" x2="471" y2="637.5"/>
+    <line x1="406" y1="646.5" x2="471" y2="646.5"/>
+    <line x1="406" y1="646.5" x2="406" y2="739"/>
+    <line x1="410" y1="652" x2="410" y2="739"/>
+    <path d="M397.5,652 L410,652 L410,667.5 L397.5,667.5"/>
+    <line x1="350" y1="739" x2="406" y2="739"/>
+    <line x1="350" y1="739" x2="350" y2="748.5"/>
+    <line x1="312.5" y1="748.5" x2="350" y2="748.5"/>
+    <line x1="410" y1="739" x2="471" y2="739"/>
+  </g>
+  <rect class="f1_g102_wh" x="355" y="653.5" width="16" height="6.5"/>
+  <rect class="f1_g102_wh" x="372" y="650.5" width="6" height="12.5"/>
+  <rect class="f1_g102_wh" x="380" y="650.5" width="6" height="12.5"/>
+  <g class="f1_g102_th">
+    <line x1="373" y1="650.5" x2="346" y2="710"/>
+    <line x1="355" y1="656" x2="404" y2="716"/>
+  </g>
+  <circle class="f1_g102_th" cx="346" cy="712" r="2.8"/>
+  <circle class="f1_g102_th" cx="405" cy="718" r="2.8"/>
+
+  <!-- 3 提高壁體遮蔽性能 -->
+  <g class="f1_g102_so">
+    <circle cx="571" cy="616" r="8"/>
+    <line x1="571" y1="601" x2="571" y2="606"/><line x1="571" y1="626" x2="571" y2="631"/>
+    <line x1="556" y1="616" x2="561" y2="616"/><line x1="581" y1="616" x2="586" y2="616"/>
+    <line x1="560" y1="605" x2="564" y2="609"/><line x1="578" y1="623" x2="582" y2="627"/>
+    <line x1="582" y1="605" x2="578" y2="609"/><line x1="564" y1="623" x2="560" y2="627"/>
+  </g>
+  <line class="f1_g102_th" x1="580" y1="639" x2="612" y2="676" marker-end="url(#f1_g102_a1)"/>
+  <rect class="f1_g102_wh" x="612.5" y="643.5" width="15" height="75"/>
+  <g class="f1_g102_th"><line x1="609" y1="725" x2="632" y2="748"/><line x1="632" y1="725" x2="609" y2="748"/></g>
+  <g class="f1_g102_so">
+    <circle cx="650" cy="616" r="8"/>
+    <line x1="650" y1="601" x2="650" y2="606"/><line x1="650" y1="626" x2="650" y2="631"/>
+    <line x1="635" y1="616" x2="640" y2="616"/><line x1="660" y1="616" x2="665" y2="616"/>
+    <line x1="639" y1="605" x2="643" y2="609"/><line x1="657" y1="623" x2="661" y2="627"/>
+    <line x1="661" y1="605" x2="657" y2="609"/><line x1="643" y1="623" x2="639" y2="627"/>
+  </g>
+  <line class="f1_g102_th" x1="660" y1="637" x2="686" y2="667"/>
+  <line class="f1_g102_th" x1="686" y1="660" x2="683" y2="640" marker-end="url(#f1_g102_a1)"/>
+  <rect class="f1_g102_wh" x="708.5" y="643.5" width="16" height="75"/>
+  <rect class="f1_g102_wh" x="688" y="646" width="17" height="7" transform="rotate(-20 696.5 649.5)"/>
+  <rect class="f1_g102_fl" x="687" y="668" width="17" height="7" transform="rotate(-20 695.5 671.5)"/>
+  <rect class="f1_g102_fl" x="687" y="691" width="17" height="7" transform="rotate(-20 695.5 694.5)"/>
+  <circle class="f1_g102_so" cx="717" cy="736" r="12"/>
+
+  <!-- 4 選用淺色外裝材料 -->
+  <polygon class="f1_g102_wh" points="826,639 873.5,641.5 860.5,661 812,660"/>
+  <rect class="f1_g102_fl" x="812" y="665.5" width="40.5" height="40"/>
+  <polygon class="f1_g102_fl" points="857.5,666 857.5,705.5 895.5,705.5 895.5,668.5 876,642"/>
+  <polygon class="f1_g102_wh" points="797,654 806,652 800,662 835,705 831,709"/>
+  <g class="f1_g102_th"><line x1="843" y1="723" x2="872" y2="752"/><line x1="872" y1="723" x2="843" y2="752"/></g>
+  <polygon class="f1_g102_wh" points="938.5,640.5 985.5,642 970,661 923.5,661"/>
+  <rect class="f1_g102_wh" x="923.5" y="666" width="41" height="40"/>
+  <polygon class="f1_g102_wh" points="969.5,667.5 969.5,707 1008,707 1008,669.5 988.5,644"/>
+  <polygon class="f1_g102_wh" points="908,656 913,653 934,681 929,685"/>
+  <circle class="f1_g102_fl" cx="933" cy="690" r="6.5"/>
+  <circle class="f1_g102_so" cx="961" cy="737" r="12"/>
+
+  <!-- 小標題 -->
+  <text class="f1_g102_cp" x="20" y="798">1.東西避免無遮陽開口</text>
+  <text class="f1_g102_cp" x="271" y="798">2.以遮陽減少開口日射得熱</text>
+  <text class="f1_g102_cp" x="572" y="798">3.提高壁體遮蔽性能</text>
+  <text class="f1_g102_cp" x="810" y="798">4.選用淺色外裝材料</text>
+  </g>
+</svg>
+<svg x="10.00" y="256.00" width="1030.00" height="203.85" viewBox="0 0 960 190" overflow="visible">
+  <style>
+    .f2_g103_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f2_g103_th{fill:none;stroke:#111;stroke-width:1}
+    .f2_g103_so{fill:none;stroke:#111;stroke-width:1.6}
+    .f2_g103_fl{fill:#4a4a4a;stroke:#111;stroke-width:1}
+    .f2_g103_wh{fill:#fff;stroke:#111;stroke-width:1.6}
+    .f2_g103_cp{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+    .f2_g103_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+  </style>
+  <defs>
+    <marker id="f2_g103_b1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <g transform="translate(6,-825)">
+
+  <!-- 5 增加壁體厚度 -->
+  <rect class="f2_g103_wh" x="46" y="837" width="15" height="72"/>
+  <line class="f2_g103_th" x1="16" y1="845" x2="71" y2="894" marker-end="url(#f2_g103_b1)"/>
+  <line class="f2_g103_th" x1="19" y1="858" x2="72" y2="907" marker-end="url(#f2_g103_b1)"/>
+  <g class="f2_g103_th"><line x1="37.5" y1="925" x2="64" y2="955"/><line x1="64" y1="925" x2="37.5" y2="955"/></g>
+  <rect class="f2_g103_wh" x="114" y="837" width="24" height="73"/>
+  <line class="f2_g103_th" x1="77" y1="831" x2="145" y2="889" marker-end="url(#f2_g103_b1)"/>
+  <line class="f2_g103_th" x1="88" y1="830" x2="146" y2="903" marker-end="url(#f2_g103_b1)"/>
+  <circle class="f2_g103_so" cx="126" cy="942" r="13.5"/>
+
+  <!-- 6 辦公建築不過度隔熱 -->
+  <rect class="f2_g103_wh" x="253.5" y="840" width="85" height="84"/>
+  <rect class="f2_g103_fl" x="263.5" y="849" width="65" height="67"/>
+  <rect class="f2_g103_wh" x="267.5" y="853" width="57.5" height="59"/>
+  <g class="f2_g103_th">
+    <circle cx="308.5" cy="862" r="5"/><path d="M306,866 l5,0 l0,3 l-5,0 z"/>
+    <line x1="306" y1="870" x2="305" y2="873"/><line x1="309" y1="870" x2="309" y2="873"/><line x1="312" y1="870" x2="313" y2="873"/>
+  </g>
+  <path class="f2_g103_th" d="M267.5,888 q7,-5 14,0 q7,5 14,0 q7,-5 14,0 q7,5 15,-1"/>
+  <path class="f2_g103_wh" d="M285,911 l0,-15 a8,8 0 0,1 16,0 l0,15 z"/>
+  <g class="f2_g103_th"><line x1="286" y1="933" x2="310" y2="963"/><line x1="310" y1="933" x2="286" y2="963"/></g>
+  <rect class="f2_g103_wh" x="352.5" y="840" width="85" height="84"/>
+  <rect class="f2_g103_wh" x="363.5" y="849" width="68" height="67"/>
+  <g class="f2_g103_th">
+    <circle cx="399.5" cy="862" r="5"/><path d="M397,866 l5,0 l0,3 l-5,0 z"/>
+    <line x1="397" y1="870" x2="396" y2="873"/><line x1="400" y1="870" x2="400" y2="873"/><line x1="403" y1="870" x2="404" y2="873"/>
+  </g>
+  <path class="f2_g103_th" d="M363.5,888 q7,-5 14,0 q7,5 14,0 q7,-5 14,0 q7,5 15,-1"/>
+  <path class="f2_g103_wh" d="M376,911 l0,-15 a8,8 0 0,1 16,0 l0,15 z"/>
+  <path class="f2_g103_th" d="M395,888 C395,870 391,850 395,834" marker-end="url(#f2_g103_b1)"/>
+  <path class="f2_g103_th" d="M382,886 C372,884 362,878 352,872" marker-end="url(#f2_g103_b1)"/>
+  <path class="f2_g103_th" d="M405,886 C420,886 433,884 447,880" marker-end="url(#f2_g103_b1)"/>
+  <circle class="f2_g103_so" cx="398.5" cy="949" r="13.5"/>
+
+  <!-- 7 多採雙層外殼構造 -->
+  <path class="f2_g103_th" d="M563,877 C575,890 586,901 595,910"/>
+  <polygon class="f2_g103_fl" points="594,907 628,921 626,927 592,913"/>
+  <rect class="f2_g103_wh" x="602" y="883" width="8.5" height="75"/>
+  <g class="f2_g103_ln">
+    <line x1="627" y1="886.5" x2="627" y2="968"/>
+    <line x1="627" y1="886.5" x2="645" y2="886.5"/>
+    <line x1="636.5" y1="898" x2="636.5" y2="958"/>
+    <line x1="636.5" y1="898" x2="645" y2="898"/>
+    <line x1="636.5" y1="958" x2="645" y2="958"/>
+  </g>
+  <path class="f2_g103_th" d="M595,962 C608,963 618,954 618,940 L618,888 C618,879 630,868 648,857" marker-end="url(#f2_g103_b1)"/>
+  <line class="f2_g103_ln" x1="561" y1="968" x2="646" y2="968"/>
+
+  <!-- 8 隔熱層置於室外側 -->
+  <rect class="f2_g103_wh" x="775" y="867" width="22.5" height="60"/>
+  <rect class="f2_g103_wh" x="789" y="867" width="8.5" height="60"/>
+  <g class="f2_g103_th">
+    <path d="M789,867 l8.5,5 M789,874 l8.5,5 M789,881 l8.5,5 M789,888 l8.5,5 M789,895 l8.5,5 M789,902 l8.5,5 M789,909 l8.5,5 M789,916 l8.5,5"/>
+  </g>
+  <path class="f2_g103_th" d="M797.5,873 q7,8 13,2 q5,-5 8,3"/>
+  <text class="f2_g103_tx" x="758" y="903">外</text>
+  <text class="f2_g103_tx" x="801" y="903">內</text>
+  <g class="f2_g103_th"><line x1="768" y1="933" x2="792" y2="963"/><line x1="792" y1="933" x2="768" y2="963"/></g>
+  <rect class="f2_g103_wh" x="889" y="867" width="23.5" height="61"/>
+  <rect class="f2_g103_wh" x="889" y="867" width="8" height="61"/>
+  <g class="f2_g103_th">
+    <path d="M889,867 l8,5 M889,874 l8,5 M889,881 l8,5 M889,888 l8,5 M889,895 l8,5 M889,902 l8,5 M889,909 l8,5 M889,916 l8,5"/>
+  </g>
+  <line class="f2_g103_th" x1="865" y1="858" x2="890" y2="889" marker-end="url(#f2_g103_b1)"/>
+  <text class="f2_g103_tx" x="868" y="903">外</text>
+  <text class="f2_g103_tx" x="916" y="903">內</text>
+  <circle class="f2_g103_so" cx="895" cy="955" r="13.5"/>
+
+  <!-- 小標題 -->
+  <text class="f2_g103_cp" x="9" y="1001">5.增加壁體厚度</text>
+  <text class="f2_g103_cp" x="232" y="1001">6.辦公建築不過度隔熱</text>
+  <text class="f2_g103_cp" x="511" y="1001">7.多採雙層外殼構造</text>
+  <text class="f2_g103_cp" x="738" y="1001">8.隔熱層置於室外側</text>
+  </g>
+</svg>
+</svg>

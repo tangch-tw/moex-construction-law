@@ -1,0 +1,76 @@
+<svg width="500" height="145" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 145" role="img"
+     aria-label="兩種受壓拱構造比較圖：圖(a) 為三鉸拱，A、B 為鉸支承且拱頂 C 處設鉸接；圖(b) 為雙鉸拱，僅 A、B 兩處為鉸支承，拱頂無鉸接">
+  <style>
+    .g34_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .g34_arc{fill:none;stroke:#111;stroke-width:2.6}
+    .g34_dim{fill:none;stroke:#111;stroke-width:1}
+    .g34_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111}
+    .g34_sld{fill:#4a4a4a;stroke:#111;stroke-width:1.2}
+  </style>
+  <defs>
+    <clipPath id="g34_ca1"><rect x="13" y="86" width="29" height="7"/></clipPath>
+    <clipPath id="g34_ca2"><rect x="199" y="86" width="26" height="7"/></clipPath>
+    <clipPath id="g34_cb1"><rect x="272" y="86" width="30" height="7"/></clipPath>
+    <clipPath id="g34_cb2"><rect x="461" y="86" width="26" height="7"/></clipPath>
+  </defs>
+
+  <!-- 圖(a) 三鉸拱 -->
+  <path class="g34_arc" d="M27.5,73 A116.5,116.5 0 0 1 211.5,73"/>
+  <path class="g34_ln" d="M27.5,72 L18.5,83 L36.5,83 Z"/>
+  <rect class="g34_sld" x="13" y="82" width="29" height="4"/>
+  <g class="g34_dim" clip-path="url(#g34_ca1)">
+      <line x1="6" y1="93" x2="13" y2="86"/>
+      <line x1="11" y1="93" x2="18" y2="86"/>
+      <line x1="16" y1="93" x2="23" y2="86"/>
+      <line x1="21" y1="93" x2="28" y2="86"/>
+      <line x1="26" y1="93" x2="33" y2="86"/>
+      <line x1="31" y1="93" x2="38" y2="86"/>
+      <line x1="36" y1="93" x2="43" y2="86"/>
+      <line x1="41" y1="93" x2="48" y2="86"/>
+  </g>
+  <path class="g34_ln" d="M211.5,72 L202.5,83 L220.5,83 Z"/>
+  <rect class="g34_sld" x="199" y="82" width="26" height="4"/>
+  <g class="g34_dim" clip-path="url(#g34_ca2)">
+      <line x1="192" y1="93" x2="199" y2="86"/>
+      <line x1="197" y1="93" x2="204" y2="86"/>
+      <line x1="202" y1="93" x2="209" y2="86"/>
+      <line x1="207" y1="93" x2="214" y2="86"/>
+      <line x1="212" y1="93" x2="219" y2="86"/>
+      <line x1="217" y1="93" x2="224" y2="86"/>
+      <line x1="222" y1="93" x2="229" y2="86"/>
+  </g>
+  <circle cx="119.5" cy="29.4" r="6" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <text class="g34_tx" x="119.5" y="20" text-anchor="middle">C</text>
+  <text class="g34_tx" x="27.5" y="114" text-anchor="middle">A</text>
+  <text class="g34_tx" x="211.5" y="114" text-anchor="middle">B</text>
+  <text class="g34_tx" x="115" y="128" text-anchor="middle">(a)</text>
+
+  <!-- 圖(b) 雙鉸拱 -->
+  <path class="g34_arc" d="M286.5,73 A119.6,119.6 0 0 1 473.5,73"/>
+  <path class="g34_ln" d="M287,72 L278,83 L296,83 Z"/>
+  <rect class="g34_sld" x="272" y="82" width="30" height="4"/>
+  <g class="g34_dim" clip-path="url(#g34_cb1)">
+      <line x1="265" y1="93" x2="272" y2="86"/>
+      <line x1="270" y1="93" x2="277" y2="86"/>
+      <line x1="275" y1="93" x2="282" y2="86"/>
+      <line x1="280" y1="93" x2="287" y2="86"/>
+      <line x1="285" y1="93" x2="292" y2="86"/>
+      <line x1="290" y1="93" x2="297" y2="86"/>
+      <line x1="295" y1="93" x2="302" y2="86"/>
+      <line x1="300" y1="93" x2="307" y2="86"/>
+  </g>
+  <path class="g34_ln" d="M473,72 L464,83 L482,83 Z"/>
+  <rect class="g34_sld" x="461" y="82" width="26" height="4"/>
+  <g class="g34_dim" clip-path="url(#g34_cb2)">
+      <line x1="454" y1="93" x2="461" y2="86"/>
+      <line x1="459" y1="93" x2="466" y2="86"/>
+      <line x1="464" y1="93" x2="471" y2="86"/>
+      <line x1="469" y1="93" x2="476" y2="86"/>
+      <line x1="474" y1="93" x2="481" y2="86"/>
+      <line x1="479" y1="93" x2="486" y2="86"/>
+      <line x1="484" y1="93" x2="491" y2="86"/>
+  </g>
+  <text class="g34_tx" x="286.5" y="114" text-anchor="middle">A</text>
+  <text class="g34_tx" x="473.5" y="114" text-anchor="middle">B</text>
+  <text class="g34_tx" x="384" y="128" text-anchor="middle">(b)</text>
+</svg>

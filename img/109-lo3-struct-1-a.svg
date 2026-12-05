@@ -1,0 +1,313 @@
+<svg width="730" height="1131.36" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730.00 1131.36" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="10.00" y="10.00" width="710.00" height="132.00" viewBox="0 0 710 132" overflow="visible">
+  <style>
+    .f1_g12_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f1_g12_hx{fill:none;stroke:#111;stroke-width:1}
+    .f1_g12_pl{fill:#4a4a4a}
+    .f1_g12_sp{fill:none;stroke:#111;stroke-width:1.6}
+  </style>
+  <defs>
+    <g id="f1_g12_pin">
+      <path class="f1_g12_sp" d="M0,0 L-10,11 L10,11 Z"/>
+      <rect class="f1_g12_pl" x="-18" y="11" width="36" height="3"/>
+      <g class="f1_g12_hx">
+        <line x1="-18" y1="21" x2="-11" y2="14"/>
+        <line x1="-9" y1="21" x2="-2" y2="14"/>
+        <line x1="0" y1="21" x2="7" y2="14"/>
+        <line x1="9" y1="21" x2="16" y2="14"/>
+      </g>
+    </g>
+    <g id="f1_g12_rol">
+      <circle class="f1_g12_sp" cx="0" cy="5.5" r="5.5"/>
+      <rect class="f1_g12_pl" x="-18" y="11" width="36" height="3"/>
+      <g class="f1_g12_hx">
+        <line x1="-18" y1="21" x2="-11" y2="14"/>
+        <line x1="-9" y1="21" x2="-2" y2="14"/>
+        <line x1="0" y1="21" x2="7" y2="14"/>
+        <line x1="9" y1="21" x2="16" y2="14"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- 左：平行弦 Pratt 桁架（六格） -->
+  <g class="f1_g12_ln">
+    <line x1="14" y1="23" x2="302" y2="23"/>
+    <line x1="14" y1="93" x2="302" y2="93"/>
+    <line x1="14" y1="23" x2="14" y2="93"/>
+    <line x1="62" y1="23" x2="62" y2="93"/>
+    <line x1="110" y1="23" x2="110" y2="93"/>
+    <line x1="158" y1="23" x2="158" y2="93"/>
+    <line x1="206" y1="23" x2="206" y2="93"/>
+    <line x1="254" y1="23" x2="254" y2="93"/>
+    <line x1="302" y1="23" x2="302" y2="93"/>
+    <line x1="14" y1="23" x2="62" y2="93"/>
+    <line x1="62" y1="23" x2="110" y2="93"/>
+    <line x1="110" y1="23" x2="158" y2="93"/>
+    <line x1="158" y1="93" x2="206" y2="23"/>
+    <line x1="206" y1="93" x2="254" y2="23"/>
+    <line x1="254" y1="93" x2="302" y2="23"/>
+  </g>
+  <use href="#f1_g12_pin" x="14" y="93"/>
+  <use href="#f1_g12_rol" x="302" y="93"/>
+
+  <!-- 右：三角形 Pratt 屋架 -->
+  <g class="f1_g12_ln">
+    <line x1="387" y1="94" x2="681" y2="94"/>
+    <line x1="387" y1="94" x2="534" y2="19"/>
+    <line x1="534" y1="19" x2="681" y2="94"/>
+    <line x1="436" y1="69" x2="436" y2="94"/>
+    <line x1="485" y1="44" x2="485" y2="94"/>
+    <line x1="534" y1="19" x2="534" y2="94"/>
+    <line x1="583" y1="44" x2="583" y2="94"/>
+    <line x1="632" y1="69" x2="632" y2="94"/>
+    <line x1="485" y1="44" x2="436" y2="94"/>
+    <line x1="534" y1="19" x2="485" y2="94"/>
+    <line x1="534" y1="19" x2="583" y2="94"/>
+    <line x1="583" y1="44" x2="632" y2="94"/>
+  </g>
+  <use href="#f1_g12_pin" x="387" y="94"/>
+  <use href="#f1_g12_rol" x="681" y="94"/>
+</svg>
+<svg x="10.00" y="168.00" width="710.00" height="130.00" viewBox="0 0 710 130" overflow="visible">
+  <style>
+    .f2_g13_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f2_g13_hx{fill:none;stroke:#111;stroke-width:1}
+    .f2_g13_pl{fill:#4a4a4a}
+    .f2_g13_sp{fill:none;stroke:#111;stroke-width:1.6}
+  </style>
+  <defs>
+    <g id="f2_g13_pin">
+      <path class="f2_g13_sp" d="M0,0 L-10,11 L10,11 Z"/>
+      <rect class="f2_g13_pl" x="-18" y="11" width="36" height="3"/>
+      <g class="f2_g13_hx">
+        <line x1="-18" y1="21" x2="-11" y2="14"/>
+        <line x1="-9" y1="21" x2="-2" y2="14"/>
+        <line x1="0" y1="21" x2="7" y2="14"/>
+        <line x1="9" y1="21" x2="16" y2="14"/>
+      </g>
+    </g>
+    <g id="f2_g13_rol">
+      <circle class="f2_g13_sp" cx="0" cy="5.5" r="5.5"/>
+      <rect class="f2_g13_pl" x="-18" y="11" width="36" height="3"/>
+      <g class="f2_g13_hx">
+        <line x1="-18" y1="21" x2="-11" y2="14"/>
+        <line x1="-9" y1="21" x2="-2" y2="14"/>
+        <line x1="0" y1="21" x2="7" y2="14"/>
+        <line x1="9" y1="21" x2="16" y2="14"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- 左：平行弦 Howe 桁架（六格） -->
+  <g class="f2_g13_ln">
+    <line x1="14" y1="23" x2="296" y2="23"/>
+    <line x1="14" y1="91" x2="296" y2="91"/>
+    <line x1="14" y1="23" x2="14" y2="91"/>
+    <line x1="61" y1="23" x2="61" y2="91"/>
+    <line x1="108" y1="23" x2="108" y2="91"/>
+    <line x1="155" y1="23" x2="155" y2="91"/>
+    <line x1="202" y1="23" x2="202" y2="91"/>
+    <line x1="249" y1="23" x2="249" y2="91"/>
+    <line x1="296" y1="23" x2="296" y2="91"/>
+    <line x1="14" y1="91" x2="61" y2="23"/>
+    <line x1="61" y1="91" x2="108" y2="23"/>
+    <line x1="108" y1="91" x2="155" y2="23"/>
+    <line x1="155" y1="23" x2="202" y2="91"/>
+    <line x1="202" y1="23" x2="249" y2="91"/>
+    <line x1="249" y1="23" x2="296" y2="91"/>
+  </g>
+  <use href="#f2_g13_pin" x="14" y="91"/>
+  <use href="#f2_g13_rol" x="296" y="91"/>
+
+  <!-- 右：三角形 Howe 屋架 -->
+  <g class="f2_g13_ln">
+    <line x1="380" y1="93" x2="681" y2="93"/>
+    <line x1="380" y1="93" x2="530" y2="18"/>
+    <line x1="530" y1="18" x2="681" y2="93"/>
+    <line x1="430" y1="68" x2="430" y2="93"/>
+    <line x1="480" y1="43" x2="480" y2="93"/>
+    <line x1="530" y1="18" x2="530" y2="93"/>
+    <line x1="579" y1="43" x2="579" y2="93"/>
+    <line x1="629" y1="68" x2="629" y2="93"/>
+    <line x1="430" y1="68" x2="480" y2="93"/>
+    <line x1="480" y1="43" x2="530" y2="93"/>
+    <line x1="530" y1="93" x2="579" y2="43"/>
+    <line x1="579" y1="93" x2="629" y2="68"/>
+  </g>
+  <use href="#f2_g13_pin" x="380" y="93"/>
+  <use href="#f2_g13_rol" x="681" y="93"/>
+</svg>
+<svg x="10.00" y="324.00" width="710.00" height="170.40" viewBox="0 0 500 120" overflow="visible">
+  <style>
+    .f3_g14_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f3_g14_hx{fill:none;stroke:#111;stroke-width:1}
+    .f3_g14_pl{fill:#4a4a4a}
+    .f3_g14_sp{fill:none;stroke:#111;stroke-width:1.6}
+  </style>
+  <defs>
+    <g id="f3_g14_pin">
+      <path class="f3_g14_sp" d="M0,0 L-10,11 L10,11 Z"/>
+      <rect class="f3_g14_pl" x="-18" y="11" width="36" height="3"/>
+      <g class="f3_g14_hx">
+        <line x1="-18" y1="21" x2="-11" y2="14"/>
+        <line x1="-9" y1="21" x2="-2" y2="14"/>
+        <line x1="0" y1="21" x2="7" y2="14"/>
+        <line x1="9" y1="21" x2="16" y2="14"/>
+      </g>
+    </g>
+    <g id="f3_g14_rol">
+      <circle class="f3_g14_sp" cx="0" cy="5.5" r="5.5"/>
+      <rect class="f3_g14_pl" x="-18" y="11" width="36" height="3"/>
+      <g class="f3_g14_hx">
+        <line x1="-18" y1="21" x2="-11" y2="14"/>
+        <line x1="-9" y1="21" x2="-2" y2="14"/>
+        <line x1="0" y1="21" x2="7" y2="14"/>
+        <line x1="9" y1="21" x2="16" y2="14"/>
+      </g>
+    </g>
+  </defs>
+
+  <g class="f3_g14_ln">
+    <line x1="60" y1="21" x2="427" y2="21"/>
+    <line x1="14" y1="88" x2="473" y2="88"/>
+    <line x1="14" y1="88" x2="60" y2="21"/>
+    <line x1="60" y1="21" x2="106" y2="88"/>
+    <line x1="106" y1="88" x2="151" y2="21"/>
+    <line x1="151" y1="21" x2="197" y2="88"/>
+    <line x1="197" y1="88" x2="244" y2="21"/>
+    <line x1="244" y1="21" x2="289" y2="88"/>
+    <line x1="289" y1="88" x2="335" y2="21"/>
+    <line x1="335" y1="21" x2="381" y2="88"/>
+    <line x1="381" y1="88" x2="427" y2="21"/>
+    <line x1="427" y1="21" x2="473" y2="88"/>
+  </g>
+  <use href="#f3_g14_pin" x="14" y="88"/>
+  <use href="#f3_g14_rol" x="473" y="88"/>
+</svg>
+<svg x="10.00" y="520.40" width="710.00" height="310.03" viewBox="0 0 600 262" overflow="visible">
+  <style>
+    .f4_g15_hv{fill:none;stroke:#111;stroke-width:2.6;stroke-linecap:square}
+    .f4_g15_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f4_g15_le{fill:none;stroke:#111;stroke-width:1}
+    .f4_g15_bk{fill:#4a4a4a;stroke:#111;stroke-width:0.8}
+    .f4_g15_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111}
+    .f4_g15_ts{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:10px;fill:#111}
+  </style>
+  <defs>
+    <marker id="f4_g15_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- 椽（垂木）屋頂線 -->
+  <polyline class="f4_g15_ln" points="25,184 266,43 508,185"/>
+
+  <!-- 桁架主結構 -->
+  <g class="f4_g15_hv">
+    <line x1="55" y1="162" x2="475" y2="162"/>
+    <line x1="70" y1="162" x2="266" y2="48"/>
+    <line x1="266" y1="48" x2="461" y2="162"/>
+    <line x1="266" y1="48" x2="266" y2="162"/>
+    <line x1="166" y1="106" x2="166" y2="162"/>
+    <line x1="365" y1="106" x2="365" y2="162"/>
+    <line x1="266" y1="162" x2="166" y2="106"/>
+    <line x1="266" y1="162" x2="365" y2="106"/>
+    <line x1="70" y1="162" x2="70" y2="247"/>
+    <line x1="461" y1="162" x2="461" y2="247"/>
+  </g>
+
+  <!-- 脊木、檁條、簷檁、墊梁 -->
+  <rect class="f4_g15_bk" x="263" y="42" width="6" height="10"/>
+  <rect class="f4_g15_bk" x="115" y="130.5" width="6" height="6" transform="rotate(-30.2 118 133.5)"/>
+  <rect class="f4_g15_bk" x="206" y="78.5" width="6" height="6" transform="rotate(-30.2 209 81.5)"/>
+  <rect class="f4_g15_bk" x="320" y="78.5" width="6" height="6" transform="rotate(30.2 323 81.5)"/>
+  <rect class="f4_g15_bk" x="411" y="130.5" width="6" height="6" transform="rotate(30.2 414 133.5)"/>
+  <rect class="f4_g15_bk" x="67" y="156" width="6" height="10"/>
+  <rect class="f4_g15_bk" x="458" y="156" width="6" height="10"/>
+
+  <!-- 標註 -->
+  <text class="f4_g15_tx" x="285" y="28" text-anchor="middle">脊木（棟木）</text>
+  <line class="f4_g15_le" x1="274" y1="32" x2="267" y2="39" marker-end="url(#f4_g15_ar)"/>
+  <text class="f4_g15_tx" x="340" y="64" text-anchor="middle">檁條</text>
+  <line class="f4_g15_le" x1="331" y1="68" x2="324" y2="77" marker-end="url(#f4_g15_ar)"/>
+  <text class="f4_g15_tx" x="387" y="92" text-anchor="middle">屋頂</text>
+  <text class="f4_g15_tx" x="286" y="115" text-anchor="middle">中柱</text>
+  <text class="f4_g15_tx" x="203" y="149" text-anchor="middle">斜撐</text>
+  <text class="f4_g15_tx" x="329" y="153" text-anchor="middle">斜撐</text>
+  <text class="f4_g15_tx" x="268" y="185" text-anchor="middle">下弦梁</text>
+  <text class="f4_g15_ts" x="76" y="175">墊梁</text>
+  <text class="f4_g15_ts" x="434" y="178">墊梁</text>
+  <text class="f4_g15_tx" x="482" y="144" text-anchor="middle">簷檁</text>
+  <line class="f4_g15_le" x1="471" y1="148" x2="463" y2="157" marker-end="url(#f4_g15_ar)"/>
+  <text class="f4_g15_tx" x="512" y="189">椽（垂木）</text>
+  <text class="f4_g15_tx" x="78" y="222">柱</text>
+  <text class="f4_g15_tx" x="438" y="222">柱</text>
+</svg>
+<svg x="10.00" y="856.43" width="710.00" height="264.93" viewBox="0 0 670 250" overflow="visible">
+  <style>
+    .f5_g16_hv{fill:none;stroke:#111;stroke-width:2.6;stroke-linecap:square}
+    .f5_g16_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f5_g16_le{fill:none;stroke:#111;stroke-width:1}
+    .f5_g16_bk{fill:#4a4a4a;stroke:#111;stroke-width:0.8}
+    .f5_g16_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111}
+    .f5_g16_ts{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:10px;fill:#111}
+  </style>
+  <defs>
+    <marker id="f5_g16_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- 椽（垂木）屋頂線 -->
+  <polyline class="f5_g16_ln" points="18,160 295,49 564,160"/>
+
+  <!-- 屋架梁與柱 -->
+  <g class="f5_g16_hv">
+    <line x1="57" y1="144" x2="531" y2="144"/>
+    <line x1="75" y1="144" x2="75" y2="235"/>
+    <line x1="516" y1="144" x2="516" y2="235"/>
+    <line x1="150" y1="107" x2="150" y2="144"/>
+    <line x1="223" y1="78" x2="223" y2="144"/>
+    <line x1="295" y1="49" x2="295" y2="144"/>
+    <line x1="368" y1="78" x2="368" y2="144"/>
+    <line x1="440" y1="107" x2="440" y2="144"/>
+  </g>
+
+  <!-- 貫與上層橫材 -->
+  <g class="f5_g16_ln">
+    <line x1="149" y1="129" x2="224" y2="129"/>
+    <line x1="367" y1="129" x2="442" y2="129"/>
+    <line x1="222" y1="99.5" x2="370" y2="99.5"/>
+  </g>
+
+  <!-- 脊木、短柱頂端與邊梁 -->
+  <rect class="f5_g16_bk" x="292" y="47" width="6" height="9"/>
+  <rect class="f5_g16_bk" x="147" y="105" width="6" height="9"/>
+  <rect class="f5_g16_bk" x="220" y="76" width="6" height="9"/>
+  <rect class="f5_g16_bk" x="365" y="76" width="6" height="9"/>
+  <rect class="f5_g16_bk" x="437" y="105" width="6" height="9"/>
+  <rect class="f5_g16_bk" x="72" y="138" width="6" height="9"/>
+  <rect class="f5_g16_bk" x="513" y="138" width="6" height="9"/>
+
+  <!-- 標註 -->
+  <text class="f5_g16_tx" x="306" y="33" text-anchor="middle">脊木（棟木）</text>
+  <line class="f5_g16_le" x1="297" y1="36" x2="297" y2="46" marker-end="url(#f5_g16_ar)"/>
+  <text class="f5_g16_tx" x="299" y="82">短柱</text>
+  <text class="f5_g16_tx" x="381" y="73" text-anchor="middle">屋頂</text>
+  <text class="f5_g16_tx" x="443" y="92" text-anchor="middle">屋梁</text>
+  <line class="f5_g16_le" x1="442" y1="95" x2="442" y2="106" marker-end="url(#f5_g16_ar)"/>
+  <text class="f5_g16_tx" x="148" y="136" text-anchor="end">短柱</text>
+  <text class="f5_g16_tx" x="226" y="128">短柱</text>
+  <text class="f5_g16_tx" x="365" y="128" text-anchor="end">短柱</text>
+  <text class="f5_g16_tx" x="443" y="136">短柱</text>
+  <text class="f5_g16_tx" x="184" y="126" text-anchor="middle">貫</text>
+  <text class="f5_g16_tx" x="407" y="126" text-anchor="middle">貫</text>
+  <text class="f5_g16_ts" x="80" y="157">邊梁</text>
+  <text class="f5_g16_ts" x="488" y="157">邊梁</text>
+  <text class="f5_g16_tx" x="296" y="166" text-anchor="middle">屋架梁</text>
+  <text class="f5_g16_tx" x="92" y="208" text-anchor="middle">柱</text>
+  <text class="f5_g16_tx" x="502" y="208" text-anchor="middle">柱</text>
+  <text class="f5_g16_tx" x="571" y="167">椽（垂木）</text>
+</svg>
+</svg>

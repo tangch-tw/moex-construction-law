@@ -1,0 +1,54 @@
+<svg width="365" height="177" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 365 177" role="img"
+     aria-label="A 節點自由體圖。通過 A 點繪水平虛線作為參考，另繪一組斜向座標軸：x 軸沿 AC 桿方向指向右下，與水平夾 20 度；y 軸與其垂直指向右上。F_AC 力以粗箭頭自左上沿 x 軸方向指向 A 點，標示 1000 ＝ F_AC。F_AB 力以粗箭頭自 A 點指向左上方，與 F_AC 方向夾角標示為 θ。800 之水平力以粗箭頭自右方向左指向 A 點，其與 x 軸之夾角標示 20 度。">
+  <style>
+    .g93_fc{fill:none;stroke:#111;stroke-width:5}
+    .g93_ax{fill:none;stroke:#111;stroke-width:1}
+    .g93_dsh{fill:none;stroke:#111;stroke-width:1;stroke-dasharray:3 3}
+    .g93_arc{fill:none;stroke:#111;stroke-width:1}
+    .g93_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:28px;fill:#111}
+    .g93_dg{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:24px;fill:#111}
+    .g93_sb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+  </style>
+  <defs>
+    <marker id="g93_fa" viewBox="0 0 20 16" refX="19" refY="8" markerWidth="20" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L20,8 L0,16 z" fill="#111"/>
+    </marker>
+  </defs>
+  <g transform="translate(-96,-3)">
+
+    <!-- 水平參考線 -->
+    <line class="g93_dsh" x1="234" y1="113.5" x2="451" y2="113.5"/>
+
+    <!-- 斜向座標軸：x 沿 AC 桿方向、y 與之垂直 -->
+    <line class="g93_ax" x1="219" y1="75.8" x2="436" y2="154.8"/>
+    <line class="g93_ax" x1="342" y1="55" x2="302" y2="169"/>
+
+    <!-- 角度弧 -->
+    <path class="g93_arc" d="M262.5,113.5 A60,60 0 0 1 266.1,93.0"/>
+    <path class="g93_arc" d="M383,113.5 A60.5,60.5 0 0 1 379.4,134.2"/>
+    <path class="g93_arc" d="M279.3,97.8 A46,46 0 0 1 291.2,79.7"/>
+
+    <!-- F_AC（1000）：沿 AC 桿方向指向 A -->
+    <line class="g93_fc" x1="233" y1="81" x2="306" y2="107.6" marker-end="url(#g93_fa)"/>
+
+    <!-- F_AB：自 A 指向左上 -->
+    <line class="g93_fc" x1="320" y1="111" x2="272" y2="59.2" marker-end="url(#g93_fa)"/>
+
+    <!-- 800：水平向左指向 A -->
+    <line class="g93_fc" x1="416" y1="113.5" x2="358" y2="113.5" marker-end="url(#g93_fa)"/>
+
+    <!-- A 節點 -->
+    <circle cx="322.5" cy="113.5" r="5" fill="#111"/>
+
+    <!-- 標示 -->
+    <text class="g93_tx" x="104" y="66">1000 = F<tspan class="g93_sb" dy="10">AC</tspan></text>
+    <text class="g93_tx" x="238" y="34">F<tspan class="g93_sb" dy="11">AB</tspan></text>
+    <text class="g93_tx" x="276" y="92" text-anchor="middle">θ</text>
+    <text class="g93_dg" x="230" y="109">20°</text>
+    <text class="g93_dg" x="387" y="136">20°</text>
+    <text class="g93_tx" x="388" y="105">800</text>
+    <text class="g93_tx" x="343" y="55" text-anchor="middle">y</text>
+    <text class="g93_tx" x="446" y="165" text-anchor="middle">x</text>
+    <text class="g93_tx" x="328" y="149" text-anchor="middle">A</text>
+  </g>
+</svg>

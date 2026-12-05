@@ -1,0 +1,68 @@
+<svg width="512" height="376" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512.00 376.00" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="10.00" y="10.00" width="492.00" height="356.00" viewBox="0 0 492 356" overflow="visible">
+  <style>
+    .f1_g18_ax{fill:none;stroke:#111;stroke-width:1.6}
+    .f1_g18_dm{fill:none;stroke:#111;stroke-width:1}
+    .f1_g18_fg{fill:#4a4a4a;fill-opacity:0.18}
+    .f1_g18_dot{fill:#111}
+    .f1_g18_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <defs>
+    <marker id="f1_g18_ahd" markerWidth="11" markerHeight="10" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,0 L9.5,4 L0.5,8" fill="none" stroke="#111" stroke-width="1"/>
+    </marker>
+    <marker id="f1_g18_ahds" markerWidth="11" markerHeight="10" refX="2" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M10.5,0 L1.5,4 L10.5,8" fill="none" stroke="#111" stroke-width="1"/>
+    </marker>
+  </defs>
+
+  <!-- 灰色剖面 -->
+  <polygon class="f1_g18_fg" points="402,100 359,62 294,68 218,91 146,152 140,226 175,274 241,297 347,265 376,222 361,198 361,188 327,182 323,160 370,148"/>
+
+  <!-- 輔助線 -->
+  <g class="f1_g18_dm">
+    <line x1="65" y1="31" x2="65" y2="190"/>
+    <line x1="65" y1="190" x2="65" y2="343" stroke-dasharray="1.5 6"/>
+    <line x1="20" y1="320" x2="245" y2="320" stroke-dasharray="7 6"/>
+    <line x1="245" y1="320" x2="439" y2="320"/>
+    <line x1="65" y1="320" x2="245" y2="190"/>
+  </g>
+
+  <!-- 座標軸 -->
+  <g class="f1_g18_ax">
+    <line x1="11" y1="190" x2="470" y2="190"/>
+    <line x1="245" y1="27" x2="245" y2="343"/>
+  </g>
+
+  <!-- 尺寸線 -->
+  <g class="f1_g18_dm">
+    <line x1="144" y1="67" x2="69" y2="67" marker-end="url(#f1_g18_ahd)"/>
+    <line x1="179" y1="67" x2="244" y2="67" marker-end="url(#f1_g18_ahd)"/>
+    <line x1="437" y1="232" x2="437" y2="194" marker-end="url(#f1_g18_ahd)"/>
+    <line x1="437" y1="274" x2="437" y2="317" marker-end="url(#f1_g18_ahd)"/>
+  </g>
+
+  <!-- 點位 -->
+  <g class="f1_g18_dot">
+    <circle cx="65" cy="190" r="3.6"/>
+    <circle cx="245" cy="190" r="3.6"/>
+    <circle cx="65" cy="320" r="3.6"/>
+    <circle cx="245" cy="320" r="3.6"/>
+  </g>
+
+  <!-- 標註 -->
+  <g class="f1_g18_lb" font-size="18">
+    <text x="30" y="180">D</text>
+    <text x="219" y="177">E</text>
+    <text x="35" y="342">B</text>
+    <text x="219" y="342">C</text>
+    <text x="227" y="38">y</text>
+    <text x="465" y="210">x</text>
+    <text x="155" y="74" text-anchor="middle">d</text>
+    <text x="430" y="260" text-anchor="middle">5 mm</text>
+  </g>
+  <text class="f1_g18_lb" font-size="25" x="254" y="181">質心</text>
+  <text class="f1_g18_lb" font-size="20" text-anchor="middle" transform="translate(135,258) rotate(-35.84)">√5<tspan dy="-7" font-size="13">2</tspan><tspan dy="7" font-size="20"> + d</tspan><tspan dy="-7" font-size="13">2</tspan></text>
+</svg>
+</svg>

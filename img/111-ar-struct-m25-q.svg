@@ -1,0 +1,34 @@
+<svg width="244" height="193" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 193" role="img"
+     aria-label="三層構架示意圖。兩支柱底部為固定支承，三層梁由下而上分別標示質量 M₁、M₂、M₃；右側標示各層柱之勁度與長度，由下而上為 EI, L₁、EI, L₂、EI, L₃。">
+  <style>
+    .g66_col{fill:none;stroke:#111;stroke-width:2.6}
+    .g66_sol{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .g66_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+    .g66_sub{font-size:13px}
+  </style>
+  <g transform="translate(-80,17)">
+
+    <!-- 柱 -->
+    <line class="g66_col" x1="113" y1="16" x2="113" y2="157"/>
+    <line class="g66_col" x1="253" y1="16" x2="253" y2="157"/>
+
+    <!-- 梁（由上而下：3F、2F、1F） -->
+    <rect class="g66_sol" x="112" y="16" width="143" height="7"/>
+    <rect class="g66_sol" x="112" y="62" width="143" height="7"/>
+    <rect class="g66_sol" x="112" y="109" width="143" height="7"/>
+
+    <!-- 固定支承底板 -->
+    <rect class="g66_sol" x="90" y="157" width="47" height="9"/>
+    <rect class="g66_sol" x="229.5" y="157" width="47" height="9"/>
+
+    <!-- 質量標示 -->
+    <text class="g66_tx" x="172" y="6">M<tspan class="g66_sub" dy="4">3</tspan></text>
+    <text class="g66_tx" x="170" y="54">M<tspan class="g66_sub" dy="4">2</tspan></text>
+    <text class="g66_tx" x="170" y="100">M<tspan class="g66_sub" dy="4">1</tspan></text>
+
+    <!-- 各層柱之 EI 與長度 -->
+    <text class="g66_tx" x="261" y="48">EI, L<tspan class="g66_sub" dy="4">3</tspan></text>
+    <text class="g66_tx" x="261" y="96">EI, L<tspan class="g66_sub" dy="4">2</tspan></text>
+    <text class="g66_tx" x="261" y="140">EI, L<tspan class="g66_sub" dy="4">1</tspan></text>
+  </g>
+</svg>

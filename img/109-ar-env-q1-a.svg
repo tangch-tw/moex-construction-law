@@ -1,0 +1,70 @@
+<svg width="480" height="1188" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480.00 1188.00" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="10.00" y="10.00" width="460.00" height="372.00" viewBox="0 0 460 372" overflow="visible">
+  <style>
+    .f1_g0_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f1_g0_th{fill:none;stroke:#111;stroke-width:1}
+    .f1_g0_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:21px;fill:#111}
+    .f1_g0_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+  </style>
+  <rect class="f1_g0_ln" x="12" y="12" width="436" height="348"/>
+  <rect class="f1_g0_th" x="20" y="20" width="420" height="332"/>
+  <rect class="f1_g0_th" x="24" y="24" width="104" height="324"/>
+  <rect class="f1_g0_th" x="131" y="26" width="200" height="320"/>
+  <rect class="f1_g0_th" x="334" y="24" width="102" height="324"/>
+  <text class="f1_g0_tx" x="76" y="178" text-anchor="middle">橫拉窗</text>
+  <text class="f1_g0_tx" x="76" y="207" text-anchor="middle">a</text>
+  <text class="f1_g0_tx" x="76" y="266" text-anchor="middle">1.0</text>
+  <text class="f1_g0_tx" x="231" y="178" text-anchor="middle">固定窗</text>
+  <text class="f1_g0_tx" x="231" y="207" text-anchor="middle">A</text>
+  <text class="f1_g0_tx" x="231" y="266" text-anchor="middle">2.5</text>
+  <text class="f1_g0_tx" x="385" y="178" text-anchor="middle">橫拉窗</text>
+  <text class="f1_g0_tx" x="385" y="207" text-anchor="middle">a</text>
+  <text class="f1_g0_tx" x="385" y="266" text-anchor="middle">1.0</text>
+</svg>
+<svg x="10.00" y="408.00" width="460.00" height="372.00" viewBox="0 0 460 372" overflow="visible">
+  <style>
+    .f2_g1_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f2_g1_th{fill:none;stroke:#111;stroke-width:1}
+    .f2_g1_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:21px;fill:#111}
+    .f2_g1_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+  </style>
+  <rect class="f2_g1_ln" x="12" y="12" width="436" height="348"/>
+  <rect class="f2_g1_th" x="20" y="20" width="420" height="332"/>
+  <rect class="f2_g1_th" x="24" y="24" width="104" height="324"/>
+  <rect class="f2_g1_th" x="131" y="26" width="200" height="320"/>
+  <rect class="f2_g1_th" x="334" y="24" width="102" height="324"/>
+  <text class="f2_g1_tx" x="76" y="186" text-anchor="middle">橫拉窗</text>
+  <text class="f2_g1_tx" x="76" y="215" text-anchor="middle">a</text>
+  <text class="f2_g1_tx" x="231" y="186" text-anchor="middle">固定窗</text>
+  <text class="f2_g1_tx" x="231" y="215" text-anchor="middle">A</text>
+  <text class="f2_g1_tx" x="385" y="186" text-anchor="middle">橫拉窗</text>
+  <text class="f2_g1_tx" x="385" y="215" text-anchor="middle">a</text>
+</svg>
+<svg x="10.00" y="806.00" width="460.00" height="372.00" viewBox="0 0 460 372" overflow="visible">
+  <style>
+    .f3_g2_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f3_g2_th{fill:none;stroke:#111;stroke-width:1}
+    .f3_g2_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:21px;fill:#111}
+    .f3_g2_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+  </style>
+  <rect class="f3_g2_ln" x="12" y="12" width="436" height="348"/>
+  <rect class="f3_g2_th" x="20" y="20" width="420" height="332"/>
+  <rect class="f3_g2_th" x="24" y="24" width="104" height="324"/>
+  <rect class="f3_g2_th" x="131" y="26" width="200" height="320"/>
+  <rect class="f3_g2_th" x="334" y="24" width="102" height="324"/>
+  <text class="f3_g2_tx" x="76" y="186" text-anchor="middle">推 窗</text>
+  <text class="f3_g2_tx" x="76" y="215" text-anchor="middle">a</text>
+  <text class="f3_g2_tx" x="231" y="186" text-anchor="middle">固定窗</text>
+  <text class="f3_g2_tx" x="231" y="215" text-anchor="middle">A</text>
+  <text class="f3_g2_tx" x="385" y="186" text-anchor="middle">推 窗</text>
+  <text class="f3_g2_tx" x="385" y="215" text-anchor="middle">a</text>
+  <text class="f3_g2_sm" x="231" y="318" text-anchor="middle">附通氣裝置</text>
+  <rect class="f3_g2_th" x="137" y="326" width="188" height="24"/>
+  <g class="f3_g2_th">
+    <line x1="137" y1="332" x2="325" y2="332"/>
+    <line x1="137" y1="338" x2="325" y2="338"/>
+    <line x1="137" y1="344" x2="325" y2="344"/>
+  </g>
+</svg>
+</svg>

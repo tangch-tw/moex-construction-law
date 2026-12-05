@@ -1,0 +1,334 @@
+<svg width="1080" height="2584.64" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080.00 2584.64" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="10.00" y="10.00" width="1060.00" height="215.00" viewBox="0 0 1060 215" overflow="visible">
+  <style>
+    .f1_g130_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f1_g130_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f1_g130_th{fill:none;stroke:#111;stroke-width:1.2}
+    .f1_g130_sd{fill:#4a4a4a;stroke:#111;stroke-width:1.2}
+    .f1_g130_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+    .f1_g130_cap{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+  </style>
+  <defs>
+    <marker id="f1_g130_ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 1. 東西避免無遮陽開口（平面） -->
+  <rect class="f1_g130_th" x="70" y="79" width="135" height="76"/>
+  <rect class="f1_g130_ln" x="59" y="73" width="12" height="92"/>
+  <rect class="f1_g130_ln" x="204" y="72" width="12" height="92"/>
+  <rect class="f1_g130_ln" x="96" y="74" width="87" height="14" rx="7"/>
+  <line class="f1_g130_th" x1="71" y1="81" x2="96" y2="81"/>
+  <line class="f1_g130_th" x1="183" y1="81" x2="204" y2="81"/>
+  <line class="f1_g130_th" x1="15" y1="42" x2="205" y2="155"/>
+  <text class="f1_g130_tx" x="139" y="65" text-anchor="middle">北</text>
+  <text class="f1_g130_tx" x="44" y="120" text-anchor="middle">西</text>
+  <text class="f1_g130_tx" x="234" y="120" text-anchor="middle">東</text>
+  <text class="f1_g130_tx" x="139" y="176" text-anchor="middle">南</text>
+  <text class="f1_g130_cap" x="136" y="200" text-anchor="middle">1.東西避免無遮陽開口</text>
+
+  <!-- 2. 以遮陽減少開口日射得熱（剖面） -->
+  <g class="f1_g130_th">
+    <path d="M 414,49 L 480,49"/>
+    <path d="M 414,57 L 480,57"/>
+    <path d="M 419,57 L 419,66 L 400,66 L 400,72 L 415,72 L 415,85 L 419,85 L 419,128
+             L 414,128 L 414,140 L 396,140 L 396,150 L 359,150"/>
+    <path d="M 419,150 L 480,150"/>
+    <rect x="364" y="68" width="27" height="7"/>
+    <rect x="382" y="61" width="7" height="18"/>
+    <rect x="394" y="61" width="7" height="18"/>
+  </g>
+  <g class="f1_g130_th">
+    <line x1="335" y1="28" x2="382" y2="72"/>
+    <line x1="356" y1="25" x2="396" y2="63"/>
+    <line x1="377" y1="25" x2="408" y2="56"/>
+    <line x1="397" y1="25" x2="415" y2="43"/>
+    <line x1="403" y1="63" x2="416" y2="50"/>
+    <line x1="412" y1="37" x2="400" y2="25" marker-end="url(#f1_g130_ar)"/>
+    <line x1="412" y1="37" x2="414" y2="54"/>
+    <line x1="372" y1="74" x2="353" y2="122"/>
+    <circle cx="352" cy="124" r="3"/>
+    <line x1="388" y1="78" x2="415" y2="128"/>
+    <circle cx="416" cy="129" r="3"/>
+  </g>
+  <text class="f1_g130_cap" x="414" y="200" text-anchor="middle">2.以遮陽減少開口日射得熱</text>
+
+  <!-- 3. 提高壁體遮蔽性能 -->
+  <g class="f1_g130_th">
+    <circle cx="575" cy="24" r="6"/>
+    <g>
+      <line x1="575" y1="13" x2="575" y2="9"/><line x1="575" y1="39" x2="575" y2="35"/>
+      <line x1="564" y1="24" x2="560" y2="24"/><line x1="590" y1="24" x2="586" y2="24"/>
+      <line x1="567" y1="16" x2="564" y2="13"/><line x1="583" y1="32" x2="586" y2="35"/>
+      <line x1="583" y1="16" x2="586" y2="13"/><line x1="567" y1="32" x2="564" y2="35"/>
+    </g>
+    <line x1="583" y1="38" x2="615" y2="81" marker-end="url(#f1_g130_ar)"/>
+    <rect x="617" y="50" width="15" height="78"/>
+    <path d="M 613,133 L 638,158 M 638,133 L 613,158"/>
+  </g>
+  <g class="f1_g130_th">
+    <circle cx="651" cy="22" r="6"/>
+    <g>
+      <line x1="651" y1="11" x2="651" y2="9"/><line x1="651" y1="37" x2="651" y2="33"/>
+      <line x1="640" y1="22" x2="636" y2="22"/><line x1="666" y1="22" x2="662" y2="22"/>
+      <line x1="643" y1="14" x2="640" y2="11"/><line x1="659" y1="30" x2="662" y2="33"/>
+      <line x1="659" y1="14" x2="662" y2="11"/><line x1="643" y1="30" x2="640" y2="33"/>
+    </g>
+    <line x1="659" y1="36" x2="691" y2="79"/>
+    <line x1="689" y1="48" x2="689" y2="80" marker-start="url(#f1_g130_ar)"/>
+    <rect x="713" y="50" width="15" height="78"/>
+    <circle cx="720" cy="145" r="11"/>
+  </g>
+  <g class="f1_g130_sd">
+    <rect x="696" y="49" width="18" height="7" transform="rotate(22 705 52)" style="fill:none"/>
+    <rect x="694" y="70" width="19" height="7" transform="rotate(22 703 73)"/>
+    <rect x="695" y="91" width="19" height="7" transform="rotate(22 704 94)"/>
+  </g>
+  <text class="f1_g130_cap" x="664" y="200" text-anchor="middle">3.提高壁體遮蔽性能</text>
+
+  <!-- 4. 選用淺色外裝材料 -->
+  <g class="f1_g130_th">
+    <path d="M 858,68 L 875,48 L 894,68 L 894,108 L 858,108 Z" fill="#4a4a4a" fill-opacity="0.18"/>
+    <path d="M 818,68 L 858,68 L 858,108 L 818,108 Z" fill="#4a4a4a" fill-opacity="0.18"/>
+    <path d="M 812,68 L 831,46 L 875,46 L 856,68 Z" fill="#fff"/>
+    <path d="M 800,58 L 806,54 L 843,104 L 836,108 Z" fill="#4a4a4a" fill-opacity="0.18"/>
+    <path d="M 846,132 L 870,156 M 870,132 L 846,156"/>
+  </g>
+  <g class="f1_g130_th">
+    <path d="M 958,68 L 975,48 L 994,68 L 994,108 L 958,108 Z" fill="#fff"/>
+    <path d="M 918,68 L 958,68 L 958,108 L 918,108 Z" fill="#fff"/>
+    <path d="M 912,68 L 931,46 L 975,46 L 956,68 Z" fill="#fff"/>
+    <path d="M 900,56 L 906,52 L 932,86 L 926,90 Z" fill="#fff"/>
+    <circle cx="930" cy="90" r="8" fill="#4a4a4a"/>
+    <circle cx="963" cy="144" r="11" fill="none"/>
+  </g>
+  <text class="f1_g130_cap" x="917" y="200" text-anchor="middle">4.選用淺色外裝材料</text>
+</svg>
+<svg x="10.00" y="251.00" width="1060.00" height="209.79" viewBox="0 0 960 190" overflow="visible">
+  <style>
+    .f2_g131_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f2_g131_th{fill:none;stroke:#111;stroke-width:1.2}
+    .f2_g131_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111}
+    .f2_g131_cap{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+  </style>
+  <defs>
+    <marker id="f2_g131_ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 5. 增加壁體厚度 -->
+  <g class="f2_g131_th">
+    <rect x="55" y="16" width="11" height="72"/>
+    <path d="M 22,20 L 60,56 C 68,64 72,68 90,68" marker-end="url(#f2_g131_ar)"/>
+    <path d="M 25,35 L 62,71 C 70,79 74,82 92,82" marker-end="url(#f2_g131_ar)"/>
+    <path d="M 52,110 L 72,130 M 72,110 L 52,130"/>
+    <rect x="122" y="15" width="23" height="72"/>
+    <path d="M 98,12 L 142,54 C 150,62 154,66 170,66" marker-end="url(#f2_g131_ar)"/>
+    <path d="M 106,25 L 144,68 C 152,76 156,79 172,79" marker-end="url(#f2_g131_ar)"/>
+    <circle cx="134" cy="120" r="14"/>
+  </g>
+  <text class="f2_g131_cap" x="98" y="175" text-anchor="middle">5.增加壁體厚度</text>
+
+  <!-- 6. 辦公建築不過度隔熱 -->
+  <g class="f2_g131_th">
+    <rect x="259" y="15" width="86" height="85"/>
+    <rect x="268" y="23" width="69" height="69" stroke-width="4"/>
+    <rect x="273" y="28" width="59" height="59"/>
+    <path d="M 310,33 C 304,33 303,39 306,42 L 310,46 L 314,42 C 317,39 316,33 310,33 Z"/>
+    <path d="M 305,50 l 2,3 M 310,51 l 0,3 M 315,50 l -2,3"/>
+    <path d="M 274,64 C 282,58 288,66 294,64 C 298,62 300,58 304,58 C 310,58 312,64 318,63 C 324,62 326,58 331,60"/>
+    <path d="M 297,87 L 297,68 C 297,62 313,62 313,68 L 313,87"/>
+    <path d="M 294,110 L 314,130 M 314,110 L 294,130"/>
+  </g>
+  <g class="f2_g131_th">
+    <rect x="360" y="14" width="86" height="86"/>
+    <rect x="372" y="24" width="66" height="64"/>
+    <path d="M 404,33 C 398,33 397,39 400,42 L 404,46 L 408,42 C 411,39 410,33 404,33 Z"/>
+    <path d="M 399,50 l 2,3 M 404,51 l 0,3 M 409,50 l -2,3"/>
+    <path d="M 373,64 C 381,58 387,66 393,64 C 397,62 399,58 403,58 C 409,58 411,64 417,63 C 423,62 425,58 430,60"/>
+    <path d="M 391,87 L 391,68 C 391,62 407,62 407,68 L 407,87"/>
+    <path d="M 400,62 C 398,46 402,32 404,16" marker-end="url(#f2_g131_ar)"/>
+    <path d="M 374,62 C 366,56 362,48 356,44" marker-end="url(#f2_g131_ar)"/>
+    <path d="M 428,62 C 436,60 442,56 450,52" marker-end="url(#f2_g131_ar)"/>
+    <circle cx="404" cy="124" r="14"/>
+  </g>
+  <text class="f2_g131_cap" x="361" y="175" text-anchor="middle">6.辦公建築不過度隔熱</text>
+
+  <!-- 7. 多採雙層外殼構造 -->
+  <g class="f2_g131_th">
+    <rect x="605" y="56" width="8" height="75" stroke="none" fill="none"/>
+    <path d="M 605,56 L 605,131 M 613,56 L 613,131 M 605,56 L 613,56"/>
+    <path d="M 629,56 L 629,131 M 634,56 L 634,131 M 629,56 L 634,56"/>
+    <path d="M 634,61 L 646,61 M 634,122 L 646,122"/>
+    <path d="M 567,50 C 584,64 600,80 620,92"/>
+    <path d="M 613,92 C 622,110 620,124 613,131"/>
+    <path d="M 574,131 L 605,131 M 560,138 L 648,138"/>
+    <path d="M 625,92 C 630,70 640,52 650,32" marker-end="url(#f2_g131_ar)"/>
+  </g>
+  <path d="M 597,82 L 629,94 L 627,101 L 595,89 Z" fill="#4a4a4a" stroke="#111" stroke-width="1.2"/>
+  <text class="f2_g131_cap" x="592" y="175" text-anchor="middle">7.多採雙層外殼構造</text>
+
+  <!-- 8. 隔熱層置於室外側 -->
+  <g class="f2_g131_th">
+    <rect x="775" y="37" width="13" height="59"/>
+    <rect x="788" y="37" width="8" height="59"/>
+    <path d="M 788,41 L 796,45 L 788,49 L 796,53 L 788,57 L 796,61 L 788,65 L 796,69 L 788,73 L 796,77 L 788,81 L 796,85 L 788,89 L 796,93"/>
+    <path d="M 812,54 C 806,50 804,44 798,45" marker-end="url(#f2_g131_ar)"/>
+    <path d="M 812,54 C 814,48 818,44 822,42"/>
+    <path d="M 771,110 L 791,130 M 791,110 L 771,130"/>
+  </g>
+  <text class="f2_g131_tx" x="766" y="70" text-anchor="middle">外</text>
+  <text class="f2_g131_tx" x="806" y="70" text-anchor="middle">內</text>
+  <g class="f2_g131_th">
+    <rect x="890" y="36" width="8" height="57"/>
+    <rect x="898" y="36" width="13" height="57"/>
+    <path d="M 890,40 L 898,44 L 890,48 L 898,52 L 890,56 L 898,60 L 890,64 L 898,68 L 890,72 L 898,76 L 890,80 L 898,84 L 890,88 L 898,92"/>
+    <path d="M 864,27 L 893,56" marker-end="url(#f2_g131_ar)"/>
+    <circle cx="896" cy="122" r="14"/>
+  </g>
+  <text class="f2_g131_tx" x="876" y="70" text-anchor="middle">外</text>
+  <text class="f2_g131_tx" x="922" y="70" text-anchor="middle">內</text>
+  <text class="f2_g131_cap" x="836" y="175" text-anchor="middle">8.隔熱層置於室外側</text>
+</svg>
+<svg x="10.00" y="486.79" width="1060.00" height="1075.14" viewBox="0 0 420 426" overflow="visible">
+  <style>
+    .f3_g132_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:round}
+    .f3_g132_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f3_g132_th{fill:none;stroke:#111;stroke-width:1.2}
+    .f3_g132_dt{fill:none;stroke:#111;stroke-width:1.6;stroke-dasharray:3 4;stroke-linecap:round}
+    .f3_g132_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:16px;fill:#111}
+  </style>
+  <defs>
+    <marker id="f3_g132_bg" viewBox="0 0 10 12" refX="5" refY="11" markerWidth="13" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M5,0 L10,12 L5,9 L0,12 Z" fill="#111"/></marker>
+    <marker id="f3_g132_sl" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="16" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L12,5 L0,10 L3,5 Z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 蒸散：波狀向上箭頭 -->
+  <g class="f3_g132_ln">
+    <path d="M 67,136 C 72,129.7 72,124.3 67,118 C 62,111.7 62,106.3 67,100 C 72,93.7 72,88.3 67,82 C 62,75.7 62,70.3 67,64 C 72,57.7 72,52.3 67,46 L 67,36" marker-end="url(#f3_g132_bg)"/>
+    <path d="M 90,136 C 95,129.7 95,124.3 90,118 C 85,111.7 85,106.3 90,100 C 95,93.7 95,88.3 90,82 C 85,75.7 85,70.3 90,64 C 95,57.7 95,52.3 90,46 L 90,40" marker-end="url(#f3_g132_bg)"/>
+    <path d="M 112,136 C 117,129.7 117,124.3 112,118 C 107,111.7 107,106.3 112,100 C 117,93.7 117,88.3 112,82 C 107,75.7 107,70.3 112,64 C 117,57.7 117,52.3 112,46 L 112,42" marker-end="url(#f3_g132_bg)"/>
+    <path d="M 137,136 C 142,129.7 142,124.3 137,118 C 132,111.7 132,106.3 137,100 C 142,93.7 142,88.3 137,82 C 132,75.7 132,70.3 137,64 L 137,55" marker-end="url(#f3_g132_bg)"/>
+    <path d="M 160,136 C 165,129.7 165,124.3 160,118 C 155,111.7 155,106.3 160,100 C 165,93.7 165,88.3 160,82 C 155,75.7 155,70.3 160,64 C 165,57.7 165,52.3 160,46 L 160,42" marker-end="url(#f3_g132_bg)"/>
+    <path d="M 192,136 C 197,129.7 197,124.3 192,118 C 187,111.7 187,106.3 192,100 C 197,93.7 197,88.3 192,82 C 187,75.7 187,70.3 192,64 L 192,48" marker-end="url(#f3_g132_bg)"/>
+  </g>
+  <text class="f3_g132_tx" x="112" y="80">蒸散</text>
+
+  <!-- 反射（屋頂） -->
+  <path class="f3_g132_ln" d="M 96,120 C 88,112 80,106 68,102" marker-end="url(#f3_g132_sl)"/>
+  <text class="f3_g132_tx" x="82" y="116">反射</text>
+
+  <!-- 熱能量：塊狀箭頭（屋頂） -->
+  <path class="f3_g132_th" d="M 186,64 L 206,84 L 176,112 L 188,124 L 135,138 L 148,88 L 160,100 Z"/>
+  <text class="f3_g132_tx" x="172" y="114">熱能量</text>
+
+  <!-- 隔熱：虛線（屋頂） -->
+  <path class="f3_g132_dt" d="M 140,132 L 112,180" marker-end="url(#f3_g132_sl)"/>
+  <text class="f3_g132_tx" x="146" y="150">隔熱</text>
+
+  <!-- 屋頂綠化層與屋頂板 -->
+  <path class="f3_g132_th" d="M 52,134 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0 q 4,-5 8,0"/>
+  <line class="f3_g132_hv" x1="49" y1="143" x2="205" y2="143"/>
+  <line class="f3_g132_hv" x1="49" y1="161" x2="205" y2="161"/>
+  <line class="f3_g132_hv" x1="49" y1="189" x2="186" y2="189"/>
+  <line class="f3_g132_th" x1="49" y1="143" x2="49" y2="189"/>
+  <text class="f3_g132_tx" x="52" y="158">屋頂綠化</text>
+
+  <!-- 遮蔽熱能量效果（屋頂）引線與框 -->
+  <path class="f3_g132_th" d="M 209,146 L 339,146 L 339,190 L 209,190 L 209,160 L 200,148 Z"/>
+  <text class="f3_g132_tx" x="274" y="166" text-anchor="middle">遮蔽熱能量效果</text>
+  <text class="f3_g132_tx" x="274" y="186" text-anchor="middle">0.56KW·h/m²</text>
+  <text class="f3_g132_tx" x="274" y="208" text-anchor="middle">（夏季・晴天時/天）</text>
+
+  <!-- 牆體與牆面綠化 -->
+  <line class="f3_g132_hv" x1="186" y1="189" x2="186" y2="330"/>
+  <path class="f3_g132_th" d="M 203,196 C 207,201.6 207,206.4 203,212 C 199,217.6 199,222.4 203,228 C 207,233.6 207,238.4 203,244 C 199,249.6 199,254.4 203,260 C 207,265.6 207,270.4 203,276 C 199,281.6 199,286.4 203,292 C 207,297.6 207,302.4 203,308 C 199,313.6 199,318.4 203,324 L 203,326"/>
+
+  <!-- 熱能量：塊狀箭頭（牆面） -->
+  <path class="f3_g132_th" d="M 262,218 L 282,238 L 252,266 L 264,278 L 211,292 L 224,242 L 236,254 Z"/>
+  <text class="f3_g132_tx" x="252" y="246">熱能量</text>
+
+  <!-- 隔熱（牆面） -->
+  <text class="f3_g132_tx" x="184" y="266">隔熱</text>
+  <path class="f3_g132_dt" d="M 207,276 L 174,330" marker-end="url(#f3_g132_sl)"/>
+
+  <!-- 反射（牆面） -->
+  <text class="f3_g132_tx" x="222" y="296">反射</text>
+  <path class="f3_g132_ln" d="M 252,294 C 262,298 268,302 276,306" marker-end="url(#f3_g132_sl)"/>
+
+  <text class="f3_g132_tx" x="204" y="338">牆面綠化</text>
+
+  <!-- 遮蔽熱能量效果（牆面）框 -->
+  <path class="f3_g132_th" d="M 189,352 L 325,352 L 325,388 L 189,388 L 189,344 Z"/>
+  <text class="f3_g132_tx" x="257" y="368" text-anchor="middle">遮蔽熱能量效果</text>
+  <text class="f3_g132_tx" x="257" y="386" text-anchor="middle">0.4KW·h/m²</text>
+  <text class="f3_g132_tx" x="257" y="408" text-anchor="middle">（夏季・晴天時/天）</text>
+</svg>
+<svg x="10.00" y="1587.93" width="1060.00" height="986.70" viewBox="0 0 376 350" overflow="visible">
+  <style>
+    .f4_g133_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f4_g133_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f4_g133_th{fill:none;stroke:#111;stroke-width:1.2}
+    .f4_g133_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+  </style>
+
+  <!-- 外牆與樓板 -->
+  <line class="f4_g133_hv" x1="22" y1="60" x2="22" y2="340"/>
+  <line class="f4_g133_hv" x1="20" y1="85" x2="151" y2="85"/>
+  <line class="f4_g133_th" x1="25" y1="95" x2="112" y2="95"/>
+  <line class="f4_g133_hv" x1="20" y1="137" x2="151" y2="137"/>
+  <line class="f4_g133_th" x1="25" y1="148" x2="140" y2="148"/>
+  <line class="f4_g133_hv" x1="20" y1="189" x2="176" y2="189"/>
+  <line class="f4_g133_th" x1="25" y1="199" x2="165" y2="199"/>
+  <line class="f4_g133_hv" x1="8" y1="249" x2="319" y2="249"/>
+  <line class="f4_g133_th" x1="20" y1="258" x2="319" y2="258"/>
+  <line class="f4_g133_hv" x1="20" y1="309" x2="319" y2="309"/>
+  <line class="f4_g133_th" x1="20" y1="338" x2="319" y2="338"/>
+
+  <!-- 屋頂花園 -->
+  <path class="f4_g133_th" d="M 25,80 C 50,62 88,62 112,80"/>
+  <g><path d="M 70,70 L 70,44.8" stroke="#111" stroke-width="1.2" fill="none"/><path d="M 62.5,56.32 C 61.75,41.92 66.25,34 70,34 C 73.75,34 78.25,41.92 77.5,56.32 C 75.625,62.8 64.375,62.8 62.5,56.32 Z" fill="#4a4a4a"/></g>
+  <line class="f4_g133_ln" x1="112" y1="68" x2="112" y2="84"/>
+  <line class="f4_g133_ln" x1="137" y1="64" x2="137" y2="85"/>
+  <line class="f4_g133_th" x1="90" y1="23" x2="90" y2="78"/>
+  <line class="f4_g133_th" x1="90" y1="23" x2="116" y2="23"/>
+  <text class="f4_g133_tx" x="121" y="29">屋頂花園</text>
+
+  <!-- 樓層隔間 -->
+  <line class="f4_g133_ln" x1="112" y1="95" x2="112" y2="137"/>
+  <line class="f4_g133_ln" x1="112" y1="148" x2="112" y2="189"/>
+  <line class="f4_g133_ln" x1="112" y1="199" x2="112" y2="249"/>
+  <line class="f4_g133_ln" x1="112" y1="258" x2="112" y2="338"/>
+  <line class="f4_g133_ln" x1="162" y1="258" x2="162" y2="338"/>
+  <line class="f4_g133_ln" x1="219" y1="258" x2="219" y2="338"/>
+  <line class="f4_g133_th" x1="140" y1="251" x2="140" y2="258"/>
+
+  <!-- 陽台花園（上） -->
+  <path class="f4_g133_th" d="M 134,136 L 134,118 L 152,118 L 152,136"/>
+  <path class="f4_g133_th" d="M 136,118 C 134,106 146,100 152,106 C 160,100 166,112 158,120 C 154,124 146,124 142,120 Z" fill="#4a4a4a" fill-opacity="0.18"/>
+  <line class="f4_g133_th" x1="156" y1="128" x2="180" y2="128"/>
+  <text class="f4_g133_tx" x="184" y="134">陽台花園</text>
+
+  <!-- 陽台花園（下） -->
+  <path class="f4_g133_th" d="M 160,188 L 160,170 L 178,170 L 178,188"/>
+  <path class="f4_g133_th" d="M 162,170 C 160,158 172,152 178,158 C 186,152 192,164 184,172 C 180,176 172,176 168,172 Z" fill="#4a4a4a" fill-opacity="0.18"/>
+
+  <!-- 中庭花園 -->
+  <path class="f4_g133_th" d="M 219,246 C 250,230 290,230 319,244"/>
+  <line class="f4_g133_ln" x1="219" y1="228" x2="219" y2="249"/>
+  <g>
+    <g><path d="M 236,234 L 236,211.6" stroke="#111" stroke-width="1.2" fill="none"/><path d="M 231.0,221.84 C 230.5,209.04 233.5,202 236,202 C 238.5,202 241.5,209.04 241.0,221.84 C 239.75,227.6 232.25,227.6 231.0,221.84 Z" fill="#4a4a4a"/></g>
+    <g><path d="M 248,234 L 248,211.6" stroke="#111" stroke-width="1.2" fill="none"/><path d="M 243.0,221.84 C 242.5,209.04 245.5,202 248,202 C 250.5,202 253.5,209.04 253.0,221.84 C 251.75,227.6 244.25,227.6 243.0,221.84 Z" fill="#4a4a4a"/></g>
+    <g><path d="M 260,234 L 260,211.6" stroke="#111" stroke-width="1.2" fill="none"/><path d="M 255.0,221.84 C 254.5,209.04 257.5,202 260,202 C 262.5,202 265.5,209.04 265.0,221.84 C 263.75,227.6 256.25,227.6 255.0,221.84 Z" fill="#4a4a4a"/></g>
+    <g><path d="M 272,234 L 272,211.6" stroke="#111" stroke-width="1.2" fill="none"/><path d="M 267.0,221.84 C 266.5,209.04 269.5,202 272,202 C 274.5,202 277.5,209.04 277.0,221.84 C 275.75,227.6 268.25,227.6 267.0,221.84 Z" fill="#4a4a4a"/></g>
+    <g><path d="M 284,234 L 284,211.6" stroke="#111" stroke-width="1.2" fill="none"/><path d="M 279.0,221.84 C 278.5,209.04 281.5,202 284,202 C 286.5,202 289.5,209.04 289.0,221.84 C 287.75,227.6 280.25,227.6 279.0,221.84 Z" fill="#4a4a4a"/></g>
+    <g><path d="M 296,234 L 296,211.6" stroke="#111" stroke-width="1.2" fill="none"/><path d="M 291.0,221.84 C 290.5,209.04 293.5,202 296,202 C 298.5,202 301.5,209.04 301.0,221.84 C 299.75,227.6 292.25,227.6 291.0,221.84 Z" fill="#4a4a4a"/></g>
+  </g>
+  <path class="f4_g133_th" d="M 308,238 C 316,232 322,236 326,232 M 312,244 C 320,242 324,246 330,242"/>
+  <line class="f4_g133_th" x1="266" y1="178" x2="266" y2="196"/>
+  <line class="f4_g133_th" x1="266" y1="178" x2="292" y2="178"/>
+  <text class="f4_g133_tx" x="296" y="184">中庭花園</text>
+
+  <!-- 左側突出構造 -->
+  <rect x="8" y="246" width="14" height="14" fill="#4a4a4a" fill-opacity="0.18" stroke="#111" stroke-width="1.2"/>
+</svg>
+</svg>

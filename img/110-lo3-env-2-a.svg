@@ -1,0 +1,156 @@
+<svg width="784" height="652.51" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 784.00 652.51" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="10.00" y="10.00" width="764.00" height="316.51" viewBox="0 0 700 290" overflow="visible">
+  <style>
+    .f1_g46_wall{fill:#4a4a4a;stroke:none}
+    .f1_g46_ca{fill:#4a4a4a;fill-opacity:0.18;stroke:none}
+    .f1_g46_op{fill:none;stroke:#111;stroke-width:1.6;stroke-dasharray:6 4}
+    .f1_g46_rg{fill:none;stroke:#111;stroke-width:1;stroke-dasharray:3 3}
+    .f1_g46_cl{fill:none;stroke:#111;stroke-width:1.6;stroke-dasharray:9 5}
+    .f1_g46_dim{fill:none;stroke:#111;stroke-width:1}
+    .f1_g46_t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <defs>
+    <marker id="f1_g46_d1" viewBox="0 0 10 7" refX="10" refY="3.5" markerWidth="10" markerHeight="7"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L10,3.5 L0,7 z" fill="#111"/>
+    </marker>
+    <marker id="f1_g46_d0" viewBox="0 0 10 7" refX="0" refY="3.5" markerWidth="10" markerHeight="7"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M10,0 L0,3.5 L10,7 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- 左圖：臨窗通風面積 VAi -->
+  <g>
+    <rect class="f1_g46_wall" x="8" y="9" width="11" height="237"/>
+    <rect class="f1_g46_wall" x="288" y="9" width="11" height="237"/>
+    <rect class="f1_g46_wall" x="8" y="235" width="291" height="11"/>
+    <rect class="f1_g46_wall" x="8" y="9" width="104" height="11"/>
+    <rect class="f1_g46_wall" x="200" y="9" width="99" height="11"/>
+    <line class="f1_g46_op" x1="112" y1="14.5" x2="200" y2="14.5"/>
+    <line class="f1_g46_rg" x1="52" y1="20" x2="52" y2="167"/>
+    <line class="f1_g46_rg" x1="256" y1="20" x2="256" y2="167"/>
+    <line class="f1_g46_rg" x1="52" y1="167" x2="256" y2="167"/>
+    <line class="f1_g46_rg" x1="112" y1="20" x2="112" y2="167"/>
+    <line class="f1_g46_rg" x1="200" y1="20" x2="200" y2="167"/>
+    <line class="f1_g46_dim" x1="52" y1="54" x2="112" y2="54" marker-start="url(#f1_g46_d0)"/>
+    <line class="f1_g46_dim" x1="200" y1="54" x2="256" y2="54" marker-end="url(#f1_g46_d1)"/>
+    <text class="f1_g46_t" x="82" y="48" font-size="15" text-anchor="middle">2M</text>
+    <text class="f1_g46_t" x="228" y="48" font-size="15" text-anchor="middle">2M</text>
+    <line class="f1_g46_dim" x1="156" y1="20" x2="156" y2="164" marker-end="url(#f1_g46_d1)"/>
+    <text class="f1_g46_t" x="156" y="182" font-size="15" text-anchor="middle">5M</text>
+    <text class="f1_g46_t" x="157" y="222" font-size="20" text-anchor="middle">臨窗通風面積VAi</text>
+  </g>
+
+  <!-- 右圖：對流通風面積 CAi -->
+  <g>
+    <rect class="f1_g46_ca" x="396" y="19" width="136" height="215"/>
+    <rect class="f1_g46_wall" x="319" y="8" width="11" height="237"/>
+    <rect class="f1_g46_wall" x="604" y="8" width="11" height="237"/>
+    <rect class="f1_g46_wall" x="319" y="8" width="104" height="11"/>
+    <rect class="f1_g46_wall" x="511" y="8" width="104" height="11"/>
+    <rect class="f1_g46_wall" x="319" y="234" width="104" height="11"/>
+    <rect class="f1_g46_wall" x="511" y="234" width="104" height="11"/>
+    <line class="f1_g46_op" x1="423" y1="13.5" x2="511" y2="13.5"/>
+    <line class="f1_g46_op" x1="423" y1="239.5" x2="511" y2="239.5"/>
+    <line class="f1_g46_cl" x1="464" y1="13" x2="464" y2="240"/>
+    <line class="f1_g46_dim" x1="400" y1="134" x2="464" y2="134" marker-start="url(#f1_g46_d0)"/>
+    <line class="f1_g46_dim" x1="464" y1="134" x2="530" y2="134" marker-end="url(#f1_g46_d1)"/>
+    <text class="f1_g46_t" x="432" y="128" font-size="15" text-anchor="middle">2M</text>
+    <text class="f1_g46_t" x="497" y="128" font-size="15" text-anchor="middle">2M</text>
+    <line class="f1_g46_dim" x1="615" y1="12" x2="657" y2="12"/>
+    <line class="f1_g46_dim" x1="615" y1="242" x2="657" y2="242"/>
+    <line class="f1_g46_dim" x1="635" y1="15" x2="635" y2="239" marker-start="url(#f1_g46_d0)" marker-end="url(#f1_g46_d1)"/>
+    <text class="f1_g46_t" x="640" y="114" font-size="15">路〿長</text>
+    <text class="f1_g46_t" x="640" y="136" font-size="15">度〿</text>
+    <text class="f1_g46_t" x="640" y="159" font-size="15">≦ 20M</text>
+    <rect class="f1_g46_ca" x="346" y="251" width="34" height="30"/>
+    <text class="f1_g46_t" x="396" y="277" font-size="17">對流通風面積CAi</text>
+  </g>
+</svg>
+<svg x="10.00" y="352.51" width="764.00" height="290.00" viewBox="0 0 764 290" overflow="visible">
+  <style>
+    .f2_g47_wall{fill:#4a4a4a;stroke:none}
+    .f2_g47_op{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:5 3}
+    .f2_g47_pt{fill:none;stroke:#111;stroke-width:1.6;stroke-dasharray:7 4;stroke-linejoin:round}
+    .f2_g47_ex{fill:none;stroke:#111;stroke-width:1}
+    .f2_g47_arc{fill:none;stroke:#111;stroke-width:1}
+    .f2_g47_mk{fill:none;stroke:#4a4a4a;stroke-width:11;stroke-linecap:butt;stroke-linejoin:miter}
+    .f2_g47_t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+
+  <!-- 左例：轉角 < 90 度 -->
+  <g>
+    <rect class="f2_g47_wall" x="8" y="10" width="157" height="7"/>
+    <rect class="f2_g47_wall" x="196" y="10" width="46" height="7"/>
+    <rect class="f2_g47_wall" x="8" y="162" width="234" height="7"/>
+    <rect class="f2_g47_wall" x="8" y="10" width="7" height="30"/>
+    <rect class="f2_g47_wall" x="8" y="68" width="7" height="101"/>
+    <rect class="f2_g47_wall" x="235" y="10" width="7" height="108"/>
+    <rect class="f2_g47_wall" x="235" y="146" width="7" height="23"/>
+    <line class="f2_g47_op" x1="165" y1="13.5" x2="196" y2="13.5"/>
+    <line class="f2_g47_op" x1="11.5" y1="40" x2="11.5" y2="68"/>
+    <line class="f2_g47_op" x1="238.5" y1="118" x2="238.5" y2="146"/>
+    <rect class="f2_g47_wall" x="120" y="17" width="6" height="89"/>
+    <polyline class="f2_g47_pt" points="8,54 121,132 242,132"/>
+    <line class="f2_g47_ex" x1="121" y1="132" x2="158.0" y2="157.6"/>
+    <path class="f2_g47_arc" d="M158.00,132.00 A37,37 0 0 1 151.45,153.02"/>
+    <text class="f2_g47_t" x="160" y="153" font-size="15">&lt; 90°</text>
+  </g>
+
+  <!-- 中例：轉角 > 90 度 -->
+  <g>
+    <rect class="f2_g47_wall" x="264" y="9" width="156" height="7"/>
+    <rect class="f2_g47_wall" x="450" y="9" width="49" height="7"/>
+    <rect class="f2_g47_wall" x="264" y="161" width="235" height="7"/>
+    <rect class="f2_g47_wall" x="264" y="9" width="7" height="29"/>
+    <rect class="f2_g47_wall" x="264" y="66" width="7" height="102"/>
+    <rect class="f2_g47_wall" x="492" y="9" width="7" height="107"/>
+    <rect class="f2_g47_wall" x="492" y="145" width="7" height="23"/>
+    <line class="f2_g47_op" x1="420" y1="12.5" x2="450" y2="12.5"/>
+    <line class="f2_g47_op" x1="267.5" y1="38" x2="267.5" y2="66"/>
+    <line class="f2_g47_op" x1="495.5" y1="116" x2="495.5" y2="145"/>
+    <rect class="f2_g47_wall" x="377" y="16" width="8" height="88"/>
+    <polyline class="f2_g47_pt" points="264,52 379,131 435,9"/>
+    <line class="f2_g47_ex" x1="379" y1="131" x2="415.3" y2="155.9"/>
+    <path class="f2_g47_arc" d="M410.32,152.52 A38,38 0 0 0 394.85,96.46"/>
+    <text class="f2_g47_t" x="421" y="129" font-size="15">&gt; 90°</text>
+  </g>
+
+  <!-- 右例：θ1 + θ2 > 90 度 -->
+  <g>
+    <rect class="f2_g47_wall" x="520" y="8" width="158" height="7"/>
+    <rect class="f2_g47_wall" x="708" y="8" width="48" height="7"/>
+    <rect class="f2_g47_wall" x="520" y="159" width="236" height="7"/>
+    <rect class="f2_g47_wall" x="520" y="8" width="7" height="31"/>
+    <rect class="f2_g47_wall" x="520" y="66" width="7" height="100"/>
+    <rect class="f2_g47_wall" x="749" y="8" width="7" height="108"/>
+    <rect class="f2_g47_wall" x="749" y="145" width="7" height="21"/>
+    <line class="f2_g47_op" x1="678" y1="11.5" x2="708" y2="11.5"/>
+    <line class="f2_g47_op" x1="523.5" y1="39" x2="523.5" y2="66"/>
+    <line class="f2_g47_op" x1="752.5" y1="116" x2="752.5" y2="145"/>
+    <rect class="f2_g47_wall" x="631" y="15" width="9" height="88"/>
+    <polyline class="f2_g47_pt" points="520,52 618,133 656,133 693,8"/>
+    <line class="f2_g47_pt" x1="656" y1="133" x2="691" y2="133"/>
+    <line class="f2_g47_ex" x1="618" y1="133" x2="648.8" y2="158.5"/>
+    <path class="f2_g47_arc" d="M639.00,133.00 A21,21 0 0 1 634.19,146.38"/>
+    <path class="f2_g47_arc" d="M682.50,133.00 A26.5,26.5 0 0 0 663.52,107.59"/>
+    <text class="f2_g47_t" x="641" y="151" font-size="14">θ₁</text>
+    <text class="f2_g47_t" x="677" y="121" font-size="14">θ₂</text>
+    <text class="f2_g47_t" x="599" y="182" font-size="15">θ₁ ＋ θ₂ &gt; 90°</text>
+  </g>
+
+  <!-- 判定記號 -->
+  <polyline class="f2_g47_mk" points="99,244 118,270 152,231"/>
+  <line class="f2_g47_mk" x1="346" y1="226" x2="401" y2="281"/>
+  <line class="f2_g47_mk" x1="401" y1="226" x2="346" y2="281"/>
+  <line class="f2_g47_mk" x1="601" y1="225" x2="655" y2="280"/>
+  <line class="f2_g47_mk" x1="655" y1="225" x2="601" y2="280"/>
+
+  <!-- 圖例 -->
+  <text class="f2_g47_t" x="242" y="207" font-size="17">臨窗通風面積VAi</text>
+  <line class="f2_g47_pt" x1="421" y1="199" x2="449" y2="199" stroke-dasharray="4 5"/>
+  <text class="f2_g47_t" x="458" y="207" font-size="17">通風路徑</text>
+</svg>
+</svg>

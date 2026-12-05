@@ -1,0 +1,217 @@
+<svg width="640" height="1319.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640.00 1319.10" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="10.00" y="10.00" width="620.00" height="583.10" viewBox="0 0 420 395" overflow="visible">
+  <style>
+    .f1_g23_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f1_g23_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f1_g23_dim{fill:none;stroke:#111;stroke-width:1}
+    .f1_g23_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+    .f1_g23_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111;font-style:italic}
+    .f1_g23_sub{font-size:12px}
+    .f1_g23_sld{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .f1_g23_hollow{fill:none;stroke:#111;stroke-width:1.6}
+  </style>
+  <defs>
+    <marker id="f1_g23_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+    <marker id="f1_g23_dm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- 三角形分布載重外廓（C 端為零，D 端為 ω0） -->
+  <line class="f1_g23_ln" x1="60" y1="130" x2="340" y2="45"/>
+
+  <!-- 載重箭頭（四分點，共四支） -->
+  <g class="f1_g23_ln">
+    <line x1="130" y1="108.8" x2="130" y2="130" marker-end="url(#f1_g23_ar)"/>
+    <line x1="200" y1="87.5"  x2="200" y2="130" marker-end="url(#f1_g23_ar)"/>
+    <line x1="270" y1="66.3"  x2="270" y2="130" marker-end="url(#f1_g23_ar)"/>
+    <line x1="340" y1="45"    x2="340" y2="130" marker-end="url(#f1_g23_ar)"/>
+  </g>
+
+  <!-- 梁 CD -->
+  <rect class="f1_g23_hv" x="60" y="130" width="280" height="30"/>
+
+  <!-- A 鉸支承（空心三角形＋實心底板＋剖面線） -->
+  <path class="f1_g23_hollow" d="M200,160 L183,190 L217,190 Z"/>
+  <rect class="f1_g23_sld" x="175" y="190" width="50" height="7"/>
+  <g class="f1_g23_dim">
+    <line x1="182" y1="197" x2="175" y2="204"/>
+    <line x1="192" y1="197" x2="185" y2="204"/>
+    <line x1="202" y1="197" x2="195" y2="204"/>
+    <line x1="212" y1="197" x2="205" y2="204"/>
+    <line x1="222" y1="197" x2="215" y2="204"/>
+  </g>
+
+  <!-- 支承反力 R -->
+  <line class="f1_g23_ln" x1="200" y1="252" x2="200" y2="212" marker-end="url(#f1_g23_ar)"/>
+  <text class="f1_g23_it" x="212" y="240">R=&#969;<tspan class="f1_g23_sub" dy="5">0</tspan><tspan dy="-5">L/2</tspan></text>
+
+  <!-- 標註文字 -->
+  <text class="f1_g23_it" x="100" y="62">&#969;<tspan class="f1_g23_sub" dy="5">1</tspan></text>
+  <path class="f1_g23_dim" d="M116,66 Q140,76 148,96" marker-end="url(#f1_g23_dm)"/>
+  <text class="f1_g23_it" x="243" y="30">&#969;<tspan class="f1_g23_sub" dy="5">2</tspan></text>
+  <path class="f1_g23_dim" d="M258,34 Q282,42 288,53" marker-end="url(#f1_g23_dm)"/>
+  <text class="f1_g23_it" x="352" y="99">&#969;<tspan class="f1_g23_sub" dy="5">0</tspan></text>
+  <text class="f1_g23_it" x="52" y="170" text-anchor="end">C</text>
+  <text class="f1_g23_it" x="350" y="170">D</text>
+  <text class="f1_g23_tx" x="208" y="126">A</text>
+
+  <!-- 座標 x（CA 段） -->
+  <g class="f1_g23_dim">
+    <line x1="60"  y1="258" x2="60"  y2="278"/>
+    <line x1="135" y1="258" x2="135" y2="278"/>
+    <line x1="60"  y1="268" x2="133" y2="268" marker-end="url(#f1_g23_dm)"/>
+  </g>
+  <text class="f1_g23_it" x="97" y="262" text-anchor="middle">x</text>
+
+  <!-- 座標 x（AD 段） -->
+  <g class="f1_g23_dim">
+    <line x1="200" y1="290" x2="200" y2="310"/>
+    <line x1="274" y1="290" x2="274" y2="310"/>
+    <line x1="200" y1="300" x2="272" y2="300" marker-end="url(#f1_g23_dm)"/>
+  </g>
+  <text class="f1_g23_it" x="237" y="294" text-anchor="middle">x</text>
+
+  <!-- 圖號 -->
+  <text class="f1_g23_tx" x="205" y="378" text-anchor="middle">&#22294;(a)</text>
+</svg>
+<svg x="10.00" y="619.10" width="620.00" height="690.00" viewBox="0 0 620 690" overflow="visible">
+  <style>
+    .f2_g24_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f2_g24_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f2_g24_dim{fill:none;stroke:#111;stroke-width:1}
+    .f2_g24_dash{fill:none;stroke:#111;stroke-width:1;stroke-dasharray:5 5}
+    .f2_g24_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111}
+    .f2_g24_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111;font-style:italic}
+    .f2_g24_sub{font-size:13px}
+    .f2_g24_sup{font-size:13px}
+    .f2_g24_sld{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .f2_g24_hollow{fill:none;stroke:#111;stroke-width:1.6}
+    .f2_g24_sgn{fill:none;stroke:#111;stroke-width:1.2}
+  </style>
+  <defs>
+    <marker id="f2_g24_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+    <marker id="f2_g24_dm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- 三角形分布載重外廓 -->
+  <path class="f2_g24_ln" d="M70,95 L300,30 L530,95"/>
+
+  <!-- 載重箭頭（八等分點，共七支） -->
+  <g class="f2_g24_ln">
+    <line x1="127.5" y1="78.8" x2="127.5" y2="95" marker-end="url(#f2_g24_ar)"/>
+    <line x1="185"   y1="62.5" x2="185"   y2="95" marker-end="url(#f2_g24_ar)"/>
+    <line x1="242.5" y1="46.3" x2="242.5" y2="95" marker-end="url(#f2_g24_ar)"/>
+    <line x1="300"   y1="30"   x2="300"   y2="95" marker-end="url(#f2_g24_ar)"/>
+    <line x1="357.5" y1="46.3" x2="357.5" y2="95" marker-end="url(#f2_g24_ar)"/>
+    <line x1="415"   y1="62.5" x2="415"   y2="95" marker-end="url(#f2_g24_ar)"/>
+    <line x1="472.5" y1="78.8" x2="472.5" y2="95" marker-end="url(#f2_g24_ar)"/>
+  </g>
+  <text class="f2_g24_it" x="310" y="68">w<tspan class="f2_g24_sub" dy="5">0</tspan></text>
+
+  <!-- 梁 -->
+  <rect class="f2_g24_hv" x="70" y="95" width="460" height="28"/>
+
+  <!-- A 鉸支承 -->
+  <path class="f2_g24_hollow" d="M185,123 L168,152 L202,152 Z"/>
+  <rect class="f2_g24_sld" x="160" y="152" width="50" height="7"/>
+  <g class="f2_g24_dim">
+    <line x1="167" y1="159" x2="160" y2="166"/>
+    <line x1="177" y1="159" x2="170" y2="166"/>
+    <line x1="187" y1="159" x2="180" y2="166"/>
+    <line x1="197" y1="159" x2="190" y2="166"/>
+    <line x1="207" y1="159" x2="200" y2="166"/>
+  </g>
+  <text class="f2_g24_tx" x="195" y="92">A</text>
+
+  <!-- B 滾支承 -->
+  <circle class="f2_g24_hollow" cx="415" cy="137" r="14"/>
+  <rect class="f2_g24_sld" x="390" y="152" width="50" height="7"/>
+  <g class="f2_g24_dim">
+    <line x1="397" y1="159" x2="390" y2="166"/>
+    <line x1="407" y1="159" x2="400" y2="166"/>
+    <line x1="417" y1="159" x2="410" y2="166"/>
+    <line x1="427" y1="159" x2="420" y2="166"/>
+    <line x1="437" y1="159" x2="430" y2="166"/>
+  </g>
+  <text class="f2_g24_tx" x="405" y="92" text-anchor="end">B</text>
+
+  <!-- 尺寸線 L/2 ×4 -->
+  <g class="f2_g24_dim">
+    <line x1="70"  y1="176" x2="70"  y2="204"/>
+    <line x1="185" y1="179" x2="185" y2="203"/>
+    <line x1="300" y1="179" x2="300" y2="203"/>
+    <line x1="415" y1="179" x2="415" y2="203"/>
+    <line x1="530" y1="176" x2="530" y2="204"/>
+    <line x1="179" y1="197" x2="191" y2="185"/>
+    <line x1="294" y1="197" x2="306" y2="185"/>
+    <line x1="409" y1="197" x2="421" y2="185"/>
+    <line x1="70"  y1="191" x2="100" y2="191" marker-start="url(#f2_g24_dm)"/>
+    <line x1="155" y1="191" x2="215" y2="191"/>
+    <line x1="270" y1="191" x2="330" y2="191"/>
+    <line x1="385" y1="191" x2="445" y2="191"/>
+    <line x1="500" y1="191" x2="530" y2="191" marker-end="url(#f2_g24_dm)"/>
+  </g>
+  <text class="f2_g24_it" x="127.5" y="198" text-anchor="middle">L/2</text>
+  <text class="f2_g24_it" x="242.5" y="198" text-anchor="middle">L/2</text>
+  <text class="f2_g24_it" x="357.5" y="198" text-anchor="middle">L/2</text>
+  <text class="f2_g24_it" x="472.5" y="198" text-anchor="middle">L/2</text>
+
+  <!-- 垂直分格虛線 -->
+  <g class="f2_g24_dash">
+    <line x1="70"  y1="212" x2="70"  y2="602"/>
+    <line x1="185" y1="212" x2="185" y2="602"/>
+    <line x1="300" y1="212" x2="300" y2="602"/>
+    <line x1="415" y1="212" x2="415" y2="602"/>
+    <line x1="530" y1="212" x2="530" y2="602"/>
+  </g>
+
+  <!-- V 圖 -->
+  <line class="f2_g24_dash" x1="70" y1="320" x2="530" y2="320"/>
+  <path class="f2_g24_ln" d="M70,320 Q127.5,320 185,352"/>
+  <path class="f2_g24_ln" d="M185,224 Q242.5,256 300,320"/>
+  <path class="f2_g24_ln" d="M300,320 Q357.5,384 415,416"/>
+  <path class="f2_g24_ln" d="M530,320 Q472.5,320 415,288"/>
+  <text class="f2_g24_it" x="55" y="327" text-anchor="end">V &#22294;</text>
+  <text class="f2_g24_it" x="180" y="230" text-anchor="end">3&#969;<tspan class="f2_g24_sub" dy="5">0</tspan><tspan dy="-5">L/8</tspan></text>
+  <text class="f2_g24_it" x="180" y="374" text-anchor="end">-&#969;<tspan class="f2_g24_sub" dy="5">0</tspan><tspan dy="-5">L/8</tspan></text>
+  <text class="f2_g24_it" x="426" y="272">&#969;<tspan class="f2_g24_sub" dy="5">0</tspan><tspan dy="-5">L/8</tspan></text>
+  <text class="f2_g24_it" x="426" y="424">- 3&#969;<tspan class="f2_g24_sub" dy="5">0</tspan><tspan dy="-5">L/8</tspan></text>
+  <g class="f2_g24_sgn">
+    <circle cx="165" cy="332" r="7"/><line x1="158" y1="332" x2="172" y2="332"/>
+    <circle cx="240" cy="285" r="7"/><line x1="233" y1="285" x2="247" y2="285"/><line x1="240" y1="278" x2="240" y2="292"/>
+    <circle cx="370" cy="355" r="7"/><line x1="363" y1="355" x2="377" y2="355"/>
+    <circle cx="434" cy="307" r="7"/><line x1="427" y1="307" x2="441" y2="307"/><line x1="434" y1="300" x2="434" y2="314"/>
+  </g>
+
+  <!-- M 圖 -->
+  <line class="f2_g24_dash" x1="70" y1="560" x2="530" y2="560"/>
+  <path class="f2_g24_ln" d="M70,560 C108.33,560 146.67,560 185,590"/>
+  <path class="f2_g24_ln" d="M185,590 C223.33,500 261.67,440 300,440"/>
+  <path class="f2_g24_ln" d="M300,440 C338.33,440 376.67,500 415,590"/>
+  <path class="f2_g24_ln" d="M530,560 C491.67,560 453.33,560 415,590"/>
+  <text class="f2_g24_it" x="55" y="567" text-anchor="end">M &#22294;</text>
+  <text class="f2_g24_it" x="300" y="430" text-anchor="middle">&#969;<tspan class="f2_g24_sub" dy="5">0</tspan><tspan dy="-5">L</tspan><tspan class="f2_g24_sup" dy="-7">2</tspan><tspan dy="7">/12</tspan></text>
+  <text class="f2_g24_it" x="185" y="628" text-anchor="middle">-&#969;<tspan class="f2_g24_sub" dy="5">0</tspan><tspan dy="-5">L</tspan><tspan class="f2_g24_sup" dy="-7">2</tspan><tspan dy="7">/48</tspan></text>
+  <text class="f2_g24_it" x="415" y="628" text-anchor="middle">-&#969;<tspan class="f2_g24_sub" dy="5">0</tspan><tspan dy="-5">L</tspan><tspan class="f2_g24_sup" dy="-7">2</tspan><tspan dy="7">/48</tspan></text>
+  <g class="f2_g24_sgn">
+    <circle cx="300" cy="490" r="7"/><line x1="293" y1="490" x2="307" y2="490"/><line x1="300" y1="483" x2="300" y2="497"/>
+    <circle cx="170" cy="571" r="7"/><line x1="163" y1="571" x2="177" y2="571"/>
+    <circle cx="430" cy="571" r="7"/><line x1="423" y1="571" x2="437" y2="571"/>
+  </g>
+
+  <!-- 圖號 -->
+  <text class="f2_g24_tx" x="300" y="668" text-anchor="middle">&#22294;(b)</text>
+</svg>
+</svg>

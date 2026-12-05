@@ -1,0 +1,23 @@
+<svg width="650" height="84" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 84" role="img"
+     aria-label="四個圓形原木斷面選項：(A) 開裂缺口朝正上方、(B) 開裂缺口朝右上四十五度、(C) 開裂缺口朝右側水平、(D) 開裂缺口朝正下方">
+  <style>
+    .g7_sec{fill:#4a4a4a;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .g7_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+  </style>
+
+  <!-- (A) 缺口朝上 -->
+  <text class="g7_tx" x="35" y="49" text-anchor="end">(A)</text>
+  <path class="g7_sec" d="M76.93,10.15 L80,42 L83.07,10.15 A32,32 0 1 1 76.93,10.15 Z"/>
+
+  <!-- (B) 缺口朝右上 45 度 -->
+  <text class="g7_tx" x="211" y="49" text-anchor="end">(B)</text>
+  <path class="g7_sec" d="M276.35,17.30 L256,42 L280.70,21.65 A32,32 0 1 1 276.35,17.30 Z"/>
+
+  <!-- (C) 缺口朝右側 -->
+  <text class="g7_tx" x="387" y="49" text-anchor="end">(C)</text>
+  <path class="g7_sec" d="M463.85,38.93 L432,42 L463.85,45.07 A32,32 0 1 1 463.85,38.93 Z"/>
+
+  <!-- (D) 缺口朝下 -->
+  <text class="g7_tx" x="563" y="49" text-anchor="end">(D)</text>
+  <path class="g7_sec" d="M611.07,73.85 L608,42 L604.93,73.85 A32,32 0 1 1 611.07,73.85 Z"/>
+</svg>

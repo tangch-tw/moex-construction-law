@@ -1,0 +1,58 @@
+<svg width="955" height="468" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 955.00 468.00" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="10.00" y="10.00" width="935.00" height="448.00" viewBox="0 0 935 448" overflow="visible">
+  <style>
+    .f1_g41_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linejoin:miter;stroke-linecap:butt}
+    .f1_g41_gd{fill:none;stroke:#4a4a4a;stroke-width:11;stroke-linejoin:miter;stroke-linecap:butt}
+    .f1_g41_sld{fill:#4a4a4a;stroke:none}
+    .f1_g41_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:32px}
+  </style>
+  <polyline class="f1_g41_gd" points="12.8,345.6 24.0,345.6 24.0,388.8 236.8,388.8 236.8,345.6 313.6,345.6 313.6,425.6 633.6,425.6 633.6,345.6 723.2,345.6 723.2,382.4 905.6,382.4 905.6,345.6 915.2,345.6"/>
+  <line class="f1_g41_ln" x1="12.8" y1="332.8" x2="41.6" y2="332.8"/>
+  <line class="f1_g41_ln" x1="224.0" y1="332.8" x2="300.8" y2="332.8"/>
+  <line class="f1_g41_ln" x1="620.8" y1="332.8" x2="710.4" y2="332.8"/>
+  <line class="f1_g41_ln" x1="892.8" y1="332.8" x2="907.2" y2="332.8"/>
+  <polyline class="f1_g41_ln" points="300.8,332.8 300.8,412.8 620.8,412.8 620.8,332.8"/>
+  <line class="f1_g41_ln" x1="300.8" y1="371.2" x2="620.8" y2="371.2"/>
+  <rect class="f1_g41_ln" x="41.6" y="84.8" width="182.4" height="288.0"/>
+  <line class="f1_g41_ln" x1="41.6" y1="126.4" x2="224.0" y2="126.4"/>
+  <line class="f1_g41_ln" x1="41.6" y1="168.0" x2="224.0" y2="168.0"/>
+  <line class="f1_g41_ln" x1="41.6" y1="209.6" x2="224.0" y2="209.6"/>
+  <line class="f1_g41_ln" x1="41.6" y1="251.2" x2="224.0" y2="251.2"/>
+  <line class="f1_g41_ln" x1="41.6" y1="292.8" x2="224.0" y2="292.8"/>
+  <line class="f1_g41_ln" x1="41.6" y1="332.8" x2="224.0" y2="332.8"/>
+  <rect class="f1_g41_ln" x="710.4" y="80.0" width="182.4" height="289.6"/>
+  <line class="f1_g41_ln" x1="710.4" y1="121.6" x2="892.8" y2="121.6"/>
+  <line class="f1_g41_ln" x1="710.4" y1="163.2" x2="892.8" y2="163.2"/>
+  <line class="f1_g41_ln" x1="710.4" y1="204.8" x2="892.8" y2="204.8"/>
+  <line class="f1_g41_ln" x1="710.4" y1="246.4" x2="892.8" y2="246.4"/>
+  <line class="f1_g41_ln" x1="710.4" y1="288.0" x2="892.8" y2="288.0"/>
+  <line class="f1_g41_ln" x1="710.4" y1="329.6" x2="892.8" y2="329.6"/>
+  <path class="f1_g41_ln" d="M187.2,60.8 H364.8 Q374.4,60.8 374.4,70.4 V337.6"/>
+  <path class="f1_g41_ln" d="M188.8,72.8 H355.2 Q364.8,72.8 364.8,82.4 V337.6"/>
+  <polyline class="f1_g41_ln" points="187.2,60.8 201.6,67.2 188.8,72.8"/>
+  <polyline class="f1_g41_ln" points="364.8,337.6 350.4,337.6 370.4,368.0 392.0,337.6 374.4,337.6"/>
+  <path class="f1_g41_ln" d="M224.0,290.4 H419.2 Q428.8,290.4 428.8,300.0 V337.6"/>
+  <path class="f1_g41_ln" d="M224.0,304.8 H407.2 Q416.8,304.8 416.8,314.4 V337.6"/>
+  <polyline class="f1_g41_ln" points="224.0,290.4 240.0,297.6 224.0,304.8"/>
+  <polyline class="f1_g41_ln" points="416.8,337.6 398.4,337.6 422.4,369.6 448.0,337.6 428.8,337.6"/>
+  <path class="f1_g41_ln" d="M193.6,317.3 L208.0,302.4 L208.0,312.8 H331.2 Q340.8,312.8 340.8,322.4 V369.6"/>
+  <path class="f1_g41_ln" d="M193.6,317.3 L208.0,332.2 L208.0,321.6 H321.0 Q330.6,321.6 330.6,331.2 V369.6"/>
+  <polyline class="f1_g41_ln" points="330.6,369.6 335.5,362.4 340.5,369.6"/>
+  <path class="f1_g41_ln" d="M747.2,60.8 H570.4 Q560.8,60.8 560.8,70.4 V337.6"/>
+  <path class="f1_g41_ln" d="M745.6,72.8 H581.6 Q572.0,72.8 572.0,82.4 V337.6"/>
+  <polyline class="f1_g41_ln" points="747.2,60.8 732.8,67.2 745.6,72.8"/>
+  <polyline class="f1_g41_ln" points="560.8,337.6 545.6,337.6 566.4,366.4 586.4,337.6 572.0,337.6"/>
+  <path class="f1_g41_ln" d="M744.0,314.9 L729.6,297.6 L729.6,310.4 H615.2 Q605.6,310.4 605.6,320.0 V368.0"/>
+  <path class="f1_g41_ln" d="M744.0,314.9 L729.6,328.8 L729.6,319.2 H605.6 Q596.0,319.2 596.0,328.8 V368.0"/>
+  <polyline class="f1_g41_ln" points="596.0,368.0 600.8,360.8 605.6,368.0"/>
+  <polygon class="f1_g41_ln" points="456.0,353.6 476.8,353.6 466.4,368.8"/>
+  <polygon class="f1_g41_sld" points="438.4,372.8 512.0,372.8 475.2,414.4"/>
+  <text class="f1_g41_tx" x="161.6" y="43.2">屋頂雨水收集</text>
+  <text class="f1_g41_tx" x="563.2" y="41.6">屋頂雨水收集</text>
+  <text class="f1_g41_tx" x="238.4" y="281.6">地表逕流</text>
+  <text class="f1_g41_tx" x="44.8"  y="328.0">雨水利用</text>
+  <text class="f1_g41_tx" x="748.8" y="329.6">雨水利用</text>
+  <text class="f1_g41_tx" x="308.8" y="408.0">貯集體積</text>
+</svg>
+</svg>

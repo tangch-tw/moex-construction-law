@@ -1,0 +1,72 @@
+<svg width="624" height="676" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 624.00 676.00" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="10.00" y="10.00" width="604.00" height="656.00" viewBox="0 0 604 656" overflow="visible">
+  <style>
+    .f1_g56_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f1_g56_hv{fill:none;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f1_g56_dim{fill:none;stroke:#111;stroke-width:1}
+    .f1_g56_crk{fill:none;stroke:#111;stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round}
+    .f1_g56_wf{fill:#fff;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f1_g56_wh{fill:#fff;stroke:#111;stroke-width:2.6;stroke-linejoin:miter}
+    .f1_g56_sol{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+    .f1_g56_lite{fill:#4a4a4a;fill-opacity:0.18;stroke:#111;stroke-width:1.6}
+    .f1_g56_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f1_g56_txs{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <text x="304.0" y="30" text-anchor="middle" font-family="&quot;Microsoft JhengHei&quot;,&quot;微軟正黑體&quot;,sans-serif" font-size="20" font-style="italic" font-weight="bold" fill="#111">Wind Rose</text>
+  <!-- 同心圓與方位射線 -->
+  <circle class="f1_g56_dim" cx="304.0" cy="325.0" r="38.3" fill="none"/>
+  <circle class="f1_g56_dim" cx="304.0" cy="325.0" r="76.7" fill="none"/>
+  <circle class="f1_g56_dim" cx="304.0" cy="325.0" r="115.0" fill="none"/>
+  <circle class="f1_g56_dim" cx="304.0" cy="325.0" r="153.3" fill="none"/>
+  <circle class="f1_g56_dim" cx="304.0" cy="325.0" r="191.7" fill="none"/>
+  <circle class="f1_g56_dim" cx="304.0" cy="325.0" r="230.0" fill="none"/>
+  <line class="f1_g56_dim" x1="304.0" y1="325.0" x2="304.0" y2="95.0"/>
+  <line class="f1_g56_dim" x1="304.0" y1="325.0" x2="466.6" y2="162.4"/>
+  <line class="f1_g56_dim" x1="304.0" y1="325.0" x2="534.0" y2="325.0"/>
+  <line class="f1_g56_dim" x1="304.0" y1="325.0" x2="466.6" y2="487.6"/>
+  <line class="f1_g56_dim" x1="304.0" y1="325.0" x2="304.0" y2="555.0"/>
+  <line class="f1_g56_dim" x1="304.0" y1="325.0" x2="141.4" y2="487.6"/>
+  <line class="f1_g56_dim" x1="304.0" y1="325.0" x2="74.0" y2="325.0"/>
+  <line class="f1_g56_dim" x1="304.0" y1="325.0" x2="141.4" y2="162.4"/>
+  <!-- 冬季東北季風 45 度（合計 30%） -->
+  <path class="f1_g56_sol" d="M304.0,325.0 L325.2,293.0 A38.3,38.3 0 0 1 336.0,303.8 Z"/>
+  <path class="f1_g56_lite" d="M325.2,293.0 L409.8,165.2 A191.7,191.7 0 0 1 463.8,219.2 L336.0,303.8 A38.3,38.3 0 0 0 325.2,293.0 Z"/>
+  <path class="f1_g56_sol" d="M409.8,165.2 L431.0,133.2 A230.0,230.0 0 0 1 495.8,198.0 L463.8,219.2 A191.7,191.7 0 0 0 409.8,165.2 Z"/>
+  <!-- 夏季西南季風 225 度（合計 30%） -->
+  <path class="f1_g56_sol" d="M304.0,325.0 L261.7,388.9 A76.7,76.7 0 0 1 240.1,367.3 Z"/>
+  <path class="f1_g56_lite" d="M261.7,388.9 L198.2,484.8 A191.7,191.7 0 0 1 144.2,430.8 L240.1,367.3 A76.7,76.7 0 0 0 261.7,388.9 Z"/>
+  <path class="f1_g56_sol" d="M198.2,484.8 L177.0,516.8 A230.0,230.0 0 0 1 112.2,452.0 L144.2,430.8 A191.7,191.7 0 0 0 198.2,484.8 Z"/>
+  <!-- 徑向刻度 -->
+  <rect class="f1_g56_wf" x="292.0" y="316.0" width="24" height="18" stroke-width="1"/>
+  <text class="f1_g56_tx" x="304.0" y="330.0" text-anchor="middle" font-size="13">0</text>
+  <rect class="f1_g56_wf" x="292.0" y="277.7" width="24" height="18" stroke-width="1"/>
+  <text class="f1_g56_tx" x="304.0" y="291.7" text-anchor="middle" font-size="13">5</text>
+  <rect class="f1_g56_wf" x="292.0" y="239.3" width="24" height="18" stroke-width="1"/>
+  <text class="f1_g56_tx" x="304.0" y="253.3" text-anchor="middle" font-size="13">10</text>
+  <rect class="f1_g56_wf" x="292.0" y="201.0" width="24" height="18" stroke-width="1"/>
+  <text class="f1_g56_tx" x="304.0" y="215.0" text-anchor="middle" font-size="13">15</text>
+  <rect class="f1_g56_wf" x="292.0" y="162.7" width="24" height="18" stroke-width="1"/>
+  <text class="f1_g56_tx" x="304.0" y="176.7" text-anchor="middle" font-size="13">20</text>
+  <rect class="f1_g56_wf" x="292.0" y="124.3" width="24" height="18" stroke-width="1"/>
+  <text class="f1_g56_tx" x="304.0" y="138.3" text-anchor="middle" font-size="13">25</text>
+  <rect class="f1_g56_wf" x="292.0" y="86.0" width="24" height="18" stroke-width="1"/>
+  <text class="f1_g56_tx" x="304.0" y="100.0" text-anchor="middle" font-size="13">30</text>
+  <!-- 方位角標示 -->
+  <text class="f1_g56_tx" x="304.0" y="70.0" text-anchor="middle" font-size="17">0°</text>
+  <text class="f1_g56_tx" x="487.9" y="146.1" text-anchor="start" font-size="17">45°</text>
+  <text class="f1_g56_tx" x="564.0" y="330.0" text-anchor="start" font-size="17">90°</text>
+  <text class="f1_g56_tx" x="487.9" y="513.9" text-anchor="start" font-size="17">135°</text>
+  <text class="f1_g56_tx" x="304.0" y="590.0" text-anchor="middle" font-size="17">180°</text>
+  <text class="f1_g56_tx" x="120.1" y="513.9" text-anchor="end" font-size="17">225°</text>
+  <text class="f1_g56_tx" x="44.0" y="330.0" text-anchor="end" font-size="17">270°</text>
+  <text class="f1_g56_tx" x="120.1" y="146.1" text-anchor="end" font-size="17">315°</text>
+  <!-- 圖例 -->
+  <rect class="f1_g56_sol" x="79" y="625" width="23" height="18" stroke-width="1"/>
+  <text class="f1_g56_tx" x="116" y="641" font-size="18">&lt;2 m/s</text>
+  <rect class="f1_g56_lite" x="236" y="625" width="23" height="18" stroke-width="1"/>
+  <text class="f1_g56_tx" x="273" y="641" font-size="18">2 m/s~4 m/s</text>
+  <rect class="f1_g56_sol" x="412" y="625" width="23" height="18" stroke-width="1"/>
+  <text class="f1_g56_tx" x="449" y="641" font-size="18">&gt;4 m/s</text>
+</svg>
+</svg>

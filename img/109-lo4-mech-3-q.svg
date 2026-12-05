@@ -1,0 +1,71 @@
+<svg width="482" height="160" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 482 160" role="img"
+     aria-label="兩端固定之均質軸力桿件 BC 示意圖，左端 B、右端 C 皆為剛性牆固定，下方標示長度 L = 0.5 m">
+  <style>
+    .g20_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .g20_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .g20_dim{fill:none;stroke:#111;stroke-width:1}
+    .g20_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .g20_bar{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+  </style>
+  <defs>
+    <marker id="g20_dm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+    <clipPath id="g20_clipL"><rect x="14" y="18" width="29" height="80"/></clipPath>
+    <clipPath id="g20_clipR"><rect x="439" y="18" width="29" height="80"/></clipPath>
+  </defs>
+
+  <!-- 左側剛性牆（剖面線） -->
+  <g class="g20_dim" clip-path="url(#g20_clipL)">
+    <line x1="-66" y1="98" x2="14" y2="18"/>
+    <line x1="-57" y1="98" x2="23" y2="18"/>
+    <line x1="-48" y1="98" x2="32" y2="18"/>
+    <line x1="-39" y1="98" x2="41" y2="18"/>
+    <line x1="-30" y1="98" x2="50" y2="18"/>
+    <line x1="-21" y1="98" x2="59" y2="18"/>
+    <line x1="-12" y1="98" x2="68" y2="18"/>
+    <line x1="-3" y1="98" x2="77" y2="18"/>
+    <line x1="6" y1="98" x2="86" y2="18"/>
+    <line x1="15" y1="98" x2="95" y2="18"/>
+    <line x1="24" y1="98" x2="104" y2="18"/>
+    <line x1="33" y1="98" x2="113" y2="18"/>
+    <line x1="42" y1="98" x2="122" y2="18"/>
+  </g>
+  <!-- 右側剛性牆（剖面線） -->
+  <g class="g20_dim" clip-path="url(#g20_clipR)">
+    <line x1="359" y1="98" x2="439" y2="18"/>
+    <line x1="368" y1="98" x2="448" y2="18"/>
+    <line x1="377" y1="98" x2="457" y2="18"/>
+    <line x1="386" y1="98" x2="466" y2="18"/>
+    <line x1="395" y1="98" x2="475" y2="18"/>
+    <line x1="404" y1="98" x2="484" y2="18"/>
+    <line x1="413" y1="98" x2="493" y2="18"/>
+    <line x1="422" y1="98" x2="502" y2="18"/>
+    <line x1="431" y1="98" x2="511" y2="18"/>
+    <line x1="440" y1="98" x2="520" y2="18"/>
+    <line x1="449" y1="98" x2="529" y2="18"/>
+    <line x1="458" y1="98" x2="538" y2="18"/>
+    <line x1="467" y1="98" x2="547" y2="18"/>
+  </g>
+
+  <!-- 兩端固定支承面 -->
+  <line class="g20_hv" x1="43" y1="12" x2="43" y2="108"/>
+  <line class="g20_hv" x1="439" y1="12" x2="439" y2="108"/>
+
+  <!-- 軸力桿件 BC -->
+  <rect class="g20_bar" x="43" y="45" width="396" height="28"/>
+
+  <!-- 端點標示 -->
+  <text class="g20_tx" x="49" y="34">B</text>
+  <text class="g20_tx" x="433" y="34" text-anchor="end">C</text>
+
+  <!-- 長度尺寸線 -->
+  <g class="g20_dim">
+    <line x1="43" y1="110" x2="43" y2="150"/>
+    <line x1="439" y1="110" x2="439" y2="150"/>
+    <line x1="43" y1="138" x2="180" y2="138" marker-start="url(#g20_dm)"/>
+    <line x1="302" y1="138" x2="439" y2="138" marker-end="url(#g20_dm)"/>
+  </g>
+  <text class="g20_tx" x="241" y="144" text-anchor="middle">L = 0.5 m</text>
+</svg>

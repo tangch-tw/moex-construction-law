@@ -1,0 +1,103 @@
+<svg width="448" height="292" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 292" role="img"
+     aria-label="壁掛式桁架 ABCD 懸吊圓柱示意圖：A 與 D 為固定於左側牆面之鉸支承，相距 1.2 公尺；水平桿件自 A 經 B 至 C，A 至 B 與 B 至 C 各為 0.8 公尺；斜桿自 D 連至 C。B 與 C 處各設半徑 100 公釐之滑輪，繩索自斜桿 DC 上之固定點鉛直向上繞過滑輪 B，再水平向右繞過滑輪 C，而後鉛直向下懸吊圓柱。">
+  <style>
+    .g100_mb{fill:none;stroke:#111;stroke-width:2.6}
+    .g100_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .g100_dim{fill:none;stroke:#111;stroke-width:1}
+    .g100_nd{fill:#fff;stroke:#111;stroke-width:1.6}
+    .g100_sld{fill:#4a4a4a;stroke:#111;stroke-width:1.2}
+    .g100_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111}
+  </style>
+  <defs>
+    <marker id="g100_dm" viewBox="0 0 10 8" refX="10" refY="4" markerWidth="9" markerHeight="7.2"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,4 L0,8 z" fill="#111"/>
+    </marker>
+    <clipPath id="g100_cw"><rect x="85" y="44" width="10" height="228"/></clipPath>
+  </defs>
+
+  <!-- 牆面 -->
+  <line class="g100_mb" x1="95" y1="44" x2="95" y2="272"/>
+  <g class="g100_dim" clip-path="url(#g100_cw)">
+    <line x1="95" y1="30.0" x2="85" y2="40.0"/>
+    <line x1="95" y1="41.0" x2="85" y2="51.0"/>
+    <line x1="95" y1="52.0" x2="85" y2="62.0"/>
+    <line x1="95" y1="63.0" x2="85" y2="73.0"/>
+    <line x1="95" y1="74.0" x2="85" y2="84.0"/>
+    <line x1="95" y1="85.0" x2="85" y2="95.0"/>
+    <line x1="95" y1="96.0" x2="85" y2="106.0"/>
+    <line x1="95" y1="107.0" x2="85" y2="117.0"/>
+    <line x1="95" y1="118.0" x2="85" y2="128.0"/>
+    <line x1="95" y1="129.0" x2="85" y2="139.0"/>
+    <line x1="95" y1="140.0" x2="85" y2="150.0"/>
+    <line x1="95" y1="151.0" x2="85" y2="161.0"/>
+    <line x1="95" y1="162.0" x2="85" y2="172.0"/>
+    <line x1="95" y1="173.0" x2="85" y2="183.0"/>
+    <line x1="95" y1="184.0" x2="85" y2="194.0"/>
+    <line x1="95" y1="195.0" x2="85" y2="205.0"/>
+    <line x1="95" y1="206.0" x2="85" y2="216.0"/>
+    <line x1="95" y1="217.0" x2="85" y2="227.0"/>
+    <line x1="95" y1="228.0" x2="85" y2="238.0"/>
+    <line x1="95" y1="239.0" x2="85" y2="249.0"/>
+    <line x1="95" y1="250.0" x2="85" y2="260.0"/>
+    <line x1="95" y1="261.0" x2="85" y2="271.0"/>
+    <line x1="95" y1="272.0" x2="85" y2="282.0"/>
+  </g>
+
+  <!-- 桿件 -->
+  <line class="g100_mb" x1="108.5" y1="71" x2="354.9" y2="71"/>
+  <line class="g100_mb" x1="108.5" y1="255.8" x2="354.9" y2="71"/>
+
+  <!-- A、D 鉸支承 -->
+  <path class="g100_ln" d="M108.5,71 L95,59 L95,83 Z"/>
+  <path class="g100_ln" d="M108.5,255.8 L95,243.8 L95,267.8 Z"/>
+
+  <!-- 繩索 -->
+  <line class="g100_ln" x1="216.3" y1="71" x2="216.3" y2="174.9"/>
+  <line class="g100_ln" x1="231.7" y1="55.6" x2="354.9" y2="55.6"/>
+  <line class="g100_ln" x1="370.3" y1="71" x2="370.3" y2="138.3"/>
+  <circle class="g100_nd" cx="216.3" cy="174.9" r="3.2"/>
+
+  <!-- 滑輪 B、C -->
+  <circle class="g100_nd" cx="231.7" cy="71" r="15.4"/>
+  <circle cx="231.7" cy="71" r="2.6" fill="#111"/>
+  <circle class="g100_nd" cx="354.9" cy="71" r="15.4"/>
+  <circle cx="354.9" cy="71" r="2.6" fill="#111"/>
+
+  <!-- 圓柱重物 -->
+  <rect class="g100_sld" x="350.6" y="138.3" width="39.4" height="80"/>
+
+  <!-- 節點標示 -->
+  <text class="g100_tx" x="113.8" y="92">A</text>
+  <text class="g100_tx" x="247.5" y="92">B</text>
+  <text class="g100_tx" x="380" y="66">C</text>
+  <text class="g100_tx" x="105" y="277">D</text>
+
+  <!-- 滑輪半徑標註 -->
+  <text class="g100_tx" x="225" y="113">100 mm</text>
+  <path class="g100_dim" d="M224,99 L220.8,84"/>
+  <text class="g100_tx" x="365" y="44.5">100 mm</text>
+  <path class="g100_dim" d="M367,49 L362.5,60"/>
+
+  <!-- 水平尺寸 0.8 m、0.8 m -->
+  <g class="g100_dim">
+    <line x1="108.5" y1="10" x2="108.5" y2="50"/>
+    <line x1="231.7" y1="10" x2="231.7" y2="50"/>
+    <line x1="354.9" y1="10" x2="354.9" y2="50"/>
+    <line x1="108.5" y1="20.4" x2="142" y2="20.4" marker-start="url(#g100_dm)"/>
+    <line x1="198" y1="20.4" x2="231.7" y2="20.4" marker-end="url(#g100_dm)"/>
+    <line x1="231.7" y1="20.4" x2="265" y2="20.4" marker-start="url(#g100_dm)"/>
+    <line x1="321" y1="20.4" x2="354.9" y2="20.4" marker-end="url(#g100_dm)"/>
+  </g>
+  <text class="g100_tx" x="170.1" y="27.5" text-anchor="middle">0.8 m</text>
+  <text class="g100_tx" x="293.3" y="27.5" text-anchor="middle">0.8 m</text>
+
+  <!-- 垂直尺寸 1.2 m -->
+  <g class="g100_dim">
+    <line x1="54.3" y1="71" x2="83.6" y2="71"/>
+    <line x1="54.3" y1="255.8" x2="83.6" y2="255.8"/>
+    <line x1="66.4" y1="71" x2="66.4" y2="168" marker-start="url(#g100_dm)"/>
+    <line x1="66.4" y1="205" x2="66.4" y2="255.8" marker-end="url(#g100_dm)"/>
+  </g>
+  <text class="g100_tx" x="60" y="192" text-anchor="end">1.2 m</text>
+</svg>

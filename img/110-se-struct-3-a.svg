@@ -1,0 +1,145 @@
+<svg width="1206" height="4048.16" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1206.00 4048.16" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="10.00" y="10.00" width="1186.00" height="869.95" viewBox="0 0 1107 812" overflow="visible">
+  <style>
+    .f1_g58_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f1_g58_sld{fill:#4a4a4a;stroke:none}
+    .f1_g58_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:34px}
+    .f1_g58_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:21px}
+    .f1_g58_cap{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:45px}
+    .f1_g58_mid{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:31px}
+  </style>
+
+  <!-- 左柱 -->
+  <line class="f1_g58_ln" x1="41.4"  y1="37.8" x2="41.4"  y2="709.2"/>
+  <line class="f1_g58_ln" x1="151.2" y1="37.8" x2="151.2" y2="709.2"/>
+  <path class="f1_g58_ln" d="M19.8,37.8 L86.4,37.8 L88.2,19.8 L104.4,55.8 L106.2,37.8 L174.6,37.8"/>
+  <path class="f1_g58_ln" d="M19.8,709.2 L86.4,709.2 L88.2,727.2 L104.4,691.2 L106.2,709.2 L174.6,709.2"/>
+
+  <!-- 右柱 -->
+  <line class="f1_g58_ln" x1="954"    y1="37.8" x2="954"    y2="709.2"/>
+  <line class="f1_g58_ln" x1="1063.8" y1="37.8" x2="1063.8" y2="709.2"/>
+  <path class="f1_g58_ln" d="M932.4,37.8 L999,37.8 L1000.8,19.8 L1017,55.8 L1018.8,37.8 L1085.4,37.8"/>
+  <path class="f1_g58_ln" d="M932.4,709.2 L999,709.2 L1000.8,727.2 L1017,691.2 L1018.8,709.2 L1085.4,709.2"/>
+
+  <!-- 上梁 -->
+  <line class="f1_g58_ln" x1="151.2" y1="104.4" x2="954" y2="104.4"/>
+  <line class="f1_g58_ln" x1="151.2" y1="111.6" x2="954" y2="111.6"/>
+  <line class="f1_g58_ln" x1="151.2" y1="180"   x2="954" y2="180"/>
+  <line class="f1_g58_ln" x1="151.2" y1="185.4" x2="954" y2="185.4"/>
+
+  <!-- 下梁 -->
+  <line class="f1_g58_ln" x1="151.2" y1="563.4" x2="954" y2="563.4"/>
+  <line class="f1_g58_ln" x1="151.2" y1="568.8" x2="954" y2="568.8"/>
+  <line class="f1_g58_ln" x1="151.2" y1="635.4" x2="954" y2="635.4"/>
+  <line class="f1_g58_ln" x1="151.2" y1="642.6" x2="954" y2="642.6"/>
+
+  <!-- 間柱（彎矩降伏型） -->
+  <line class="f1_g58_ln" x1="387"   y1="104.4" x2="387"   y2="635.4"/>
+  <line class="f1_g58_ln" x1="392.4" y1="104.4" x2="392.4" y2="635.4"/>
+  <line class="f1_g58_ln" x1="444.6" y1="104.4" x2="444.6" y2="635.4"/>
+  <line class="f1_g58_ln" x1="450"   y1="104.4" x2="450"   y2="635.4"/>
+
+  <!-- 切削段（彎矩降伏區）：實心粗黑段 -->
+  <rect class="f1_g58_sld" x="385.8" y="216"   width="7.8" height="50.4"/>
+  <rect class="f1_g58_sld" x="443.4" y="216"   width="7.8" height="50.4"/>
+  <rect class="f1_g58_sld" x="385.8" y="480.6" width="7.8" height="50.4"/>
+  <rect class="f1_g58_sld" x="443.4" y="480.6" width="7.8" height="50.4"/>
+
+  <!-- 標註 -->
+  <text class="f1_g58_sm" x="468"   y="232.2">切削段</text>
+  <text class="f1_g58_sm" x="459"   y="266.4">彎矩降伏區</text>
+  <text class="f1_g58_sm" x="471.6" y="500.4">切削段</text>
+  <text class="f1_g58_sm" x="464.4" y="534.6">彎矩降伏區</text>
+  <text class="f1_g58_mid" x="469.8" y="401.4">間柱（彎矩降伏型）</text>
+  <text class="f1_g58_tx" x="662.4" y="163.8">梁</text>
+  <text class="f1_g58_tx" x="664.2" y="617.4">梁</text>
+  <text class="f1_g58_tx" x="81"    y="446.4">柱</text>
+  <text class="f1_g58_tx" x="990"   y="448.2">柱</text>
+  <text class="f1_g58_cap" x="741.3" y="790.2" text-anchor="middle">彎矩降伏型間柱配置示意圖</text>
+</svg>
+<svg x="10.00" y="905.95" width="1186.00" height="2246.21" viewBox="0 0 528 1000" overflow="visible">
+  <style>
+    .f2_g59_ln{fill:none;stroke:#111;stroke-width:2.6}
+    .f2_g59_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:48px}
+    .f2_g59_cap{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:56px}
+  </style>
+
+  <path class="f2_g59_ln" d="M112,24
+    L112,88 C112,110 128,110 128,132
+    L128,172 C128,194 112,194 112,204
+    L112,680 C112,702 128,702 128,720
+    L128,752 C128,774 112,774 112,796
+    L112,864
+    L252,864
+    L252,796 C252,774 236,774 236,752
+    L236,720 C236,702 252,702 252,680
+    L252,204 C252,194 236,194 236,172
+    L236,132 C236,110 252,110 252,88
+    L252,24 Z"/>
+
+  <text class="f2_g59_sm" x="268" y="164">切削段</text>
+  <text class="f2_g59_sm" x="264" y="780">切削段</text>
+  <text class="f2_g59_cap" x="264" y="984" text-anchor="middle">間柱翼版切削示意圖</text>
+</svg>
+<svg x="10.00" y="3178.16" width="1186.00" height="860.00" viewBox="0 0 1186 860" overflow="visible">
+  <style>
+    .f3_g60_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f3_g60_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f3_g60_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:34px}
+    .f3_g60_co{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:36px}
+    .f3_g60_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:22px}
+    .f3_g60_cap{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:45px}
+  </style>
+
+  <!-- 左柱 -->
+  <line class="f3_g60_ln" x1="37.8" y1="27" x2="37.8" y2="756"/>
+  <line class="f3_g60_ln" x1="153"  y1="27" x2="153"  y2="756"/>
+  <path class="f3_g60_ln" d="M14.4,27 L85.5,27 L87.3,9 L103.5,45 L105.3,27 L176.4,27"/>
+  <path class="f3_g60_ln" d="M14.4,756 L85.5,756 L87.3,774 L103.5,738 L105.3,756 L176.4,756"/>
+
+  <!-- 右柱 -->
+  <line class="f3_g60_ln" x1="1033.2" y1="27" x2="1033.2" y2="756"/>
+  <line class="f3_g60_ln" x1="1148.4" y1="27" x2="1148.4" y2="756"/>
+  <path class="f3_g60_ln" d="M1009.8,27 L1080.9,27 L1082.7,9 L1098.9,45 L1100.7,27 L1171.8,27"/>
+  <path class="f3_g60_ln" d="M1009.8,756 L1080.9,756 L1082.7,774 L1098.9,738 L1100.7,756 L1171.8,756"/>
+
+  <!-- 上梁 -->
+  <line class="f3_g60_ln" x1="153" y1="99"    x2="1033.2" y2="99"/>
+  <line class="f3_g60_ln" x1="153" y1="106.2" x2="1033.2" y2="106.2"/>
+  <line class="f3_g60_ln" x1="153" y1="178.2" x2="1033.2" y2="178.2"/>
+  <line class="f3_g60_ln" x1="153" y1="185.4" x2="1033.2" y2="185.4"/>
+
+  <!-- 下梁 -->
+  <line class="f3_g60_ln" x1="153" y1="595.8" x2="1033.2" y2="595.8"/>
+  <line class="f3_g60_ln" x1="153" y1="603"   x2="1033.2" y2="603"/>
+  <line class="f3_g60_ln" x1="153" y1="675"   x2="1033.2" y2="675"/>
+  <line class="f3_g60_ln" x1="153" y1="682.2" x2="1033.2" y2="682.2"/>
+
+  <!-- 間柱（剪力降伏型） -->
+  <line class="f3_g60_ln" x1="410.4" y1="99" x2="410.4" y2="682.2"/>
+  <line class="f3_g60_ln" x1="415.8" y1="99" x2="415.8" y2="682.2"/>
+  <line class="f3_g60_ln" x1="473.4" y1="99" x2="473.4" y2="682.2"/>
+  <line class="f3_g60_ln" x1="478.8" y1="99" x2="478.8" y2="682.2"/>
+
+  <!-- 剪力降伏段（加勁板） -->
+  <line class="f3_g60_hv" x1="410.4" y1="324" x2="478.8" y2="324"/>
+  <line class="f3_g60_hv" x1="410.4" y1="459" x2="478.8" y2="459"/>
+  <line class="f3_g60_hv" x1="430.2" y1="324" x2="430.2" y2="459"/>
+  <line class="f3_g60_hv" x1="445.5" y1="324" x2="445.5" y2="459"/>
+  <line class="f3_g60_hv" x1="459.9" y1="324" x2="459.9" y2="459"/>
+
+  <!-- 標註 -->
+  <text class="f3_g60_sm" x="322.2" y="271.8">彈性段</text>
+  <text class="f3_g60_sm" x="271.8" y="361.8">剪力降伏段</text>
+  <text class="f3_g60_sm" x="189"   y="392.4">腹版可採低降伏鋼板</text>
+  <text class="f3_g60_sm" x="189"   y="424.8">增設加勁版避免挫屈</text>
+  <text class="f3_g60_sm" x="322.2" y="540">彈性段</text>
+  <text class="f3_g60_tx" x="502.2" y="421.2">間柱（剪力降伏型）</text>
+  <text class="f3_g60_tx" x="712.8" y="162">梁</text>
+  <text class="f3_g60_tx" x="716.4" y="655.2">梁</text>
+  <text class="f3_g60_co" x="81"    y="469.8">柱</text>
+  <text class="f3_g60_co" x="1069.2" y="468">柱</text>
+  <text class="f3_g60_cap" x="581.4" y="847.8" text-anchor="middle">剪力降伏型間柱配置示意圖</text>
+</svg>
+</svg>

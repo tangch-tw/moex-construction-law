@@ -1,0 +1,157 @@
+<svg width="1051" height="650" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1051 650" role="img"
+     aria-label="左圖為版柱接頭處版剪力支承載面積及臨界斷面平面圖：九支方柱依三乘三格線配置，相鄰柱間以一點鏈線表示版格中線；中央柱四周以斜線網表示雙向作用剪力之承載面積，左側直條以交叉網表示寬梁作用剪力之承載面積；中央柱尺寸為 c1 乘 c2，其外圍留白方框為雙向作用之臨界斷面，尺寸為 c1 加 d 乘 c2 加 d，柱面外距離 d 處為寬梁作用之臨界斷面。右圖為版柱接頭處穿孔剪力破壞示意圖（立剖面）：版上承受均布向下載重，版下中央為柱，自柱頂兩側以斜線表示穿孔剪力破壞面，柱底有向上之柱軸力。">
+  <style>
+    .g57_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .g57_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .g57_thin{fill:none;stroke:#111;stroke-width:1}
+    .g57_cl{fill:none;stroke:#111;stroke-width:1;stroke-dasharray:12 3.5 2 3.5}
+    .g57_sol{fill:#4a4a4a;stroke:#111;stroke-width:1.2}
+    .g57_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+    .g57_ts{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .g57_tc{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:23px;fill:#111}
+    .g57_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111;font-style:italic}
+    .g57_sub{font-size:13px}
+    .g57_halo{paint-order:stroke;stroke:#fff;stroke-width:4;stroke-linejoin:round}
+  </style>
+  <defs>
+    <marker id="g57_ar" viewBox="0 0 9 8" refX="8.5" refY="4" markerWidth="9" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L9,4 L0,8 z" fill="#111"/>
+    </marker>
+    <marker id="g57_arL" viewBox="0 0 11 9" refX="10.5" refY="4.5" markerWidth="11" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L11,4.5 L0,9 z" fill="#111"/>
+    </marker>
+    <pattern id="g57_hdiag" width="9" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0,9 L9,0 M-1,1 L1,-1 M8,10 L10,8" stroke="#111" stroke-width="1" fill="none"/>
+    </pattern>
+    <pattern id="g57_hcross" width="9" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0,9 L9,0 M-1,1 L1,-1 M8,10 L10,8 M0,0 L9,9 M-1,8 L1,10 M8,-1 L10,1" stroke="#111" stroke-width="1" fill="none"/>
+    </pattern>
+    <g id="g57_clsym">
+      <text class="g57_tx" x="0" y="7" text-anchor="middle" style="font-size:21px">C</text>
+      <path class="g57_thin" d="M0,-7 L0,12 M0,12 L9,12" stroke-width="1.6"/>
+    </g>
+  </defs>
+
+  <g transform="translate(-32,-34)">
+
+    <!-- ===== 左圖：平面圖 ===== -->
+    <!-- 版格中線（一點鏈線） -->
+    <line class="g57_cl" x1="259" y1="76" x2="259" y2="469"/>
+    <line class="g57_cl" x1="406" y1="76" x2="406" y2="469"/>
+    <line class="g57_cl" x1="132" y1="189.5" x2="539" y2="189.5"/>
+    <line class="g57_cl" x1="132" y1="336.5" x2="542" y2="336.5"/>
+    <use href="#g57_clsym" x="259" y="54"/>
+    <use href="#g57_clsym" x="406" y="54"/>
+    <use href="#g57_clsym" x="120.5" y="183"/>
+    <use href="#g57_clsym" x="120.5" y="330"/>
+
+    <!-- 承載面積網線 -->
+    <rect x="259" y="189.5" width="36.5" height="147" fill="url(#g57_hcross)"/>
+    <path d="M295.5,189.5 H406 V336.5 H295.5 Z M308,238.5 H357 V287.5 H308 Z" fill="url(#g57_hdiag)" fill-rule="evenodd"/>
+
+    <!-- 雙向作用之臨界斷面（留白方框） -->
+    <rect class="g57_ln" x="308" y="238.5" width="49" height="49" fill="none"/>
+
+    <!-- 九支柱 -->
+    <rect class="g57_sol" x="180" y="110" width="33" height="34"/>
+    <rect class="g57_sol" x="316" y="110" width="33" height="34"/>
+    <rect class="g57_sol" x="453" y="110" width="33" height="34"/>
+    <rect class="g57_sol" x="180" y="246" width="33" height="34"/>
+    <rect class="g57_sol" x="316" y="246.5" width="33" height="33.5"/>
+    <rect class="g57_sol" x="453" y="246" width="33" height="34"/>
+    <rect class="g57_sol" x="180" y="382" width="33" height="34"/>
+    <rect class="g57_sol" x="316" y="382" width="33" height="34"/>
+    <rect class="g57_sol" x="453" y="382" width="33" height="34"/>
+
+    <!-- 尺寸 c1+d（上） -->
+    <g class="g57_thin">
+      <line x1="307.5" y1="153" x2="307.5" y2="191"/>
+      <line x1="356.5" y1="153" x2="356.5" y2="191"/>
+      <line x1="309" y1="159.5" x2="356" y2="159.5" marker-start="url(#g57_ar)" marker-end="url(#g57_ar)"/>
+    </g>
+    <text class="g57_it" x="332" y="183" text-anchor="middle">c<tspan class="g57_sub" dy="4">1</tspan><tspan dy="-4">+d</tspan></text>
+
+    <!-- 尺寸 c2+d（左） -->
+    <g class="g57_thin">
+      <line x1="222" y1="238.5" x2="250" y2="238.5"/>
+      <line x1="222" y1="287.5" x2="250" y2="287.5"/>
+      <line x1="229" y1="240" x2="229" y2="286" marker-start="url(#g57_ar)" marker-end="url(#g57_ar)"/>
+    </g>
+    <text class="g57_it g57_halo" x="205" y="270">c<tspan class="g57_sub" dy="4">2</tspan><tspan dy="-4">+d</tspan></text>
+
+    <!-- 尺寸 c2（右） -->
+    <g class="g57_thin">
+      <line x1="420" y1="246" x2="444" y2="246"/>
+      <line x1="420" y1="280" x2="444" y2="280"/>
+      <line x1="435.5" y1="247.5" x2="435.5" y2="278.5" marker-start="url(#g57_ar)" marker-end="url(#g57_ar)"/>
+    </g>
+    <text class="g57_it" x="432" y="270" text-anchor="end">c<tspan class="g57_sub" dy="4">2</tspan></text>
+
+    <!-- 尺寸 d、c1（下） -->
+    <g class="g57_thin">
+      <line x1="295" y1="341" x2="295" y2="373"/>
+      <line x1="315" y1="338" x2="315" y2="373"/>
+      <line x1="348.5" y1="338" x2="348.5" y2="372"/>
+      <line x1="274" y1="366" x2="295" y2="366" marker-end="url(#g57_ar)"/>
+      <line x1="296" y1="366" x2="315" y2="366" marker-end="url(#g57_ar)"/>
+      <line x1="316" y1="366" x2="348.5" y2="366" marker-end="url(#g57_ar)"/>
+    </g>
+    <text class="g57_it" x="305" y="361" text-anchor="middle">d</text>
+    <text class="g57_it" x="332" y="361" text-anchor="middle">c<tspan class="g57_sub" dy="4">1</tspan></text>
+
+    <!-- 標註：雙向作用之臨界斷面 -->
+    <path class="g57_thin" d="M447,205 L412,205 L358,267"/>
+    <text class="g57_tx" x="451" y="214">雙向作用之臨界斷面</text>
+
+    <!-- 標註：寬梁作用之臨界斷面 -->
+    <text class="g57_tx" x="45" y="312">寬梁作用之臨界斷面</text>
+    <line class="g57_thin" x1="222" y1="305" x2="294" y2="305" marker-end="url(#g57_ar)"/>
+
+    <!-- 圖例 -->
+    <rect x="178" y="498" width="57" height="17" fill="url(#g57_hdiag)" stroke="#111" stroke-width="1.2"/>
+    <text class="g57_tx" x="249" y="514">雙向作用剪力之承載面積</text>
+    <rect x="178" y="545" width="57" height="17" fill="url(#g57_hcross)" stroke="#111" stroke-width="1.2"/>
+    <text class="g57_tx" x="249" y="561">寬梁作用剪力之承載面積</text>
+
+    <text class="g57_tc" x="66" y="620">版柱接頭處版剪力支承載面積及臨界斷面平面圖</text>
+    <text class="g57_tc" x="65" y="665">圖片來源：混凝土工程設計規範。</text>
+
+    <!-- ===== 右圖：立剖面 ===== -->
+    <!-- 版上載重 -->
+    <text class="g57_tx" x="872" y="195" text-anchor="middle">版上載重</text>
+    <g class="g57_thin">
+      <line x1="672" y1="198" x2="672" y2="240" marker-end="url(#g57_ar)"/>
+      <line x1="720.4" y1="198" x2="720.4" y2="240" marker-end="url(#g57_ar)"/>
+      <line x1="768.8" y1="198" x2="768.8" y2="240" marker-end="url(#g57_ar)"/>
+      <line x1="817.3" y1="198" x2="817.3" y2="240" marker-end="url(#g57_ar)"/>
+      <line x1="865.7" y1="198" x2="865.7" y2="240" marker-end="url(#g57_ar)"/>
+      <line x1="914.1" y1="198" x2="914.1" y2="240" marker-end="url(#g57_ar)"/>
+      <line x1="962.5" y1="198" x2="962.5" y2="240" marker-end="url(#g57_ar)"/>
+      <line x1="1010.9" y1="198" x2="1010.9" y2="240" marker-end="url(#g57_ar)"/>
+      <line x1="1059" y1="198" x2="1059" y2="240" marker-end="url(#g57_ar)"/>
+    </g>
+
+    <!-- 版 -->
+    <line class="g57_ln" x1="672" y1="240" x2="1059" y2="240"/>
+    <line class="g57_ln" x1="672" y1="287" x2="1059" y2="287"/>
+    <!-- 折斷符號 -->
+    <path class="g57_ln" d="M672,238 V256 L683,259 L663,268 L672,271 V302"/>
+    <path class="g57_ln" d="M1059,238 V256 L1069,259 L1049,268 L1059,271 V302"/>
+
+    <!-- 穿孔剪力破壞面 -->
+    <line class="g57_hv" x1="765" y1="240" x2="825" y2="287"/>
+    <line class="g57_hv" x1="967" y1="240" x2="906" y2="287"/>
+    <text class="g57_ts" x="817" y="271">穿孔剪力破壞</text>
+    <text class="g57_tx" x="1018" y="271" style="font-size:21px">版</text>
+
+    <!-- 柱 -->
+    <rect class="g57_ln" x="831" y="287" width="68" height="193" fill="none"/>
+    <text class="g57_tx" x="864" y="396" text-anchor="middle">柱</text>
+
+    <!-- 柱軸力 -->
+    <line class="g57_thin" x1="864.5" y1="552" x2="864.5" y2="483" marker-end="url(#g57_ar)"/>
+    <text class="g57_tx" x="873" y="552">柱軸力</text>
+
+    <text class="g57_tc" x="634" y="619">版柱接頭處穿孔剪力破壞示意圖（立剖面）</text>
+  </g>
+</svg>

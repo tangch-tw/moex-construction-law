@@ -1,0 +1,81 @@
+<svg width="552" height="408" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552 408" role="img"
+     aria-label="平面桁架示意圖。上弦節點為 a（左）與 b（右），下弦節點為 c（左）與 d（右）；a 與 b 相距 6 公尺，c 位於 a 右方 3 公尺處，d 位於 a 右方 9 公尺處，上下弦垂直距離 4 公尺。桿件為 a-b、a-c、c-b、b-d、c-d 共五根。a 點為鉸支承，接於左側垂直壁面；d 點為滾支承，置於水平面上。24 kN 集中載重於 b 點向下作用。下方標註水平距離 3 公尺、3 公尺、3 公尺，右側標註高度 4 公尺。">
+  <style>
+    .g92_mb{fill:none;stroke:#111;stroke-width:2.6}
+    .g92_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .g92_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .g92_nd{fill:#fff;stroke:#111;stroke-width:2.6}
+    .g92_dim{fill:none;stroke:#111;stroke-width:1}
+    .g92_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:26px;fill:#111}
+  </style>
+  <defs>
+    <marker id="g92_ld" viewBox="0 0 16 15" refX="15" refY="7.5" markerWidth="16" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L16,7.5 L0,15 z" fill="#111"/>
+    </marker>
+    <marker id="g92_dm" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <g transform="translate(-31,5)">
+
+    <!-- 桁架桿件 -->
+    <line class="g92_mb" x1="87.5" y1="117" x2="315.5" y2="117"/>
+    <line class="g92_mb" x1="201.5" y1="268" x2="429.5" y2="268"/>
+    <line class="g92_mb" x1="87.5" y1="117" x2="201.5" y2="268"/>
+    <line class="g92_mb" x1="201.5" y1="268" x2="315.5" y2="117"/>
+    <line class="g92_mb" x1="315.5" y1="117" x2="429.5" y2="268"/>
+
+    <!-- a 鉸支承（接於垂直壁面） -->
+    <path class="g92_ln" d="M87.5,117 L66,102 L66,134 Z" stroke-width="2.6"/>
+    <line class="g92_hv" x1="64" y1="60" x2="64" y2="172"/>
+    <g class="g92_dim">
+      <line x1="63" y1="76" x2="39" y2="100"/>
+      <line x1="63" y1="100" x2="39" y2="124"/>
+      <line x1="63" y1="124" x2="39" y2="148"/>
+      <line x1="63" y1="148" x2="39" y2="172"/>
+    </g>
+
+    <!-- d 滾支承 -->
+    <circle class="g92_nd" cx="429.5" cy="280.5" r="12"/>
+    <line class="g92_hv" x1="400" y1="294.5" x2="478" y2="294.5"/>
+    <g class="g92_dim">
+      <line x1="413" y1="296" x2="400" y2="309"/>
+      <line x1="429.5" y1="296" x2="416.5" y2="309"/>
+      <line x1="446" y1="296" x2="433" y2="309"/>
+      <line x1="462.5" y1="296" x2="449.5" y2="309"/>
+      <line x1="478" y1="296" x2="465" y2="309"/>
+    </g>
+
+    <!-- 24 kN 集中載重 -->
+    <line class="g92_ln" x1="315.5" y1="5" x2="315.5" y2="117" marker-end="url(#g92_ld)"/>
+    <text class="g92_tx" x="304" y="31" text-anchor="end">24 kN</text>
+
+    <!-- 節點標示 -->
+    <text class="g92_tx" x="103" y="104" text-anchor="middle">a</text>
+    <text class="g92_tx" x="348" y="122" text-anchor="middle">b</text>
+    <text class="g92_tx" x="192" y="298" text-anchor="middle">c</text>
+    <text class="g92_tx" x="449" y="258" text-anchor="middle">d</text>
+
+    <!-- 垂直尺寸 4 m -->
+    <g class="g92_dim">
+      <line x1="499" y1="117" x2="521" y2="117"/>
+      <line x1="499" y1="268" x2="521" y2="268"/>
+      <line x1="510" y1="119" x2="510" y2="266" marker-start="url(#g92_dm)" marker-end="url(#g92_dm)"/>
+    </g>
+    <text class="g92_tx" x="526" y="202">4 m</text>
+
+    <!-- 水平尺寸 3 m × 3 -->
+    <g class="g92_dim">
+      <line x1="87.5" y1="370" x2="87.5" y2="392"/>
+      <line x1="201.5" y1="370" x2="201.5" y2="392"/>
+      <line x1="315.5" y1="370" x2="315.5" y2="392"/>
+      <line x1="429.5" y1="370" x2="429.5" y2="392"/>
+      <line x1="89" y1="380" x2="200" y2="380" marker-start="url(#g92_dm)" marker-end="url(#g92_dm)"/>
+      <line x1="203" y1="380" x2="314" y2="380" marker-start="url(#g92_dm)" marker-end="url(#g92_dm)"/>
+      <line x1="317" y1="380" x2="428" y2="380" marker-start="url(#g92_dm)" marker-end="url(#g92_dm)"/>
+    </g>
+    <text class="g92_tx" x="144.5" y="367" text-anchor="middle">3 m</text>
+    <text class="g92_tx" x="258.5" y="367" text-anchor="middle">3 m</text>
+    <text class="g92_tx" x="372.5" y="367" text-anchor="middle">3 m</text>
+  </g>
+</svg>

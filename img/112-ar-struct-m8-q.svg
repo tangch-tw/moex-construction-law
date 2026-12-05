@@ -1,0 +1,63 @@
+<svg width="330" height="240" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 240" role="img"
+     aria-label="上部短柱 2AE、中間剛體、底部兩支長柱 AE 之結構示意圖，上部高 0.6L，下部高 L，頂端受外力 P">
+  <style>
+    .g88_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .g88_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .g88_dim{fill:none;stroke:#111;stroke-width:1}
+    .g88_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .g88_rig{fill:#4a4a4a;stroke:#111;stroke-width:1.6}
+  </style>
+  <defs>
+    <marker id="g88_ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+    <marker id="g88_dm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- 外力 P -->
+  <line x1="163" y1="6" x2="163" y2="40" stroke="#111" stroke-width="6" marker-end="url(#g88_ar)"/>
+
+  <!-- 上部短柱 2AE -->
+  <rect class="g88_ln" x="140" y="55.3" width="46.7" height="52"/>
+  <text class="g88_tx" x="95" y="88" text-anchor="end">2 AE</text>
+
+  <!-- 中間剛體 -->
+  <rect class="g88_rig" x="97.7" y="107.3" width="133" height="24.7"/>
+
+  <!-- 底部兩支長柱 AE -->
+  <rect class="g88_ln" x="98.3" y="132" width="30" height="86.7"/>
+  <rect class="g88_ln" x="200" y="132" width="30" height="86.7"/>
+  <text class="g88_tx" x="92" y="180" text-anchor="end">AE</text>
+  <text class="g88_tx" x="164" y="182" text-anchor="middle">AE</text>
+
+  <!-- 地面與剖面線 -->
+  <line class="g88_hv" x1="81" y1="218.7" x2="252" y2="218.7"/>
+  <g class="g88_dim">
+    <line x1="84" y1="234" x2="97" y2="219"/>
+    <line x1="106" y1="234" x2="119" y2="219"/>
+    <line x1="128" y1="234" x2="141" y2="219"/>
+    <line x1="150" y1="234" x2="163" y2="219"/>
+    <line x1="172" y1="234" x2="185" y2="219"/>
+    <line x1="194" y1="234" x2="207" y2="219"/>
+    <line x1="216" y1="234" x2="229" y2="219"/>
+    <line x1="238" y1="234" x2="251" y2="219"/>
+  </g>
+
+  <!-- 尺寸線 0.6L -->
+  <g class="g88_dim">
+    <line x1="262" y1="55.3" x2="283" y2="55.3"/>
+    <line x1="262" y1="107.3" x2="283" y2="107.3"/>
+    <line x1="272.7" y1="55.3" x2="272.7" y2="107.3" marker-start="url(#g88_dm)" marker-end="url(#g88_dm)"/>
+  </g>
+  <text class="g88_tx" x="290" y="87">0.6 L</text>
+
+  <!-- 尺寸線 L -->
+  <g class="g88_dim">
+    <line x1="262" y1="132" x2="283" y2="132"/>
+    <line x1="262" y1="218.7" x2="283" y2="218.7"/>
+    <line x1="272.7" y1="132" x2="272.7" y2="218.7" marker-start="url(#g88_dm)" marker-end="url(#g88_dm)"/>
+  </g>
+  <text class="g88_tx" x="290" y="181">L</text>
+</svg>

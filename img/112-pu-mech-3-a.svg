@@ -1,0 +1,98 @@
+<svg width="394" height="356" xmlns="http://www.w3.org/2000/svg" viewBox="-2 -3 394 356" role="img"
+     aria-label="剛體桿件 AB 之自由體圖：A 端為地面鉸支承，反力 N_A 向上；B 端以銷接套環套在鉛直導桿上，水平反力 N_B 向左；桿件與水平夾 40 度，水平投影標示 3 cos 40 度、鉛直投影標示 3 sin 40 度，交點標為 O。自重 w 等於 8 kN 於桿件中點向下作用，其水平距離標示為 3 cos 40 度除以 2。電纜張力 T_AC 自 A 端沿與水平夾 10 度方向向右上作用，與桿件夾角 30 度。">
+  <style>
+    .g96_mb{fill:none;stroke:#111;stroke-width:2.6}
+    .g96_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .g96_dim{fill:none;stroke:#111;stroke-width:1}
+    .g96_nd{fill:#fff;stroke:#111;stroke-width:1.6}
+    .g96_sld{fill:#4a4a4a;stroke:#111;stroke-width:1.2}
+    .g96_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111}
+    .g96_sub{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:13px;fill:#111}
+  </style>
+  <defs>
+    <marker id="g96_am" viewBox="0 0 10 8" refX="10" refY="4" markerWidth="8" markerHeight="6.4"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,4 L0,8 z" fill="#111"/>
+    </marker>
+    <marker id="g96_fa" viewBox="0 0 10 8" refX="10" refY="4" markerWidth="14" markerHeight="11.2"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#111"/>
+    </marker>
+    <clipPath id="g96_ch"><rect x="-18" y="21" width="36" height="7"/></clipPath>
+  </defs>
+
+  <!-- 鉛直導桿（上下以折斷線表示延伸） -->
+  <g class="g96_ln">
+    <line x1="269.5" y1="8" x2="269.5" y2="26"/>
+    <line x1="284.5" y1="8" x2="284.5" y2="26"/>
+    <line x1="264" y1="8" x2="290" y2="8"/>
+    <path d="M269.5,16 L273,9 L277,17 L281,9 L284.5,16"/>
+    <line x1="269.5" y1="63" x2="269.5" y2="79.3"/>
+    <line x1="284.5" y1="63" x2="284.5" y2="79.3"/>
+    <line x1="264" y1="79.3" x2="290" y2="79.3"/>
+    <path d="M269.5,71 L273,78 L277,70 L281,78 L284.5,71"/>
+  </g>
+
+  <!-- O 點與輔助虛線 -->
+  <line class="g96_dim" x1="41.8" y1="44.5" x2="277" y2="44.5" stroke-dasharray="8 6"/>
+  <line class="g96_dim" x1="35.8" y1="51" x2="35.8" y2="240" stroke-dasharray="8 6"/>
+  <circle cx="35.8" cy="44.5" r="4.2" fill="#111"/>
+  <text class="g96_tx" x="26" y="52" text-anchor="end">O</text>
+  <text class="g96_tx" x="112.5" y="38.5">3 cos 40°</text>
+  <text class="g96_tx" transform="translate(31.3,173.5) rotate(-90)">3 sin 40°</text>
+
+  <!-- 剛體桿件 AB -->
+  <line class="g96_mb" x1="35.8" y1="247.3" x2="277" y2="44.5"/>
+
+  <!-- B 端套環與銷接 -->
+  <rect class="g96_ln" x="267" y="26" width="20" height="37"/>
+  <circle class="g96_nd" cx="277" cy="44.5" r="4.5"/>
+  <line class="g96_ln" x1="338.3" y1="44.5" x2="295.3" y2="44.5" marker-end="url(#g96_fa)"/>
+  <text class="g96_tx" x="343.3" y="51">N</text>
+  <text class="g96_sub" x="358" y="57">B</text>
+  <text class="g96_tx" x="291.7" y="71">B</text>
+
+  <!-- A 鉸支承與反力 -->
+  <g transform="translate(35.8,247.3)">
+    <path class="g96_ln" d="M0,0 L-12,16 L12,16 Z"/>
+    <rect class="g96_sld" x="-18" y="16" width="36" height="5"/>
+    <g class="g96_dim" clip-path="url(#g96_ch)">
+      <line x1="-25" y1="28" x2="-18" y2="21"/><line x1="-20" y1="28" x2="-13" y2="21"/>
+      <line x1="-15" y1="28" x2="-8" y2="21"/><line x1="-10" y1="28" x2="-3" y2="21"/>
+      <line x1="-5" y1="28" x2="2" y2="21"/><line x1="0" y1="28" x2="7" y2="21"/>
+      <line x1="5" y1="28" x2="12" y2="21"/><line x1="10" y1="28" x2="17" y2="21"/>
+      <line x1="15" y1="28" x2="22" y2="21"/>
+    </g>
+  </g>
+  <line class="g96_ln" x1="35.8" y1="312" x2="35.8" y2="279" marker-end="url(#g96_fa)"/>
+  <text class="g96_tx" x="26" y="334" text-anchor="end">N</text>
+  <text class="g96_sub" x="28" y="340">A</text>
+  <text class="g96_tx" x="21.7" y="244" text-anchor="end">A</text>
+
+  <!-- 自重 w = 8 kN -->
+  <line class="g96_ln" x1="156.4" y1="89.3" x2="156.4" y2="143" marker-end="url(#g96_fa)"/>
+  <text class="g96_tx" x="149.2" y="80">w = 8 kN</text>
+
+  <!-- 3cos40°/2 尺寸 -->
+  <text class="g96_tx" x="54.2" y="79">3 cos 40°</text>
+  <line class="g96_dim" x1="53.3" y1="85.3" x2="142.5" y2="85.3"/>
+  <text class="g96_tx" x="97.9" y="110" text-anchor="middle">2</text>
+  <line class="g96_dim" x1="37" y1="113" x2="155.2" y2="113"
+        marker-start="url(#g96_am)" marker-end="url(#g96_am)"/>
+
+  <!-- 電纜張力 T_AC -->
+  <line class="g96_ln" x1="35.8" y1="247.3" x2="255.8" y2="208.5" marker-end="url(#g96_fa)"/>
+  <text class="g96_tx" x="262" y="212">T</text>
+  <text class="g96_sub" x="275" y="219">AC</text>
+
+  <!-- 30 度角 -->
+  <path class="g96_dim" d="M108.2,186.5 A94.5,94.5 0 0 1 128.9,230.9"
+        marker-start="url(#g96_am)" marker-end="url(#g96_am)"/>
+  <text class="g96_tx" x="131.7" y="214">30°</text>
+
+  <!-- 10 度角 -->
+  <line class="g96_dim" x1="144.2" y1="247.3" x2="212.5" y2="247.3"/>
+  <path class="g96_dim" d="M181.6,221.6 A148,148 0 0 1 183.8,247.3"
+        marker-start="url(#g96_am)" marker-end="url(#g96_am)"/>
+  <text class="g96_tx" x="190.8" y="245.2">10°</text>
+</svg>

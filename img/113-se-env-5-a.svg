@@ -1,0 +1,37 @@
+<svg width="335" height="191" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 335 191" role="img"
+     aria-label="有效日照示意圖：一棟帶煙囪之雙斜屋頂建築物，山牆面開設四格方窗，窗戶以引線標註「不足1hr日照」；建築物左側標示 16-17pm，右側標示 7-8am。">
+  <style>
+    .g146_sol{fill:#4a4a4a;stroke:none}
+    .g146_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .g146_ld{fill:none;stroke:#111;stroke-width:2.6;stroke-linecap:round}
+    .g146_wh{fill:#fff;stroke:none}
+    .g146_bd{fill:#fff;stroke:#111;stroke-width:1.6}
+    .g146_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:22px;fill:#111}
+    .g146_tb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:24px;fill:#111}
+  </style>
+
+  <!-- 煙囪（部分為屋頂所遮） -->
+  <rect class="g146_sol" x="100" y="14" width="28" height="56"/>
+
+  <!-- 屋頂（含兩側出簷） -->
+  <path class="g146_sol" d="M167.5,17 L271,94 L271,101 Q271,107 265,107 L258,107 L240,94
+                       L95,94 L77,107 L70,107 Q64,107 64,101 L64,94 Z"/>
+
+  <!-- 建築物量體 -->
+  <rect class="g146_bd" x="105" y="94" width="124" height="87" rx="8"/>
+
+  <!-- 山牆窗戶 -->
+  <rect class="g146_wh" x="135.5" y="41" width="62" height="42"/>
+  <rect class="g146_ln" x="136.5" y="42" width="59" height="38" rx="3"/>
+  <line class="g146_ln" x1="166" y1="42" x2="166" y2="80"/>
+  <line class="g146_ln" x1="136.5" y1="59" x2="195.5" y2="59"/>
+
+  <!-- 引線 -->
+  <path class="g146_ld" d="M184,56 C192,47 212,42 239,37"/>
+
+  <!-- 標註文字 -->
+  <text class="g146_tx" x="210" y="29">不足1hr日照</text>
+  <text class="g146_tb" x="167.5" y="140" text-anchor="middle">建築物</text>
+  <text class="g146_tx" x="8" y="138">16-17pm</text>
+  <text class="g146_tx" x="245" y="138">7-8am</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg width="320" height="325" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 325" role="img"
+     aria-label="某五層樓 RC 建物結構平面：柱 A、B 在上排，柱 C、D 在中排，柱 E、F 在下排。梁 AB、AC、CE、CD、EF、DF 連結各柱。因東側基地界線歪斜，柱 B 下方之梁 BG 向下搭於梁 CD 上的 G 點，G 位於 D 之西側；虛線表示直接連結柱 B 與柱 D 之梁 BD。圖左側標示指北針 N，右側標示基地界線。">
+  <style>
+    .g76_bm{fill:none;stroke:#111;stroke-width:2.6;stroke-linecap:square}
+    .g76_col{fill:#fff;stroke:#111;stroke-width:1.6}
+    .g76_dsh{fill:none;stroke:#111;stroke-width:2.6;stroke-dasharray:7 5}
+    .g76_bnd{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:2 5}
+    .g76_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .g76_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+    .g76_cj{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:16px;fill:#111}
+  </style>
+
+  <!-- 基地界線 -->
+  <line class="g76_bnd" x1="202" y1="8" x2="277" y2="315"/>
+  <text class="g76_cj" x="278" y="287">基地</text>
+  <text class="g76_cj" x="278" y="307">界線</text>
+
+  <!-- 梁 -->
+  <line class="g76_bm" x1="68.5" y1="42" x2="199.5" y2="42"/>
+  <line class="g76_bm" x1="68.5" y1="42" x2="68.5" y2="300.5"/>
+  <line class="g76_bm" x1="68.5" y1="169" x2="230.5" y2="169"/>
+  <line class="g76_bm" x1="68.5" y1="300.5" x2="230.5" y2="300.5"/>
+  <line class="g76_bm" x1="230.5" y1="169" x2="230.5" y2="300.5"/>
+  <line class="g76_bm" x1="199.5" y1="42" x2="199.5" y2="169"/>
+
+  <!-- 虛線表示之梁 BD -->
+  <line class="g76_dsh" x1="199.5" y1="42" x2="230.5" y2="169"/>
+
+  <!-- 柱 -->
+  <rect class="g76_col" x="61.5" y="35" width="14" height="14"/>
+  <rect class="g76_col" x="192.5" y="35" width="14" height="14"/>
+  <rect class="g76_col" x="61.5" y="162" width="14" height="14"/>
+  <rect class="g76_col" x="223.5" y="162" width="14" height="14"/>
+  <rect class="g76_col" x="61.5" y="293.5" width="14" height="14"/>
+  <rect class="g76_col" x="223.5" y="293.5" width="14" height="14"/>
+
+  <!-- 柱位與節點標示 -->
+  <text class="g76_tx" x="53" y="36" text-anchor="middle">A</text>
+  <text class="g76_tx" x="191" y="26" text-anchor="middle">B</text>
+  <text class="g76_tx" x="52" y="175" text-anchor="middle">C</text>
+  <text class="g76_tx" x="249" y="174" text-anchor="middle">D</text>
+  <text class="g76_tx" x="51" y="305" text-anchor="middle">E</text>
+  <text class="g76_tx" x="245" y="304" text-anchor="middle">F</text>
+  <text class="g76_tx" x="195" y="192" text-anchor="middle">G</text>
+
+  <!-- 指北針 -->
+  <text class="g76_tx" x="18" y="75" text-anchor="middle">N</text>
+  <line class="g76_ln" x1="17" y1="81" x2="17" y2="124"/>
+  <path class="g76_ln" d="M17,81 L9,105 L17,105"/>
+</svg>

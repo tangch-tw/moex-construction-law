@@ -1,0 +1,99 @@
+<svg width="350" height="340" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 340" role="img"
+     aria-label="五繩索吊掛系統示意圖：A 錨定於左牆，AB 為水平繩索至節點 B；B 另接 BC 繩索以與水平夾 30 度斜向右上錨定於右牆之 C 點，並接 BE 繩索以 4 比 3 之斜率向右下至節點 E；E 另接 ED 繩索以與水平夾 30 度斜向右上錨定於右牆之 D 點，並以鉛直繩索吊掛重量為 W 之方形物體。">
+  <style>
+    .g95_mb{fill:none;stroke:#111;stroke-width:2.6}
+    .g95_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .g95_dim{fill:none;stroke:#111;stroke-width:1}
+    .g95_nd{fill:#fff;stroke:#111;stroke-width:1.6}
+    .g95_sld{fill:#4a4a4a;stroke:#111;stroke-width:1.2}
+    .g95_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111}
+  </style>
+  <defs>
+    <marker id="g95_am" viewBox="0 0 10 8" refX="10" refY="4" markerWidth="8" markerHeight="6.4"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,4 L0,8 z" fill="#111"/>
+    </marker>
+    <clipPath id="g95_ch"><rect x="-18" y="21" width="36" height="7"/></clipPath>
+  </defs>
+
+  <!-- 繩索 -->
+  <line class="g95_mb" x1="45.3" y1="148.7" x2="99.6" y2="148.7"/>
+  <line class="g95_mb" x1="99.6" y1="148.7" x2="301.7" y2="32"/>
+  <line class="g95_mb" x1="99.6" y1="148.7" x2="175.5" y2="249.9"/>
+  <line class="g95_mb" x1="175.5" y1="249.9" x2="300" y2="178"/>
+  <line class="g95_mb" x1="175.5" y1="249.9" x2="175.5" y2="295"/>
+
+  <!-- 吊掛重物 W -->
+  <rect class="g95_sld" x="158.5" y="295" width="34" height="31"/>
+  <text class="g95_tx" x="201" y="319">W</text>
+
+  <!-- A 錨定（左牆） -->
+  <g transform="translate(45.3,148.7) rotate(90)">
+    <path class="g95_ln" d="M0,0 L-12,16 L12,16 Z"/>
+    <rect class="g95_sld" x="-18" y="16" width="36" height="5"/>
+    <g class="g95_dim" clip-path="url(#g95_ch)">
+      <line x1="-25" y1="28" x2="-18" y2="21"/><line x1="-20" y1="28" x2="-13" y2="21"/>
+      <line x1="-15" y1="28" x2="-8" y2="21"/><line x1="-10" y1="28" x2="-3" y2="21"/>
+      <line x1="-5" y1="28" x2="2" y2="21"/><line x1="0" y1="28" x2="7" y2="21"/>
+      <line x1="5" y1="28" x2="12" y2="21"/><line x1="10" y1="28" x2="17" y2="21"/>
+      <line x1="15" y1="28" x2="22" y2="21"/>
+    </g>
+  </g>
+
+  <!-- C 錨定（右牆） -->
+  <g transform="translate(301.7,32) rotate(-90)">
+    <path class="g95_ln" d="M0,0 L-12,16 L12,16 Z"/>
+    <rect class="g95_sld" x="-18" y="16" width="36" height="5"/>
+    <g class="g95_dim" clip-path="url(#g95_ch)">
+      <line x1="-25" y1="28" x2="-18" y2="21"/><line x1="-20" y1="28" x2="-13" y2="21"/>
+      <line x1="-15" y1="28" x2="-8" y2="21"/><line x1="-10" y1="28" x2="-3" y2="21"/>
+      <line x1="-5" y1="28" x2="2" y2="21"/><line x1="0" y1="28" x2="7" y2="21"/>
+      <line x1="5" y1="28" x2="12" y2="21"/><line x1="10" y1="28" x2="17" y2="21"/>
+      <line x1="15" y1="28" x2="22" y2="21"/>
+    </g>
+  </g>
+
+  <!-- D 錨定（右牆） -->
+  <g transform="translate(300,178) rotate(-90)">
+    <path class="g95_ln" d="M0,0 L-12,16 L12,16 Z"/>
+    <rect class="g95_sld" x="-18" y="16" width="36" height="5"/>
+    <g class="g95_dim" clip-path="url(#g95_ch)">
+      <line x1="-25" y1="28" x2="-18" y2="21"/><line x1="-20" y1="28" x2="-13" y2="21"/>
+      <line x1="-15" y1="28" x2="-8" y2="21"/><line x1="-10" y1="28" x2="-3" y2="21"/>
+      <line x1="-5" y1="28" x2="2" y2="21"/><line x1="0" y1="28" x2="7" y2="21"/>
+      <line x1="5" y1="28" x2="12" y2="21"/><line x1="10" y1="28" x2="17" y2="21"/>
+      <line x1="15" y1="28" x2="22" y2="21"/>
+    </g>
+  </g>
+
+  <!-- 節點 B、E -->
+  <circle class="g95_nd" cx="99.6" cy="148.7" r="6"/>
+  <circle class="g95_nd" cx="175.5" cy="249.9" r="6"/>
+
+  <!-- B 處 30 度 -->
+  <line class="g95_dim" x1="112" y1="148.7" x2="180" y2="148.7"/>
+  <path class="g95_dim" d="M146.4,121.7 A54,54 0 0 1 153.6,148.7"
+        marker-start="url(#g95_am)" marker-end="url(#g95_am)"/>
+  <text class="g95_tx" x="160" y="143">30°</text>
+
+  <!-- E 處 30 度 -->
+  <line class="g95_dim" x1="188" y1="249.9" x2="259" y2="249.9"/>
+  <path class="g95_dim" d="M222.3,222.9 A54,54 0 0 1 229.5,249.9"
+        marker-start="url(#g95_am)" marker-end="url(#g95_am)"/>
+  <text class="g95_tx" x="232" y="244">30°</text>
+
+  <!-- BE 斜率 4:3 -->
+  <g class="g95_dim">
+    <line x1="114.6" y1="168.7" x2="114.6" y2="208.7"/>
+    <line x1="114.6" y1="208.7" x2="144.6" y2="208.7"/>
+  </g>
+  <text class="g95_tx" x="109" y="195" text-anchor="end">4</text>
+  <text class="g95_tx" x="129.6" y="229" text-anchor="middle">3</text>
+
+  <!-- 節點標示 -->
+  <text class="g95_tx" x="46" y="132" text-anchor="middle">A</text>
+  <text class="g95_tx" x="97" y="131" text-anchor="middle">B</text>
+  <text class="g95_tx" x="301.7" y="69" text-anchor="middle">C</text>
+  <text class="g95_tx" x="301" y="208" text-anchor="middle">D</text>
+  <text class="g95_tx" x="180" y="236" text-anchor="middle">E</text>
+</svg>
