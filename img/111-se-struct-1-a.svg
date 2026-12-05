@@ -1,0 +1,112 @@
+<svg width="1000" height="595" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 595" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="140" y="15" width="720" height="297.6" viewBox="0 0 520 215" overflow="visible">
+  <style>
+    .f1_s1s_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f1_s1s_hv{fill:none;stroke:#111;stroke-width:2.8}
+    .f1_s1s_dim{fill:none;stroke:#111;stroke-width:1}
+    .f1_s1s_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .f1_s1s_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f1_s1s_ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+    <marker id="f1_s1s_am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 尺寸線 4m + 4m -->
+  <g class="f1_s1s_dim">
+    <line x1="40" y1="22" x2="440" y2="22"/>
+    <line x1="40" y1="16" x2="40" y2="30"/>
+    <line x1="240" y1="16" x2="240" y2="30"/>
+    <line x1="440" y1="16" x2="440" y2="30"/>
+  </g>
+  <text class="f1_s1s_tx" x="140" y="14" text-anchor="middle">4m</text>
+  <text class="f1_s1s_tx" x="340" y="14" text-anchor="middle">4m</text>
+
+  <!-- 均布載重 10kN/m（A 至 B） -->
+  <text class="f1_s1s_tx" x="140" y="54" text-anchor="middle">10kN/m</text>
+  <line class="f1_s1s_dim" x1="40" y1="62" x2="240" y2="62"/>
+  <g class="f1_s1s_dim" marker-end="url(#f1_s1s_am)">
+    <line x1="40" y1="62" x2="40" y2="104"/>
+    <line x1="65" y1="62" x2="65" y2="104"/>
+    <line x1="90" y1="62" x2="90" y2="104"/>
+    <line x1="115" y1="62" x2="115" y2="104"/>
+    <line x1="140" y1="62" x2="140" y2="104"/>
+    <line x1="165" y1="62" x2="165" y2="104"/>
+    <line x1="190" y1="62" x2="190" y2="104"/>
+    <line x1="215" y1="62" x2="215" y2="104"/>
+    <line x1="240" y1="62" x2="240" y2="104"/>
+  </g>
+
+  <!-- 梁 A-B-C -->
+  <line class="f1_s1s_hv" x1="40" y1="110" x2="440" y2="110"/>
+  <text class="f1_s1s_tx" x="36" y="138" text-anchor="middle">A</text>
+  <text class="f1_s1s_tx" x="236" y="138" text-anchor="middle">B</text>
+
+  <!-- C 鉸支承（靠牆） -->
+  <path d="M440,110 L454,98 L454,122 Z" fill="none" stroke="#111" stroke-width="1.6"/>
+  <line class="f1_s1s_hv" x1="454" y1="90" x2="454" y2="130"/>
+  <g class="f1_s1s_dim">
+    <line x1="454" y1="97" x2="470" y2="90"/>
+    <line x1="454" y1="107" x2="470" y2="100"/>
+    <line x1="454" y1="117" x2="470" y2="110"/>
+    <line x1="454" y1="127" x2="470" y2="120"/>
+  </g>
+  <text class="f1_s1s_tx" x="478" y="130">C</text>
+
+  <!-- 斜撐桿力 S_BD -->
+  <line class="f1_s1s_ln" x1="330" y1="178" x2="246" y2="115" marker-end="url(#f1_s1s_ar)"/>
+  <text class="f1_s1s_it" x="326" y="202">S<tspan font-size="12" dy="5">BD</tspan></text>
+</svg>
+<svg x="10" y="330" width="980" height="247" viewBox="0 0 1000 252" overflow="visible">
+  <style>
+    .f2_s1d_ln{fill:none;stroke:#111;stroke-width:1.5;stroke-linecap:square}
+    .f2_s1d_hv{fill:none;stroke:#111;stroke-width:2.8}
+    .f2_s1d_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+    .f2_s1d_cap{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+  </style>
+
+  <!-- 軸力圖 -->
+  <line class="f2_s1d_hv" x1="20" y1="110" x2="270" y2="110"/>
+  <rect class="f2_s1d_ln" x="145" y="78" width="125" height="32"/>
+  <text class="f2_s1d_tx" x="207" y="101" text-anchor="middle">+</text>
+  <text class="f2_s1d_tx" x="141" y="72" text-anchor="end">80</text>
+  <path class="f2_s1d_ln" d="M145,110 L121,142 L241,232 L265,200 Z"/>
+  <text class="f2_s1d_tx" x="117" y="148" text-anchor="end">100</text>
+  <text class="f2_s1d_tx" x="193" y="177" text-anchor="middle">−</text>
+  <text class="f2_s1d_tx" x="16" y="132" text-anchor="end">A</text>
+  <text class="f2_s1d_tx" x="153" y="130">B</text>
+  <text class="f2_s1d_tx" x="277" y="116">C</text>
+  <text class="f2_s1d_tx" x="272" y="212">D</text>
+  <text class="f2_s1d_cap" x="145" y="248" text-anchor="middle">軸力圖（拉力為正，單位kN）</text>
+
+  <!-- 剪力圖 -->
+  <line class="f2_s1d_hv" x1="360" y1="110" x2="610" y2="110"/>
+  <line class="f2_s1d_ln" x1="360" y1="110" x2="485" y2="150"/>
+  <line class="f2_s1d_ln" x1="485" y1="150" x2="485" y2="90"/>
+  <line class="f2_s1d_ln" x1="485" y1="90" x2="610" y2="90"/>
+  <line class="f2_s1d_ln" x1="610" y1="90" x2="610" y2="110"/>
+  <text class="f2_s1d_tx" x="548" y="105" text-anchor="middle">+</text>
+  <text class="f2_s1d_tx" x="430" y="132" text-anchor="middle">−</text>
+  <text class="f2_s1d_tx" x="485" y="170" text-anchor="middle">40</text>
+  <text class="f2_s1d_tx" x="468" y="86" text-anchor="end">B</text>
+  <text class="f2_s1d_tx" x="492" y="80">20</text>
+  <text class="f2_s1d_tx" x="356" y="132" text-anchor="end">A</text>
+  <text class="f2_s1d_tx" x="617" y="116">C</text>
+  <line class="f2_s1d_ln" x1="485" y1="110" x2="605" y2="200"/>
+  <text class="f2_s1d_tx" x="612" y="212">D</text>
+  <text class="f2_s1d_cap" x="485" y="248" text-anchor="middle">剪力圖（順時為正，單位kN）</text>
+
+  <!-- 彎矩圖 -->
+  <line class="f2_s1d_hv" x1="700" y1="110" x2="950" y2="110"/>
+  <path class="f2_s1d_ln" d="M700,110 Q762.5,110 825,150"/>
+  <line class="f2_s1d_ln" x1="825" y1="150" x2="950" y2="110"/>
+  <text class="f2_s1d_tx" x="825" y="170" text-anchor="middle">80</text>
+  <text class="f2_s1d_tx" x="825" y="96" text-anchor="middle">B</text>
+  <text class="f2_s1d_tx" x="696" y="132" text-anchor="end">A</text>
+  <text class="f2_s1d_tx" x="957" y="116">C</text>
+  <line class="f2_s1d_ln" x1="825" y1="110" x2="945" y2="200"/>
+  <text class="f2_s1d_tx" x="952" y="212">D</text>
+  <text class="f2_s1d_cap" x="825" y="248" text-anchor="middle">彎矩圖（壓力側，單位kN-m）</text>
+</svg>
+</svg>

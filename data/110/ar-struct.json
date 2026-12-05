@@ -89,7 +89,7 @@
    "mode": "review",
    "question": "下圖梁受部分均布載重，試繪其剪力圖及彎矩圖。（20 分）",
    "question_image": "img/110-ar-struct-2-q.png",
-   "answer_image": "img/110-ar-struct-2-a.png",
+   "answer_image": "img/110-ar-struct-2-a.svg",
    "reference_answer": "（一）計算支承反力\n1. ΣM_A ＝ 0，R_B × 2L ＝ qL × (L／2)　∴ R_B ＝ (1／4) qL\n2. ΣF_y ＝ 0，R_A ＋ R_B ＝ qL　∴ R_A ＝ (3／4) qL\n\n（二）繪製剪力彎矩圖\n剪力圖（V-dia）：自 A 點之 (3／4) qL 隨均布載重線性遞減，於距 A 點 (3／4)L 處通過零點，至均布載重終點（距 A 點 L 處）降為 −(1／4) qL；其後至 B 點維持定值 −(1／4) qL。\n彎矩圖（M-dia）：A 至均布載重段為二次拋物線，於剪力為零之處（距 A 點 (3／4)L）達最大值 (9／32) qL²；於均布載重終點（距 A 點 L 處）為 (8／32) qL² ＝ (1／4) qL²；其後 L 至 2L 段因剪力為定值，彎矩呈直線遞減，至 B 點歸零。",
    "legal_source": "靜力學；梁之內力圖",
    "law_tags": [

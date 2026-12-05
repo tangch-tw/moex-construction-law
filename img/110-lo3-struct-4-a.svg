@@ -1,0 +1,48 @@
+<svg width="1000" height="115" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 115" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+
+<svg x="40" y="0" width="880" height="121" viewBox="100 0 800 110" overflow="visible">
+  <style>
+    .f1_110lo3s4_ln{fill:none;stroke:#111;stroke-width:1.8}
+    .f1_110lo3s4_bm{fill:none;stroke:#111;stroke-width:3}
+    .f1_110lo3s4_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <defs>
+    <marker id="f1_110lo3s4_ah" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="9.6" markerHeight="8" orient="auto">
+      <path d="M0,0 L12,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <g class="f1_110lo3s4_ln">
+    <line x1="377" y1="11" x2="861" y2="11"/>
+    <line x1="377.0" y1="11" x2="377.0" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="407.2" y1="11" x2="407.2" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="437.5" y1="11" x2="437.5" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="467.8" y1="11" x2="467.8" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="498.0" y1="11" x2="498.0" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="528.2" y1="11" x2="528.2" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="558.5" y1="11" x2="558.5" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="588.8" y1="11" x2="588.8" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="619.0" y1="11" x2="619.0" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="649.2" y1="11" x2="649.2" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="679.5" y1="11" x2="679.5" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="709.8" y1="11" x2="709.8" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="740.0" y1="11" x2="740.0" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="770.2" y1="11" x2="770.2" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="800.5" y1="11" x2="800.5" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="830.8" y1="11" x2="830.8" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+    <line x1="861.0" y1="11" x2="861.0" y2="70" marker-end="url(#f1_110lo3s4_ah)"/>
+  </g>
+  <g class="f1_110lo3s4_bm">
+    <line x1="375" y1="71" x2="862" y2="71"/>
+  </g>
+  <circle cx="377.5" cy="81" r="9.5" fill="#fff" stroke="#111" stroke-width="1.8"/>
+  <path d="M861,72 L874,90 L848,90 z" fill="#fff" stroke="#111" stroke-width="1.8"/>
+  <g fill="#111">
+    <rect x="353" y="90.5" width="48" height="3"/>
+    <rect x="843" y="90.5" width="43" height="3"/>
+  </g>
+  <g class="f1_110lo3s4_tx">
+    <text font-size="25" x="138" y="60">各簡支梁受力如圖</text>
+  </g>
+</svg>
+</svg>

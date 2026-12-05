@@ -33,7 +33,7 @@
    "mode": "review",
    "question": "如圖所示構件，a 點為滾支承，d 點為鉸支承。求 d 點鉸支承之水平與垂直方向的反力、a 點滾支承垂直方向反力，及梁桿件在 c 點的彎矩。（25 分）",
    "question_image": "img/111-lo4-mech-1-q.png",
-   "answer_image": "img/111-lo4-mech-1-a.png",
+   "answer_image": "img/111-lo4-mech-1-a.svg",
    "reference_answer": "（一）ΣF_x ＝ 0，H_d ＝ 6 kN（←）。\n（二）ΣM_d ＝ 0，7×3 ＝ R_a×5 ＋ 6×1，得 R_a ＝ 3 kN（↑）。\n（三）ΣF_y ＝ 0，R_a ＋ R_d ＝ 7 kN，得 R_d ＝ 4 kN（↑）。\n（四）切開 c 點，取出 cd 桿：ΣM_c ＝ 0，M_c ＋ 6×2 ＝ 6×3，得 M_c ＝ 6 kN-m。",
    "legal_source": "",
    "law_tags": [
@@ -86,7 +86,7 @@
    "mode": "review",
    "question": "如圖所示梁桿件，a 點為鉸支承，b 點為滾支承。求 a 點、b 點支承之垂直方向反力，及繪製梁桿件剪力圖及彎矩圖。（25 分）",
    "question_image": "img/111-lo4-mech-2-q.png",
-   "answer_image": "img/111-lo4-mech-2-a.png",
+   "answer_image": "img/111-lo4-mech-2-a.svg",
    "reference_answer": "支承反力：對 b 點取力矩平衡，2 kN 集中載重位於距 a 點 3 m（距 b 點 3 m），3 kN/m 均布載重作用於 b 點右側 2 m 外伸段，合力 6 kN 作用於距 b 點 1 m 處。\nΣM_b ＝ 0：R_a×6 ＝ 2×3 − 6×1，得 R_a ＝ 0 kN。\nΣF_y ＝ 0：R_a ＋ R_b ＝ 2 ＋ 6 ＝ 8 kN，得 R_b ＝ 8 kN（↑）。\n剪力圖：a 點起 V ＝ 0；於集中載重處降為 −2 kN 並維持至 b 點；b 點支承反力使剪力跳升為 ＋6 kN，再沿外伸段均布載重線性遞減至自由端為 0。\n彎矩圖：a 至集中載重處 M ＝ 0；由集中載重處向 b 點線性遞減至 M_b ＝ −6 kN-m；外伸段為二次拋物線，自 −6 kN-m 回升至自由端 0。最大負彎矩發生於 b 點，為 6 kN-m。",
    "legal_source": "",
    "law_tags": [

@@ -1,0 +1,86 @@
+<svg width="1000" height="688" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 688" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+  <style>
+    .pu3m3_ln{fill:none;stroke:#111;stroke-width:2}
+    .pu3m3_fa{fill:none;stroke:#111;stroke-width:5}
+    .pu3m3_dim{fill:none;stroke:#111;stroke-width:1.6}
+    .pu3m3_dsh{fill:none;stroke:#111;stroke-width:1.4;stroke-dasharray:6 6}
+    .pu3m3_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:24px;fill:#111}
+    .pu3m3_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:25px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="pu3m3_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+    <marker id="pu3m3_ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="17" markerHeight="17" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 梁 -->
+  <rect x="98" y="208" width="840" height="24" fill="#4a4a4a" fill-opacity="0.5" stroke="#111" stroke-width="2"/>
+
+  <!-- 上方尺寸線 -->
+  <line class="pu3m3_dim" x1="98" y1="72" x2="98" y2="206"/>
+  <line class="pu3m3_dim" x1="98" y1="139" x2="508" y2="139" marker-start="url(#pu3m3_ar)" marker-end="url(#pu3m3_ar)"/>
+  <line class="pu3m3_dim" x1="516" y1="139" x2="934" y2="139" marker-start="url(#pu3m3_ar)" marker-end="url(#pu3m3_ar)"/>
+  <rect x="245" y="118" width="120" height="30" fill="#fff"/>
+  <text class="pu3m3_tx" x="305" y="131" text-anchor="middle">1.0 m</text>
+  <rect x="665" y="118" width="120" height="30" fill="#fff"/>
+  <text class="pu3m3_tx" x="725" y="131" text-anchor="middle">1.0 m</text>
+
+  <!-- 載重 P、Q -->
+  <line class="pu3m3_fa" x1="512" y1="78" x2="512" y2="212" marker-end="url(#pu3m3_ab)"/>
+  <text class="pu3m3_it" x="512" y="58" text-anchor="middle">P</text>
+  <line class="pu3m3_fa" x1="938" y1="78" x2="938" y2="216" marker-end="url(#pu3m3_ab)"/>
+  <text class="pu3m3_it" x="938" y="58" text-anchor="middle">Q</text>
+
+  <!-- 節點代號 -->
+  <text class="pu3m3_it" x="484" y="200" text-anchor="end">B</text>
+  <text class="pu3m3_it" x="634" y="200" text-anchor="end">C</text>
+  <text class="pu3m3_it" x="66" y="254" text-anchor="end">A</text>
+  <text class="pu3m3_it" x="956" y="252">D</text>
+
+  <!-- A 鉸支承 -->
+  <path d="M 98,232 L 73,266 L 123,266 Z" fill="#fff" stroke="#111" stroke-width="3"/>
+  <rect x="46" y="266" width="106" height="4" fill="#111"/>
+  <g class="pu3m3_dim">
+    <line x1="50" y1="288" x2="66" y2="270"/>
+    <line x1="72" y1="288" x2="88" y2="270"/>
+    <line x1="94" y1="288" x2="110" y2="270"/>
+    <line x1="116" y1="288" x2="132" y2="270"/>
+    <line x1="138" y1="288" x2="152" y2="272"/>
+  </g>
+
+  <!-- C 滾支承 -->
+  <circle cx="645" cy="249" r="17" fill="#fff" stroke="#111" stroke-width="3.4"/>
+  <rect x="577" y="270" width="139" height="4" fill="#111"/>
+  <g class="pu3m3_dim">
+    <line x1="582" y1="292" x2="598" y2="274"/>
+    <line x1="604" y1="292" x2="620" y2="274"/>
+    <line x1="626" y1="292" x2="642" y2="274"/>
+    <line x1="648" y1="292" x2="664" y2="274"/>
+    <line x1="670" y1="292" x2="686" y2="274"/>
+    <line x1="692" y1="292" x2="708" y2="274"/>
+  </g>
+
+  <!-- 支承反力 -->
+  <line class="pu3m3_fa" x1="98" y1="392" x2="98" y2="300" marker-end="url(#pu3m3_ab)"/>
+  <text class="pu3m3_it" x="30" y="352">R<tspan font-size="17" dy="7">A</tspan></text>
+  <line class="pu3m3_fa" x1="645" y1="384" x2="645" y2="300" marker-end="url(#pu3m3_ab)"/>
+
+  <!-- 下方尺寸線 -->
+  <line class="pu3m3_dim" x1="106" y1="332" x2="637" y2="332" marker-start="url(#pu3m3_ar)" marker-end="url(#pu3m3_ar)"/>
+  <line class="pu3m3_dim" x1="653" y1="332" x2="938" y2="332" marker-start="url(#pu3m3_ar)" marker-end="url(#pu3m3_ar)"/>
+  <line class="pu3m3_dim" x1="938" y1="318" x2="938" y2="346"/>
+  <rect x="348" y="312" width="46" height="28" fill="#fff"/>
+  <text class="pu3m3_it" x="371" y="324" text-anchor="middle">a</text>
+  <rect x="750" y="312" width="82" height="28" fill="#fff"/>
+  <text class="pu3m3_it" x="791" y="324" text-anchor="middle">2-a</text>
+
+  <!-- 彎矩示意圖 -->
+  <line class="pu3m3_dsh" x1="98" y1="502" x2="938" y2="502"/>
+  <line class="pu3m3_dsh" x1="98" y1="390" x2="98" y2="599"/>
+  <line class="pu3m3_dsh" x1="512" y1="408" x2="512" y2="599"/>
+  <line class="pu3m3_dsh" x1="645" y1="390" x2="645" y2="599"/>
+  <line class="pu3m3_dsh" x1="938" y1="390" x2="938" y2="599"/>
+  <polyline class="pu3m3_ln" points="98,502 512,409 645,591 938,502"/>
+  <text class="pu3m3_it" x="552" y="392">M<tspan font-size="17" dy="7">B</tspan></text>
+  <text class="pu3m3_it" x="660" y="648">M<tspan font-size="17" dy="7">C</tspan></text>
+</svg>

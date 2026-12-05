@@ -1,0 +1,128 @@
+<svg width="1000" height="334" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 334" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>
+  .r_109rhs4_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+</style>
+<text class="r_109rhs4_lb" font-size="20" x="293" y="279" text-anchor="middle">工地腹板栓接翼板銲接</text>
+<text class="r_109rhs4_lb" font-size="20" x="665" y="279" text-anchor="middle">工廠銲接-工地栓接</text>
+
+<!-- 子圖1：工地腹板栓接、翼板銲接 -->
+<svg x="130" y="10" width="300" height="250" viewBox="130 10 300 250" overflow="visible">
+  <style>
+    .f1_109rhs4_ln{fill:none;stroke:#111;stroke-width:1.2}
+    .f1_109rhs4_tn{fill:none;stroke:#111;stroke-width:0.9}
+    .f1_109rhs4_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <!-- 樓版線與斷開符號 -->
+  <polyline class="f1_109rhs4_tn" points="152,27 215,27 215,20 229,34 229,27 300,27"/>
+  <polyline class="f1_109rhs4_tn" points="148,217 215,217 215,210 229,227 229,217 300,217"/>
+  <!-- 柱（H型鋼立面，兩翼板） -->
+  <g class="f1_109rhs4_ln">
+    <line x1="183" y1="28" x2="183" y2="217"/>
+    <line x1="190" y1="28" x2="190" y2="217"/>
+    <line x1="252" y1="28" x2="252" y2="217"/>
+    <line x1="260" y1="28" x2="260" y2="217"/>
+  </g>
+  <!-- 柱內連續板 -->
+  <g class="f1_109rhs4_ln">
+    <line x1="190" y1="77" x2="252" y2="77"/>
+    <line x1="190" y1="83" x2="252" y2="83"/>
+    <line x1="190" y1="134" x2="252" y2="134"/>
+    <line x1="190" y1="140" x2="252" y2="140"/>
+  </g>
+  <!-- 梁翼板 -->
+  <g class="f1_109rhs4_ln">
+    <line x1="260" y1="77" x2="402" y2="77"/>
+    <line x1="260" y1="83" x2="402" y2="83"/>
+    <line x1="260" y1="134" x2="402" y2="134"/>
+    <line x1="260" y1="140" x2="402" y2="140"/>
+  </g>
+  <!-- 梁端斷開符號 -->
+  <polyline class="f1_109rhs4_tn" points="402,65 402,100 396,108 402,116 402,152"/>
+  <!-- 翼板銲接（填角銲三角形） -->
+  <polygon points="261,78 268,78 261,85" fill="#111"/>
+  <polygon points="261,135 268,135 261,128" fill="#111"/>
+  <path class="f1_109rhs4_tn" d="M262,85 Q268,89 272,87"/>
+  <path class="f1_109rhs4_tn" d="M262,128 Q268,124 272,126"/>
+  <!-- 腹板栓接剪力板 -->
+  <rect class="f1_109rhs4_ln" x="264" y="87" width="12" height="40"/>
+  <g fill="none" stroke="#111" stroke-width="0.9">
+    <circle cx="270" cy="95" r="1.9"/><circle cx="270" cy="101" r="1.9"/>
+    <circle cx="270" cy="107" r="1.9"/><circle cx="270" cy="113" r="1.9"/>
+    <circle cx="270" cy="119" r="1.9"/><circle cx="270" cy="125" r="1.9"/>
+  </g>
+  <text class="f1_109rhs4_lb" font-size="13" x="264" y="73">銲接(工地)</text>
+  <text class="f1_109rhs4_lb" font-size="13" x="281" y="112">栓接</text>
+</svg>
+
+<!-- 子圖2：工廠銲接、工地栓接 -->
+<svg x="470" y="10" width="440" height="250" viewBox="470 10 440 250" overflow="visible">
+  <style>
+    .f2_109rhs4_ln{fill:none;stroke:#111;stroke-width:1.2}
+    .f2_109rhs4_tn{fill:none;stroke:#111;stroke-width:0.9}
+    .f2_109rhs4_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <polyline class="f2_109rhs4_tn" points="490,27 562,27 562,20 575,34 575,27 647,27"/>
+  <polyline class="f2_109rhs4_tn" points="490,217 562,217 562,210 575,227 575,217 647,217"/>
+  <g class="f2_109rhs4_ln">
+    <line x1="529" y1="28" x2="529" y2="217"/>
+    <line x1="537" y1="28" x2="537" y2="217"/>
+    <line x1="600" y1="28" x2="600" y2="217"/>
+    <line x1="608" y1="28" x2="608" y2="217"/>
+  </g>
+  <g class="f2_109rhs4_ln">
+    <line x1="537" y1="77" x2="600" y2="77"/>
+    <line x1="537" y1="83" x2="600" y2="83"/>
+    <line x1="537" y1="134" x2="600" y2="134"/>
+    <line x1="537" y1="140" x2="600" y2="140"/>
+  </g>
+  <g class="f2_109rhs4_ln">
+    <line x1="608" y1="77" x2="896" y2="77"/>
+    <line x1="608" y1="83" x2="896" y2="83"/>
+    <line x1="608" y1="134" x2="896" y2="134"/>
+    <line x1="608" y1="140" x2="896" y2="140"/>
+  </g>
+  <polyline class="f2_109rhs4_tn" points="896,63 896,100 889,108 896,116 896,152"/>
+  <!-- 工廠銲接 -->
+  <polygon points="609,78 616,78 609,85" fill="#111"/>
+  <polygon points="609,135 616,135 609,128" fill="#111"/>
+  <path class="f2_109rhs4_tn" d="M610,85 Q616,89 620,87"/>
+  <path class="f2_109rhs4_tn" d="M610,128 Q616,124 620,126"/>
+  <text class="f2_109rhs4_lb" font-size="13" x="611" y="72">銲接(工廠)</text>
+  <!-- 梁接合處（兩段梁對接線） -->
+  <g class="f2_109rhs4_ln">
+    <line x1="750" y1="77" x2="750" y2="141"/>
+    <line x1="753" y1="77" x2="753" y2="141"/>
+  </g>
+  <!-- 翼板續接板 -->
+  <rect class="f2_109rhs4_ln" x="710" y="70" width="82" height="7"/>
+  <rect class="f2_109rhs4_ln" x="710" y="140" width="82" height="9"/>
+  <g class="f2_109rhs4_tn">
+    <rect x="717" y="66" width="6" height="4"/><rect x="726" y="66" width="6" height="4"/>
+    <rect x="736" y="66" width="6" height="4"/><rect x="759" y="66" width="6" height="4"/>
+    <rect x="768" y="66" width="6" height="4"/><rect x="778" y="66" width="6" height="4"/>
+    <rect x="717" y="83" width="6" height="4"/><rect x="726" y="83" width="6" height="4"/>
+    <rect x="736" y="83" width="6" height="4"/><rect x="759" y="83" width="6" height="4"/>
+    <rect x="768" y="83" width="6" height="4"/><rect x="778" y="83" width="6" height="4"/>
+    <rect x="717" y="130" width="6" height="4"/><rect x="726" y="130" width="6" height="4"/>
+    <rect x="736" y="130" width="6" height="4"/><rect x="759" y="130" width="6" height="4"/>
+    <rect x="768" y="130" width="6" height="4"/><rect x="778" y="130" width="6" height="4"/>
+    <rect x="717" y="149" width="6" height="4"/><rect x="726" y="149" width="6" height="4"/>
+    <rect x="736" y="149" width="6" height="4"/><rect x="759" y="149" width="6" height="4"/>
+    <rect x="768" y="149" width="6" height="4"/><rect x="778" y="149" width="6" height="4"/>
+  </g>
+  <!-- 腹板續接板與螺栓 -->
+  <rect class="f2_109rhs4_ln" x="738" y="88" width="27" height="40"/>
+  <g fill="none" stroke="#111" stroke-width="0.9">
+    <circle cx="743" cy="93" r="1.8"/><circle cx="743" cy="98" r="1.8"/>
+    <circle cx="743" cy="103" r="1.8"/><circle cx="743" cy="109" r="1.8"/>
+    <circle cx="743" cy="114" r="1.8"/><circle cx="743" cy="119" r="1.8"/>
+    <circle cx="743" cy="124" r="1.8"/>
+    <circle cx="759" cy="93" r="1.8"/><circle cx="759" cy="98" r="1.8"/>
+    <circle cx="759" cy="103" r="1.8"/><circle cx="759" cy="109" r="1.8"/>
+    <circle cx="759" cy="114" r="1.8"/><circle cx="759" cy="119" r="1.8"/>
+    <circle cx="759" cy="124" r="1.8"/>
+  </g>
+  <text class="f2_109rhs4_lb" font-size="13" x="769" y="112">栓接(工地)</text>
+</svg>
+</svg>

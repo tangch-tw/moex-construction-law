@@ -1,0 +1,239 @@
+<svg width="1000" height="582" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 582" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+
+<svg x="368" y="10" width="320" height="126" viewBox="680 47 320 126" overflow="visible">
+  <style>
+    .f1_110ars2_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f1_110ars2_bm{fill:none;stroke:#111;stroke-width:3.2}
+    .f1_110ars2_pl{fill:none;stroke:#111;stroke-width:3}
+    .f1_110ars2_sp{fill:#fff;stroke:#111;stroke-width:1.6}
+    .f1_110ars2_sd{fill:#111}
+    .f1_110ars2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f1_110ars2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f1_110ars2_ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <line class="f1_110ars2_bm" x1="713" y1="86" x2="929" y2="86"/>
+  <g class="f1_110ars2_ln">
+    <line x1="713" y1="71" x2="822" y2="71"/>
+    <line x1="713" y1="71" x2="713" y2="84" marker-end="url(#f1_110ars2_ad)"/>
+    <line x1="731" y1="71" x2="731" y2="84" marker-end="url(#f1_110ars2_ad)"/>
+    <line x1="749" y1="71" x2="749" y2="84" marker-end="url(#f1_110ars2_ad)"/>
+    <line x1="767" y1="71" x2="767" y2="84" marker-end="url(#f1_110ars2_ad)"/>
+    <line x1="785" y1="71" x2="785" y2="84" marker-end="url(#f1_110ars2_ad)"/>
+    <line x1="803" y1="71" x2="803" y2="84" marker-end="url(#f1_110ars2_ad)"/>
+    <line x1="822" y1="71" x2="822" y2="84" marker-end="url(#f1_110ars2_ad)"/>
+  </g>
+  <path class="f1_110ars2_sp" d="M713,87 L704,101 L722,101 Z"/>
+  <path class="f1_110ars2_sp" d="M929,87 L917,96 L941,96 Z"/>
+  <rect class="f1_110ars2_sp" x="914" y="96" width="27" height="6"/>
+  <circle class="f1_110ars2_sp" cx="919" cy="99" r="2"/>
+  <circle class="f1_110ars2_sp" cx="924" cy="99" r="2"/>
+  <circle class="f1_110ars2_sp" cx="929" cy="99" r="2"/>
+  <circle class="f1_110ars2_sp" cx="934" cy="99" r="2"/>
+  <circle class="f1_110ars2_sp" cx="938" cy="99" r="2"/>
+  <g class="f1_110ars2_pl">
+    <line x1="700" y1="103" x2="726" y2="103"/>
+    <line x1="913" y1="103" x2="943" y2="103"/>
+  </g>
+  <g class="f1_110ars2_ln" stroke-width="1.2">
+    <line x1="703" y1="104" x2="695" y2="113"/>
+    <line x1="710" y1="104" x2="702" y2="113"/>
+    <line x1="717" y1="104" x2="709" y2="113"/>
+    <line x1="724" y1="104" x2="716" y2="113"/>
+    <line x1="731" y1="104" x2="723" y2="113"/>
+    <line x1="916" y1="104" x2="908" y2="113"/>
+    <line x1="923" y1="104" x2="915" y2="113"/>
+    <line x1="930" y1="104" x2="922" y2="113"/>
+    <line x1="937" y1="104" x2="929" y2="113"/>
+    <line x1="944" y1="104" x2="936" y2="113"/>
+  </g>
+  <g class="f1_110ars2_sd">
+    <path d="M713,103 L708,116 L718,116 Z"/>
+    <path d="M929,103 L924,116 L934,116 Z"/>
+  </g>
+  <g class="f1_110ars2_ln" stroke-width="2">
+    <line x1="713" y1="115" x2="713" y2="142"/>
+    <line x1="929" y1="115" x2="929" y2="142"/>
+  </g>
+  <g class="f1_110ars2_ln" stroke-width="1.2">
+    <line x1="820" y1="130" x2="715" y2="130" marker-start="url(#f1_110ars2_ad)" marker-end="url(#f1_110ars2_ad)"/>
+    <line x1="824" y1="130" x2="927" y2="130" marker-start="url(#f1_110ars2_ad)" marker-end="url(#f1_110ars2_ad)"/>
+    <line x1="822" y1="124" x2="822" y2="136"/>
+  </g>
+  <g class="f1_110ars2_lb" font-size="20">
+    <text x="772" y="66" text-anchor="middle">q</text>
+  </g>
+  <g class="f1_110ars2_it" font-size="21">
+    <text x="709" y="88" text-anchor="end">A</text>
+    <text x="939" y="88">B</text>
+    <text x="769" y="125" text-anchor="middle">L</text>
+    <text x="876" y="125" text-anchor="middle">L</text>
+  </g>
+  <g class="f1_110ars2_lb" font-size="21">
+    <text x="707" y="161" text-anchor="end">R<tspan font-size="15" dy="5">A</tspan></text>
+    <text x="935" y="161" text-anchor="end">R<tspan font-size="15" dy="5">B</tspan></text>
+  </g>
+</svg>
+
+<svg x="336" y="160" width="420" height="112" viewBox="330 245 420 112" overflow="visible">
+  <style>
+    .f2_110ars2_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f2_110ars2_bm{fill:none;stroke:#111;stroke-width:3.2}
+    .f2_110ars2_pl{fill:none;stroke:#111;stroke-width:3}
+    .f2_110ars2_sp{fill:#fff;stroke:#111;stroke-width:1.6}
+    .f2_110ars2_sd{fill:#111}
+    .f2_110ars2_fr{fill:none;stroke:#111;stroke-width:1.6}
+    .f2_110ars2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f2_110ars2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f2_110ars2_ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <line class="f2_110ars2_bm" x1="395" y1="284" x2="609" y2="284"/>
+  <g class="f2_110ars2_ln">
+    <line x1="395" y1="268" x2="501" y2="268"/>
+    <line x1="396" y1="268" x2="396" y2="282" marker-end="url(#f2_110ars2_ad)"/>
+    <line x1="414" y1="268" x2="414" y2="282" marker-end="url(#f2_110ars2_ad)"/>
+    <line x1="431" y1="268" x2="431" y2="282" marker-end="url(#f2_110ars2_ad)"/>
+    <line x1="449" y1="268" x2="449" y2="282" marker-end="url(#f2_110ars2_ad)"/>
+    <line x1="466" y1="268" x2="466" y2="282" marker-end="url(#f2_110ars2_ad)"/>
+    <line x1="484" y1="268" x2="484" y2="282" marker-end="url(#f2_110ars2_ad)"/>
+    <line x1="501" y1="268" x2="501" y2="282" marker-end="url(#f2_110ars2_ad)"/>
+  </g>
+  <path class="f2_110ars2_sp" d="M395,285 L385,299 L406,299 Z"/>
+  <path class="f2_110ars2_sp" d="M609,285 L597,294 L620,294 Z"/>
+  <rect class="f2_110ars2_sp" x="594" y="294" width="27" height="6"/>
+  <circle class="f2_110ars2_sp" cx="599" cy="297" r="2"/>
+  <circle class="f2_110ars2_sp" cx="604" cy="297" r="2"/>
+  <circle class="f2_110ars2_sp" cx="609" cy="297" r="2"/>
+  <circle class="f2_110ars2_sp" cx="614" cy="297" r="2"/>
+  <circle class="f2_110ars2_sp" cx="618" cy="297" r="2"/>
+  <g class="f2_110ars2_pl">
+    <line x1="382" y1="301" x2="409" y2="301"/>
+    <line x1="593" y1="301" x2="622" y2="301"/>
+  </g>
+  <g class="f2_110ars2_ln" stroke-width="1.2">
+    <line x1="385" y1="302" x2="377" y2="311"/>
+    <line x1="392" y1="302" x2="384" y2="311"/>
+    <line x1="399" y1="302" x2="391" y2="311"/>
+    <line x1="406" y1="302" x2="398" y2="311"/>
+    <line x1="413" y1="302" x2="405" y2="311"/>
+    <line x1="596" y1="302" x2="588" y2="311"/>
+    <line x1="603" y1="302" x2="595" y2="311"/>
+    <line x1="610" y1="302" x2="602" y2="311"/>
+    <line x1="617" y1="302" x2="609" y2="311"/>
+    <line x1="624" y1="302" x2="616" y2="311"/>
+  </g>
+  <g class="f2_110ars2_sd">
+    <path d="M395,301 L390,313 L400,313 Z"/>
+    <path d="M609,301 L604,313 L614,313 Z"/>
+  </g>
+  <g class="f2_110ars2_ln" stroke-width="2">
+    <line x1="395" y1="312" x2="395" y2="340"/>
+    <line x1="609" y1="312" x2="609" y2="340"/>
+  </g>
+  <g class="f2_110ars2_ln" stroke-width="1.2">
+    <line x1="499" y1="328" x2="397" y2="328" marker-start="url(#f2_110ars2_ad)" marker-end="url(#f2_110ars2_ad)"/>
+    <line x1="503" y1="328" x2="607" y2="328" marker-start="url(#f2_110ars2_ad)" marker-end="url(#f2_110ars2_ad)"/>
+    <line x1="501" y1="322" x2="501" y2="334"/>
+  </g>
+  <text class="f2_110ars2_lb" font-size="20" x="454" y="264" text-anchor="middle">q</text>
+  <g class="f2_110ars2_it" font-size="21">
+    <text x="391" y="280" text-anchor="end">A</text>
+    <text x="613" y="279">B</text>
+    <text x="449" y="324" text-anchor="middle">L</text>
+    <text x="555" y="324" text-anchor="middle">L</text>
+  </g>
+  <g class="f2_110ars2_lb" font-size="21">
+    <text x="358" y="315" text-anchor="middle">3</text>
+    <line class="f2_110ars2_fr" x1="350" y1="321" x2="367" y2="321"/>
+    <text x="358" y="343" text-anchor="middle">4</text>
+    <text class="f2_110ars2_it" x="370" y="331">qL</text>
+    <text x="634" y="315" text-anchor="middle">1</text>
+    <line class="f2_110ars2_fr" x1="626" y1="321" x2="643" y2="321"/>
+    <text x="634" y="343" text-anchor="middle">4</text>
+    <text class="f2_110ars2_it" x="646" y="331">qL</text>
+  </g>
+</svg>
+
+<svg x="335" y="292" width="420" height="128" viewBox="330 386 420 128" overflow="visible">
+  <style>
+    .f3_110ars2_ln{fill:none;stroke:#111;stroke-width:1.8}
+    .f3_110ars2_dm{fill:none;stroke:#111;stroke-width:1.2}
+    .f3_110ars2_fr{fill:none;stroke:#111;stroke-width:1.6}
+    .f3_110ars2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f3_110ars2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f3_110ars2_ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <g class="f3_110ars2_ln">
+    <line x1="396" y1="452" x2="610" y2="452"/>
+    <line x1="396" y1="413" x2="396" y2="452"/>
+    <line x1="396" y1="413" x2="500" y2="463"/>
+    <line x1="500" y1="463" x2="610" y2="463"/>
+    <line x1="610" y1="452" x2="610" y2="463"/>
+  </g>
+  <g class="f3_110ars2_dm">
+    <line x1="396" y1="471" x2="475" y2="471" marker-start="url(#f3_110ars2_ad)" marker-end="url(#f3_110ars2_ad)"/>
+    <line x1="396" y1="466" x2="396" y2="477"/>
+    <line x1="475" y1="466" x2="475" y2="477"/>
+  </g>
+  <g class="f3_110ars2_lb" font-size="21">
+    <text x="358" y="405" text-anchor="middle">3</text>
+    <line class="f3_110ars2_fr" x1="350" y1="411" x2="367" y2="411"/>
+    <text x="358" y="433" text-anchor="middle">4</text>
+    <text class="f3_110ars2_it" x="370" y="421">qL</text>
+    <text x="623" y="458" text-anchor="middle">1</text>
+    <line class="f3_110ars2_fr" x1="615" y1="464" x2="632" y2="464"/>
+    <text x="623" y="486" text-anchor="middle">4</text>
+    <text class="f3_110ars2_it" x="635" y="474">qL</text>
+  </g>
+  <g class="f3_110ars2_lb" font-size="14">
+    <text x="434" y="486" text-anchor="middle">3</text>
+    <line class="f3_110ars2_fr" x1="428" y1="490" x2="441" y2="490" stroke-width="1.2"/>
+    <text x="434" y="502" text-anchor="middle">4</text>
+  </g>
+  <text class="f3_110ars2_it" font-size="16" x="444" y="496">L</text>
+  <text class="f3_110ars2_it" font-size="19" x="510" y="491">V − dia</text>
+</svg>
+
+<svg x="335" y="436" width="420" height="134" viewBox="330 503 420 134" overflow="visible">
+  <style>
+    .f4_110ars2_ln{fill:none;stroke:#111;stroke-width:1.8}
+    .f4_110ars2_cv{fill:none;stroke:#111;stroke-width:1.6}
+    .f4_110ars2_fr{fill:none;stroke:#111;stroke-width:1.6}
+    .f4_110ars2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f4_110ars2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f4_110ars2_ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <line class="f4_110ars2_ln" x1="396" y1="595" x2="607" y2="595"/>
+  <path class="f4_110ars2_cv" d="M396,595 L402,590.4 L409,585.5 L416,581.2 L422,577.6 L429,574.1 L435,571.5 L442,568.9 L449,566.9 L455,565.4 L462,564.3 L468,563.7 L475,563.5 L481,563.7 L488,564.4 L494,565.5 L501,567 L607,595"/>
+  <circle cx="475" cy="563.5" r="2.6" fill="#111"/>
+  <circle cx="501" cy="567" r="2.6" fill="#111"/>
+  <path class="f4_110ars2_cv" d="M503,566 Q524,566 539,547" marker-end="url(#f4_110ars2_ad)"/>
+  <g class="f4_110ars2_lb" font-size="21">
+    <text x="462" y="523" text-anchor="middle">9</text>
+    <line class="f4_110ars2_fr" x1="450" y1="531" x2="474" y2="531"/>
+    <text x="462" y="555" text-anchor="middle">32</text>
+    <text class="f4_110ars2_it" x="477" y="541">qL<tspan font-size="14" dy="-8">2</tspan></text>
+    <text x="560" y="523" text-anchor="middle">8</text>
+    <line class="f4_110ars2_fr" x1="548" y1="531" x2="572" y2="531"/>
+    <text x="560" y="555" text-anchor="middle">32</text>
+    <text class="f4_110ars2_it" x="575" y="541">qL<tspan font-size="14" dy="-8">2</tspan></text>
+  </g>
+  <text class="f4_110ars2_it" font-size="19" x="466" y="624">M − dia</text>
+</svg>
+</svg>

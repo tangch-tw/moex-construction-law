@@ -33,7 +33,7 @@
    "mode": "review",
    "question": "如圖所示結構物之 A 點為固定端，B、C、D 均為鉸接，試求支承 A 與 B 之反力。（10 分）",
    "question_image": "img/111-ar-struct-e1-q.png",
-   "answer_image": "img/111-ar-struct-e1-a.png",
+   "answer_image": "img/111-ar-struct-e1-a.svg",
    "reference_answer": "切開 D 點取 DB 自由體：ΣM_D ＝ 0，10×10 − R_B×20 ＝ 0，得 R_B ＝ 5 kN（↑）。\n整體垂直力平衡：R_A ＋ 5 ＝ 6 ＋ 10 ＋ 0.5×30，得 R_A ＝ 26 kN（↑）。\n切開 C 點取 AC 自由體對 C 點取力矩：26×30 ＝ (0.5×30)×15 ＋ M_A，得 M_A ＝ 555 kN-m（逆時針）。\n整體對 A 點取力矩：(0.5×30)×15 ＋ 6×45 ＋ 10×55 ＝ 5×65 ＋ H_B×20 ＋ 555，得 H_B ＝ 8.25 kN（←）。\n整體水平力平衡：H_A ＝ H_B ＝ 8.25 kN（→）。",
    "legal_source": "",
    "law_tags": [

@@ -1,0 +1,82 @@
+<svg width="1000" height="637" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 637" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>
+  .r_109lo3s2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+</style>
+<text class="r_109lo3s2_lb" font-size="24" x="8" y="26">平版及無梁版之概念示意圖如下：</text>
+
+<svg x="0" y="0" width="510" height="300" viewBox="0 0 510 300" overflow="visible">
+  <style>
+    .f1_109lo3s2_ln{fill:none;stroke:#111;stroke-width:1.8}
+    .f1_109lo3s2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <g class="f1_109lo3s2_ln">
+    <path d="M116,58 L116,66 L439,66 L439,58"/>
+    <line x1="116" y1="78" x2="439" y2="78"/>
+    <line x1="116" y1="94" x2="439" y2="94"/>
+    <polyline points="118,78 126,82 114,90 122,94"/>
+    <polyline points="429,78 437,82 425,90 433,94"/>
+    <path d="M171,94 L171,107 L384,107 L384,94"/>
+    <line x1="254" y1="107" x2="254" y2="243"/>
+    <line x1="303" y1="107" x2="303" y2="243"/>
+    <line x1="246" y1="243" x2="311" y2="243"/>
+    <polyline points="272,247 279,235 285,247"/>
+  </g>
+  <g class="f1_109lo3s2_lb">
+    <text font-size="26" x="277" y="52" text-anchor="middle">版</text>
+    <text font-size="24" x="345" y="134">垂版(drop panel)</text>
+    <text font-size="26" x="278" y="216" text-anchor="middle">柱</text>
+    <text font-size="26" x="303" y="283" text-anchor="middle">平版剖面示意圖（加垂版）</text>
+  </g>
+</svg>
+
+<svg x="490" y="0" width="510" height="300" viewBox="490 0 510 300" overflow="visible">
+  <style>
+    .f2_109lo3s2_ln{fill:none;stroke:#111;stroke-width:1.8}
+    .f2_109lo3s2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <g class="f2_109lo3s2_ln">
+    <path d="M531,58 L531,66 L861,66 L861,58"/>
+    <line x1="531" y1="78" x2="861" y2="78"/>
+    <line x1="531" y1="94" x2="861" y2="94"/>
+    <polyline points="533,78 541,82 529,90 537,94"/>
+    <polyline points="851,78 859,82 847,90 855,94"/>
+    <line x1="613" y1="94" x2="670" y2="143"/>
+    <line x1="772" y1="94" x2="720" y2="143"/>
+    <line x1="670" y1="143" x2="720" y2="143"/>
+    <line x1="670" y1="143" x2="670" y2="243"/>
+    <line x1="720" y1="143" x2="720" y2="243"/>
+    <line x1="662" y1="243" x2="728" y2="243"/>
+    <polyline points="688,247 695,235 701,247"/>
+  </g>
+  <g class="f2_109lo3s2_lb">
+    <text font-size="26" x="696" y="52" text-anchor="middle">版</text>
+    <text font-size="26" x="696" y="122" text-anchor="middle">柱帽</text>
+    <text font-size="26" x="695" y="216" text-anchor="middle">柱</text>
+    <text font-size="26" x="731" y="283" text-anchor="middle">平版剖面示意圖（加柱帽）</text>
+  </g>
+</svg>
+
+<svg x="0" y="300" width="1000" height="337" viewBox="0 300 1000 337" overflow="visible">
+  <style>
+    .f3_109lo3s2_ln{fill:none;stroke:#111;stroke-width:1.8}
+    .f3_109lo3s2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <g class="f3_109lo3s2_ln">
+    <path d="M317,340 L317,348 L673,348 L673,340"/>
+    <line x1="317" y1="357" x2="673" y2="357"/>
+    <line x1="317" y1="375" x2="673" y2="375"/>
+    <polyline points="319,357 327,361 315,371 323,375"/>
+    <polyline points="663,357 671,361 659,371 667,375"/>
+    <line x1="468" y1="375" x2="468" y2="549"/>
+    <line x1="517" y1="375" x2="517" y2="549"/>
+    <line x1="460" y1="549" x2="525" y2="549"/>
+    <polyline points="486,553 493,541 499,553"/>
+  </g>
+  <g class="f3_109lo3s2_lb">
+    <text font-size="26" x="495" y="334" text-anchor="middle">版</text>
+    <text font-size="26" x="493" y="522" text-anchor="middle">柱</text>
+    <text font-size="28" x="502" y="600" text-anchor="middle">無梁版剖面示意圖</text>
+  </g>
+</svg>
+</svg>

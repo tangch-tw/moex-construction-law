@@ -36,7 +36,7 @@
    "mode": "review",
    "question": "圖示之桁架結構，各桿件之斷面積均為 2000 mm²。試求 AE、AF 及 EG 桿件之內力。（25 分）",
    "question_image": "img/110-pu-mech-1-q.png",
-   "answer_image": "img/110-pu-mech-1-a.png",
+   "answer_image": "img/110-pu-mech-1-a.svg",
    "reference_answer": "（一）以截面法求 AF 與 EG 桿內力\n採用參考解圖所示的桿件編號，考慮 @ 切面左半部可得：\nΣM_E ＝ 40(3) − (4S₂／5)(3) ＝ 0\nΣM_F ＝ 40(7) ＋ 70(4) ＋ (S₄／√2)(4) ＝ 0\n解得 S₂ ＝ S_AF ＝ 50 kN（拉力）；S₄ ＝ S_EG ＝ −140√2 kN（壓力）。\n\n（二）以節點法求 AE 桿內力\n參考解圖，由節點 A 可得：\nS₆ ＝ (4√2／5) S₂ ＝ 40√2 kN（拉力）\nS₁ ＝ S_AE ＝ −S₆／√2 − 3S₂／5 ＝ −70 kN（壓力）\n\n（三）結果彙整\nS_AF ＝ 50 kN（拉力）\nS_EG ＝ −140√2 kN ≒ −197.99 kN（壓力）\nS_AE ＝ −70 kN（壓力）\n本題僅求內力，斷面積 2000 mm² 之條件於求應力時方需使用。",
    "legal_source": "靜力學；桁架內力分析",
    "law_tags": [
@@ -89,7 +89,7 @@
    "mode": "review",
    "question": "圖示 ACG 為剛性桿，由 A 點鉸接與兩水平鋼纜 BC 及 FG 支撐。鋼纜的斷面積為 50 mm²，彈性模數為 200 GPa。若 G 點受 300 kN 垂直載重作用，試求 G 點之垂直位移。（25 分）",
    "question_image": "img/110-pu-mech-2-q.png",
-   "answer_image": "img/110-pu-mech-2-a.png",
+   "answer_image": "img/110-pu-mech-2-a.svg",
    "reference_answer": "（一）變形諧和條件\n設 ACG 桿旋轉 θ 角，如參考解圖所示，則兩鋼纜的長度變化各為：\nδ₁ ＝ 3√2 θ ／ √2 ＝ 3θ　；　δ₂ ＝ (3√2／2) θ ／ √2 ＝ 3θ／2\n因此，兩鋼纜的內力為：\nS₁ ＝ (AE／3) δ₁ ＝ AEθ　；　S₂ ＝ (AE／(3／2)) δ₂ ＝ AEθ\n\n（二）力平衡與位移計算\n考慮對 A 點的隅矩平衡可得：\nΣM_A ＝ S₁(3) ＋ S₂(3／2) − 300(3) ＝ 0\n由上式解得 θ ＝ 200 ／ AE。\n再由上圖得 G 點垂直位移 Δ_Gv 為：\nΔ_Gv ＝ 3θ ＝ 600 ／ [(50 × 10⁻⁶)(200 × 10⁶)] ＝ 0.06 m（↓）\n\n（三）結果\nG 點之垂直位移為 0.06 m，方向向下。",
    "legal_source": "材料力學；軸向變形與變形諧和",
    "law_tags": [
@@ -142,7 +142,7 @@
    "mode": "review",
    "question": "圖示 AD 梁受外力 P ＝ Q ＝ 500 N 作用。試求點 A、C 間的跨距 a，使得 AD 梁中彎矩的絕對值盡可能小。（25 分）",
    "question_image": "img/110-pu-mech-3-q.png",
-   "answer_image": "img/110-pu-mech-3-a.png",
+   "answer_image": "img/110-pu-mech-3-a.svg",
    "reference_answer": "（一）支承反力\n如參考解圖所示，其中 A 點支承力 R_A 為：\nR_A ＝ [P(a − 1) − Q(2 − a)] ／ a ＝ 500(2a − 3) ／ a\n\n（二）極值彎矩位置與大小\n參上圖所示的彎矩示意圖，彎矩之極值出現在 B 點或 C 點，兩點彎矩之大小（絕對值）分別表示為：\nM_B ＝ R_A(1) ＝ 500(2a − 3) ／ a\nM_C ＝ Q(2 − a) ＝ 500(2 − a)\n\n（三）最佳跨距\n欲使樑中彎矩之絕對值盡可能小，則應使 M_B ＝ M_C，亦即有：\n(2a − 3) ／ a ＝ 2 − a\n由上式可解得 a ＝ √3 m ≒ 1.732 m。",
    "legal_source": "靜力學；梁之彎矩分析",
    "law_tags": [

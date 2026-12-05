@@ -1,0 +1,258 @@
+<svg width="1000" height="1695" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1695" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+
+<!-- 子圖1：整體結構圖 -->
+<svg x="10" y="10" width="980" height="329" viewBox="0 0 700 235" overflow="visible">
+  <style>
+    .f1_110s1_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f1_110s1_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f1_110s1_dim{fill:none;stroke:#111;stroke-width:1}
+    .f1_110s1_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+    .f1_110s1_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f1_110s1_ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+    <marker id="f1_110s1_am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- A 固定端牆體 -->
+  <line class="f1_110s1_hv" x1="200" y1="58" x2="200" y2="126"/>
+  <g class="f1_110s1_dim">
+    <line x1="200" y1="58" x2="186" y2="72"/>
+    <line x1="200" y1="74" x2="186" y2="88"/>
+    <line x1="200" y1="90" x2="186" y2="104"/>
+    <line x1="200" y1="106" x2="186" y2="120"/>
+  </g>
+
+  <!-- H_A -->
+  <text class="f1_110s1_it" x="68" y="74">H<tspan font-size="12" dy="5">A</tspan></text>
+  <line class="f1_110s1_ln" x1="66" y1="84" x2="116" y2="84" marker-end="url(#f1_110s1_ar)"/>
+  <!-- M_A -->
+  <text class="f1_110s1_it" x="122" y="90">M<tspan font-size="12" dy="5">A</tspan></text>
+  <path class="f1_110s1_ln" d="M 158,62 C 178,70 180,94 164,110" marker-end="url(#f1_110s1_ar)"/>
+
+  <!-- 梁 AD -->
+  <line class="f1_110s1_hv" x1="200" y1="92" x2="650" y2="92"/>
+  <circle cx="380" cy="92" r="5" fill="#111"/>
+
+  <!-- 均布載重 10kN/m （B 至 C） -->
+  <line class="f1_110s1_ln" x1="380" y1="50" x2="560" y2="50"/>
+  <g class="f1_110s1_ln" marker-end="url(#f1_110s1_am)">
+    <line x1="380" y1="50" x2="380" y2="88"/>
+    <line x1="425" y1="50" x2="425" y2="88"/>
+    <line x1="470" y1="50" x2="470" y2="88"/>
+    <line x1="515" y1="50" x2="515" y2="88"/>
+    <line x1="560" y1="50" x2="560" y2="88"/>
+  </g>
+  <text class="f1_110s1_tx" x="470" y="40" text-anchor="middle">10kN/m</text>
+
+  <!-- D 點集中載重 -->
+  <line class="f1_110s1_ln" x1="650" y1="50" x2="650" y2="88" marker-end="url(#f1_110s1_am)"/>
+  <text class="f1_110s1_tx" x="650" y="40" text-anchor="middle">10kN</text>
+
+  <!-- C 滾支承 -->
+  <circle cx="560" cy="102" r="10" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <rect x="544" y="113" width="32" height="3" fill="#111"/>
+  <g class="f1_110s1_dim">
+    <line x1="544" y1="125" x2="553" y2="116"/>
+    <line x1="553" y1="125" x2="562" y2="116"/>
+    <line x1="562" y1="125" x2="571" y2="116"/>
+    <line x1="571" y1="125" x2="580" y2="116"/>
+  </g>
+  <line class="f1_110s1_ln" x1="560" y1="176" x2="560" y2="124" marker-end="url(#f1_110s1_ar)"/>
+  <text class="f1_110s1_it" x="570" y="168">R<tspan font-size="12" dy="5">C</tspan></text>
+
+  <!-- R_A -->
+  <line class="f1_110s1_ln" x1="232" y1="156" x2="232" y2="100" marker-end="url(#f1_110s1_ar)"/>
+  <text class="f1_110s1_it" x="241" y="152">R<tspan font-size="12" dy="5">A</tspan></text>
+
+  <!-- 節點標示 -->
+  <text class="f1_110s1_tx" x="206" y="118">A</text>
+  <text class="f1_110s1_tx" x="380" y="118" text-anchor="middle">B</text>
+  <text class="f1_110s1_tx" x="538" y="112" text-anchor="end">C</text>
+  <text class="f1_110s1_tx" x="650" y="116" text-anchor="middle">D</text>
+
+  <!-- 尺寸線 -->
+  <line class="f1_110s1_dim" x1="200" y1="192" x2="650" y2="192"/>
+  <g class="f1_110s1_dim">
+    <line x1="200" y1="180" x2="200" y2="202"/><line x1="194" y1="198" x2="206" y2="186"/>
+    <line x1="380" y1="180" x2="380" y2="202"/><line x1="374" y1="198" x2="386" y2="186"/>
+    <line x1="560" y1="180" x2="560" y2="202"/><line x1="554" y1="198" x2="566" y2="186"/>
+    <line x1="650" y1="180" x2="650" y2="202"/><line x1="644" y1="198" x2="656" y2="186"/>
+  </g>
+  <text class="f1_110s1_tx" x="290" y="218" text-anchor="middle">20m</text>
+  <text class="f1_110s1_tx" x="470" y="218" text-anchor="middle">20m</text>
+  <text class="f1_110s1_tx" x="605" y="218" text-anchor="middle">10m</text>
+</svg>
+
+<!-- 子圖2：桿件 BCD 分離體 -->
+<svg x="10" y="349" width="980" height="329" viewBox="0 0 700 235" overflow="visible">
+  <style>
+    .f2_110s1_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f2_110s1_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f2_110s1_dim{fill:none;stroke:#111;stroke-width:1}
+    .f2_110s1_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+    .f2_110s1_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f2_110s1_ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+    <marker id="f2_110s1_am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- H_B -->
+  <text class="f2_110s1_it" x="176" y="86">H<tspan font-size="12" dy="5">B</tspan></text>
+  <line class="f2_110s1_ln" x1="176" y1="98" x2="244" y2="98" marker-end="url(#f2_110s1_ar)"/>
+
+  <!-- 梁 BD -->
+  <line class="f2_110s1_hv" x1="250" y1="98" x2="520" y2="98"/>
+  <circle cx="250" cy="98" r="5" fill="#111"/>
+
+  <!-- 均布載重 -->
+  <line class="f2_110s1_ln" x1="250" y1="56" x2="430" y2="56"/>
+  <g class="f2_110s1_ln" marker-end="url(#f2_110s1_am)">
+    <line x1="250" y1="56" x2="250" y2="94"/>
+    <line x1="295" y1="56" x2="295" y2="94"/>
+    <line x1="340" y1="56" x2="340" y2="94"/>
+    <line x1="385" y1="56" x2="385" y2="94"/>
+    <line x1="430" y1="56" x2="430" y2="94"/>
+  </g>
+  <text class="f2_110s1_tx" x="340" y="46" text-anchor="middle">10kN/m</text>
+
+  <!-- D 點集中載重 -->
+  <line class="f2_110s1_ln" x1="520" y1="56" x2="520" y2="94" marker-end="url(#f2_110s1_am)"/>
+  <text class="f2_110s1_tx" x="520" y="46" text-anchor="middle">10kN</text>
+
+  <!-- R_B -->
+  <line class="f2_110s1_ln" x1="250" y1="164" x2="250" y2="106" marker-end="url(#f2_110s1_ar)"/>
+  <text class="f2_110s1_it" x="260" y="152">R<tspan font-size="12" dy="5">B</tspan></text>
+
+  <!-- C 滾支承 -->
+  <circle cx="430" cy="108" r="10" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <rect x="414" y="119" width="32" height="3" fill="#111"/>
+  <g class="f2_110s1_dim">
+    <line x1="414" y1="131" x2="423" y2="122"/>
+    <line x1="423" y1="131" x2="432" y2="122"/>
+    <line x1="432" y1="131" x2="441" y2="122"/>
+    <line x1="441" y1="131" x2="450" y2="122"/>
+  </g>
+  <line class="f2_110s1_ln" x1="430" y1="182" x2="430" y2="130" marker-end="url(#f2_110s1_ar)"/>
+  <text class="f2_110s1_it" x="440" y="174">R<tspan font-size="12" dy="5">C</tspan></text>
+
+  <!-- 節點標示 -->
+  <text class="f2_110s1_tx" x="236" y="122" text-anchor="end">B</text>
+  <text class="f2_110s1_tx" x="406" y="122" text-anchor="end">C</text>
+  <text class="f2_110s1_tx" x="520" y="122" text-anchor="middle">D</text>
+
+  <!-- 尺寸線 -->
+  <line class="f2_110s1_dim" x1="250" y1="198" x2="520" y2="198"/>
+  <g class="f2_110s1_dim">
+    <line x1="250" y1="186" x2="250" y2="208"/><line x1="244" y1="204" x2="256" y2="192"/>
+    <line x1="430" y1="186" x2="430" y2="208"/><line x1="424" y1="204" x2="436" y2="192"/>
+    <line x1="520" y1="186" x2="520" y2="208"/><line x1="514" y1="204" x2="526" y2="192"/>
+  </g>
+  <text class="f2_110s1_tx" x="340" y="224" text-anchor="middle">20m</text>
+  <text class="f2_110s1_tx" x="475" y="224" text-anchor="middle">10m</text>
+</svg>
+
+<!-- 子圖3：剪力圖 -->
+<svg x="10" y="688" width="980" height="448" viewBox="0 0 700 320" overflow="visible">
+  <style>
+    .f3_110s1_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linejoin:miter}
+    .f3_110s1_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f3_110s1_dim{fill:none;stroke:#111;stroke-width:1}
+    .f3_110s1_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+    .f3_110s1_cap{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:21px;fill:#111}
+  </style>
+
+  <!-- 上方尺寸線 9.5m / 10.5m -->
+  <line class="f3_110s1_dim" x1="250" y1="40" x2="430" y2="40"/>
+  <g class="f3_110s1_dim">
+    <line x1="250" y1="30" x2="250" y2="50"/><line x1="244" y1="47" x2="256" y2="35"/>
+    <line x1="335" y1="30" x2="335" y2="50"/><line x1="329" y1="47" x2="341" y2="35"/>
+    <line x1="430" y1="30" x2="430" y2="50"/><line x1="424" y1="47" x2="436" y2="35"/>
+  </g>
+  <text class="f3_110s1_tx" x="292" y="66" text-anchor="middle">9.5m</text>
+  <text class="f3_110s1_tx" x="382" y="66" text-anchor="middle">10.5m</text>
+
+  <!-- 剪力曲線 -->
+  <path class="f3_110s1_ln" d="M 70,130 L 70,70 L 250,70 L 430,196 L 430,124 L 520,124 L 520,130"/>
+  <line class="f3_110s1_hv" x1="70" y1="130" x2="520" y2="130"/>
+  <circle cx="250" cy="130" r="5" fill="#111"/>
+
+  <text class="f3_110s1_tx" x="62" y="76" text-anchor="end">95</text>
+  <text class="f3_110s1_tx" x="440" y="210">105</text>
+  <text class="f3_110s1_tx" x="464" y="116" text-anchor="middle">10</text>
+  <text class="f3_110s1_tx" x="160" y="106" text-anchor="middle">＋</text>
+  <text class="f3_110s1_tx" x="292" y="116" text-anchor="middle">＋</text>
+  <text class="f3_110s1_tx" x="394" y="150" text-anchor="middle">－</text>
+  <text class="f3_110s1_tx" x="490" y="132" text-anchor="middle" font-size="12">＋</text>
+
+  <text class="f3_110s1_tx" x="70" y="154" text-anchor="middle">A</text>
+  <text class="f3_110s1_tx" x="250" y="154" text-anchor="middle">B</text>
+  <text class="f3_110s1_tx" x="440" y="154">C</text>
+  <text class="f3_110s1_tx" x="520" y="154" text-anchor="middle">D</text>
+
+  <!-- 下方尺寸線 -->
+  <line class="f3_110s1_dim" x1="70" y1="245" x2="520" y2="245"/>
+  <g class="f3_110s1_dim">
+    <line x1="70" y1="233" x2="70" y2="255"/><line x1="64" y1="251" x2="76" y2="239"/>
+    <line x1="250" y1="233" x2="250" y2="255"/><line x1="244" y1="251" x2="256" y2="239"/>
+    <line x1="430" y1="233" x2="430" y2="255"/><line x1="424" y1="251" x2="436" y2="239"/>
+    <line x1="520" y1="233" x2="520" y2="255"/><line x1="514" y1="251" x2="526" y2="239"/>
+  </g>
+  <text class="f3_110s1_tx" x="160" y="271" text-anchor="middle">20m</text>
+  <text class="f3_110s1_tx" x="340" y="271" text-anchor="middle">20m</text>
+  <text class="f3_110s1_tx" x="475" y="271" text-anchor="middle">10m</text>
+
+  <text class="f3_110s1_cap" x="295" y="308" text-anchor="middle">剪力圖（順時為正,單位kN）</text>
+</svg>
+
+<!-- 子圖4：彎矩圖 -->
+<svg x="10" y="1146" width="980" height="539" viewBox="0 0 700 385" overflow="visible">
+  <style>
+    .f4_110s1_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f4_110s1_hv{fill:none;stroke:#111;stroke-width:2.6}
+    .f4_110s1_dim{fill:none;stroke:#111;stroke-width:1}
+    .f4_110s1_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+    .f4_110s1_cap{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:21px;fill:#111}
+  </style>
+
+  <!-- 上方尺寸線 9.5m / 10.5m -->
+  <line class="f4_110s1_dim" x1="250" y1="22" x2="430" y2="22"/>
+  <g class="f4_110s1_dim">
+    <line x1="250" y1="12" x2="250" y2="32"/><line x1="244" y1="29" x2="256" y2="17"/>
+    <line x1="335" y1="12" x2="335" y2="32"/><line x1="329" y1="29" x2="341" y2="17"/>
+    <line x1="430" y1="12" x2="430" y2="32"/><line x1="424" y1="29" x2="436" y2="17"/>
+  </g>
+  <text class="f4_110s1_tx" x="292" y="46" text-anchor="middle">9.5m</text>
+  <text class="f4_110s1_tx" x="382" y="46" text-anchor="middle">10.5m</text>
+  <text class="f4_110s1_tx" x="340" y="70" text-anchor="middle">451.25</text>
+
+  <!-- 彎矩曲線 -->
+  <line class="f4_110s1_hv" x1="70" y1="120" x2="520" y2="120"/>
+  <path class="f4_110s1_ln" d="M 70,120 L 70,240 L 250,120"/>
+  <path class="f4_110s1_ln" d="M 250,120 Q 340,31.6 430,129.3 L 520,120"/>
+  <circle cx="250" cy="120" r="5" fill="#111"/>
+
+  <text class="f4_110s1_tx" x="62" y="142" text-anchor="end">A</text>
+  <text class="f4_110s1_tx" x="250" y="146" text-anchor="middle">B</text>
+  <text class="f4_110s1_tx" x="66" y="264">1900</text>
+  <text class="f4_110s1_tx" x="455" y="148" text-anchor="middle">100</text>
+  <text class="f4_110s1_tx" x="455" y="174" text-anchor="middle">C</text>
+  <text class="f4_110s1_tx" x="522" y="142">D</text>
+
+  <!-- 下方尺寸線 -->
+  <line class="f4_110s1_dim" x1="70" y1="300" x2="520" y2="300"/>
+  <g class="f4_110s1_dim">
+    <line x1="70" y1="288" x2="70" y2="310"/><line x1="64" y1="306" x2="76" y2="294"/>
+    <line x1="250" y1="288" x2="250" y2="310"/><line x1="244" y1="306" x2="256" y2="294"/>
+    <line x1="430" y1="288" x2="430" y2="310"/><line x1="424" y1="306" x2="436" y2="294"/>
+    <line x1="520" y1="288" x2="520" y2="310"/><line x1="514" y1="306" x2="526" y2="294"/>
+  </g>
+  <text class="f4_110s1_tx" x="160" y="326" text-anchor="middle">20m</text>
+  <text class="f4_110s1_tx" x="340" y="326" text-anchor="middle">20m</text>
+  <text class="f4_110s1_tx" x="475" y="326" text-anchor="middle">10m</text>
+
+  <text class="f4_110s1_cap" x="295" y="366" text-anchor="middle">彎矩圖（繪於壓力側,單位kN-m）</text>
+</svg>
+</svg>

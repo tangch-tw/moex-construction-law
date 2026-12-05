@@ -1,0 +1,74 @@
+<svg width="1000" height="392" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 392" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>
+  .f1_109ses3_bd{fill:none;stroke:#111;stroke-width:1.5}
+  .f1_109ses3_tr{fill:none;stroke:#111;stroke-width:2.2}
+  .f1_109ses3_dm{fill:none;stroke:#111;stroke-width:1.2}
+  .f1_109ses3_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+</style>
+
+<text class="f1_109ses3_lb" font-size="22" x="79" y="24">桁架天橋結構物簡單示意如圖：</text>
+
+<g class="f1_109ses3_bd">
+  <line x1="264" y1="47" x2="264" y2="371"/>
+  <line x1="347" y1="47" x2="347" y2="371"/>
+  <line x1="264" y1="47" x2="347" y2="47"/>
+  <line x1="264" y1="87" x2="347" y2="87"/>
+  <line x1="264" y1="128" x2="347" y2="128"/>
+  <line x1="264" y1="168" x2="347" y2="168"/>
+  <line x1="264" y1="209" x2="347" y2="209"/>
+  <line x1="264" y1="249" x2="347" y2="249"/>
+  <line x1="264" y1="290" x2="347" y2="290"/>
+  <line x1="264" y1="330" x2="347" y2="330"/>
+
+  <line x1="494" y1="171" x2="494" y2="371"/>
+  <line x1="628" y1="171" x2="628" y2="371"/>
+  <line x1="494" y1="171" x2="628" y2="171"/>
+  <line x1="494" y1="211" x2="628" y2="211"/>
+  <line x1="494" y1="251" x2="628" y2="251"/>
+  <line x1="494" y1="291" x2="628" y2="291"/>
+  <line x1="494" y1="331" x2="628" y2="331"/>
+
+  <line x1="178" y1="371" x2="765" y2="371"/>
+</g>
+
+<g class="f1_109ses3_tr">
+  <line x1="343" y1="213" x2="498" y2="213"/>
+  <line x1="343" y1="244" x2="498" y2="244"/>
+  <line x1="343" y1="213" x2="343" y2="244"/>
+  <line x1="366" y1="213" x2="366" y2="244"/>
+  <line x1="393" y1="213" x2="393" y2="244"/>
+  <line x1="420" y1="213" x2="420" y2="244"/>
+  <line x1="447" y1="213" x2="447" y2="244"/>
+  <line x1="474" y1="213" x2="474" y2="244"/>
+  <line x1="498" y1="213" x2="498" y2="244"/>
+  <line x1="343" y1="244" x2="366" y2="213"/>
+  <line x1="366" y1="213" x2="393" y2="244"/>
+  <line x1="393" y1="244" x2="420" y2="213"/>
+  <line x1="420" y1="213" x2="447" y2="244"/>
+  <line x1="447" y1="244" x2="474" y2="213"/>
+  <line x1="474" y1="213" x2="498" y2="244"/>
+</g>
+
+<g class="f1_109ses3_dm">
+  <line x1="222" y1="46" x2="222" y2="191"/>
+  <line x1="222" y1="226" x2="222" y2="371"/>
+  <line x1="222" y1="46" x2="242" y2="46"/>
+  <line x1="213" y1="38" x2="232" y2="55"/>
+  <line x1="213" y1="363" x2="232" y2="380"/>
+
+  <line x1="665" y1="171" x2="665" y2="255"/>
+  <line x1="665" y1="290" x2="665" y2="371"/>
+  <line x1="656" y1="171" x2="665" y2="171"/>
+  <line x1="656" y1="162" x2="675" y2="180"/>
+  <line x1="656" y1="363" x2="675" y2="380"/>
+</g>
+
+<g class="f1_109ses3_lb">
+  <text font-size="18" x="220" y="215" text-anchor="middle">8層樓</text>
+  <text font-size="18" x="663" y="279" text-anchor="middle">5層樓</text>
+  <text font-size="19" x="422" y="266" text-anchor="middle">桁架天橋</text>
+  <text font-size="26" x="302" y="321" text-anchor="middle">A</text>
+  <text font-size="26" x="570" y="323" text-anchor="middle">B</text>
+</g>
+</svg>

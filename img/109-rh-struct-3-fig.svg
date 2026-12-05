@@ -1,0 +1,173 @@
+<svg width="1000" height="818" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 818" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>
+  .r_109rhs3_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+</style>
+
+<svg x="20" y="20" width="960" height="778" viewBox="247 1 707 573" overflow="visible">
+<text class="r_109rhs3_lb" font-size="22" x="464" y="559" text-anchor="middle">RC柱縱向鋼筋與橫向鋼筋配置示意</text>
+<text class="r_109rhs3_lb" font-size="22" x="851" y="559" text-anchor="middle">RC柱軸壓破壞示意</text>
+
+<!-- 子圖1：斷面與立面配筋示意 -->
+<svg x="280" y="10" width="420" height="530" viewBox="280 10 420 530" overflow="visible">
+  <style>
+    .f1_109rhs3_ln{fill:none;stroke:#111;stroke-width:1.4}
+    .f1_109rhs3_tn{fill:none;stroke:#111;stroke-width:0.9}
+    .f1_109rhs3_bar{fill:none;stroke:#111;stroke-width:3}
+    .f1_109rhs3_hp{fill:none;stroke:#4a4a4a;stroke-width:2.6}
+    .f1_109rhs3_dot{fill:#4a4a4a;stroke:#111;stroke-width:0.8}
+    .f1_109rhs3_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+
+  <!-- 方形斷面 -->
+  <rect class="f1_109rhs3_tn" x="302" y="50" width="99" height="94"/>
+  <rect class="f1_109rhs3_hp" x="312" y="60" width="78" height="74"/>
+  <g class="f1_109rhs3_dot">
+    <circle cx="312" cy="60" r="3.6"/><circle cx="351" cy="60" r="3.6"/><circle cx="390" cy="60" r="3.6"/>
+    <circle cx="312" cy="97" r="3.6"/><circle cx="390" cy="97" r="3.6"/>
+    <circle cx="312" cy="134" r="3.6"/><circle cx="351" cy="134" r="3.6"/><circle cx="390" cy="134" r="3.6"/>
+  </g>
+  <!-- 圓形斷面 -->
+  <circle class="f1_109rhs3_tn" cx="558" cy="101" r="55"/>
+  <circle class="f1_109rhs3_hp" cx="558" cy="101" r="45"/>
+  <g class="f1_109rhs3_dot">
+    <circle cx="566" cy="57" r="3.6"/><circle cx="595" cy="75" r="3.6"/>
+    <circle cx="603" cy="105" r="3.6"/><circle cx="586" cy="136" r="3.6"/>
+    <circle cx="552" cy="146" r="3.6"/><circle cx="523" cy="129" r="3.6"/>
+    <circle cx="513" cy="98" r="3.6"/><circle cx="529" cy="66" r="3.6"/>
+  </g>
+  <!-- 標註：柱外圍混凝土 -->
+  <text class="f1_109rhs3_lb" font-size="15" x="475" y="25" text-anchor="middle">柱外圍混凝土</text>
+  <line class="f1_109rhs3_tn" x1="439" y1="33" x2="401" y2="57"/>
+  <line class="f1_109rhs3_tn" x1="510" y1="33" x2="543" y2="59"/>
+  <!-- 標註：箍筋（橫向鋼筋）上 -->
+  <text class="f1_109rhs3_lb" font-size="15" x="460" y="118" text-anchor="middle">箍筋（橫向鋼筋）</text>
+  <line class="f1_109rhs3_tn" x1="392" y1="82" x2="446" y2="100"/>
+  <line class="f1_109rhs3_tn" x1="526" y1="76" x2="484" y2="96"/>
+  <!-- 標註：主筋（縱向鋼筋） -->
+  <text class="f1_109rhs3_lb" font-size="15" x="488" y="183" text-anchor="middle">主筋（縱向鋼筋）</text>
+  <line class="f1_109rhs3_tn" x1="443" y1="166" x2="392" y2="138"/>
+  <line class="f1_109rhs3_tn" x1="512" y1="158" x2="533" y2="122"/>
+  <line class="f1_109rhs3_tn" x1="455" y1="190" x2="391" y2="260"/>
+  <line class="f1_109rhs3_tn" x1="494" y1="196" x2="526" y2="250"/>
+  <!-- 標註：箍筋（橫向鋼筋）下 -->
+  <text class="f1_109rhs3_lb" font-size="15" x="459" y="295" text-anchor="middle">箍筋（橫向鋼筋）</text>
+  <line class="f1_109rhs3_tn" x1="440" y1="303" x2="375" y2="336"/>
+  <line class="f1_109rhs3_tn" x1="490" y1="306" x2="528" y2="318"/>
+
+  <!-- 橫箍筋柱立面 -->
+  <polyline class="f1_109rhs3_tn" points="257,237 344,237 344,229 360,244 360,237 446,237"/>
+  <polyline class="f1_109rhs3_tn" points="257,468 344,468 344,476 360,461 360,468 446,468"/>
+  <line class="f1_109rhs3_tn" x1="305" y1="237" x2="305" y2="468"/>
+  <line class="f1_109rhs3_tn" x1="400" y1="237" x2="400" y2="468"/>
+  <line class="f1_109rhs3_bar" x1="312" y1="237" x2="312" y2="468"/>
+  <line class="f1_109rhs3_bar" x1="352" y1="237" x2="352" y2="468"/>
+  <line class="f1_109rhs3_bar" x1="390" y1="237" x2="390" y2="468"/>
+  <g class="f1_109rhs3_ln">
+    <line x1="312" y1="244" x2="390" y2="244"/>
+    <line x1="312" y1="275" x2="390" y2="275"/>
+    <line x1="312" y1="306" x2="390" y2="306"/>
+    <line x1="312" y1="337" x2="390" y2="337"/>
+    <line x1="312" y1="369" x2="390" y2="369"/>
+    <line x1="312" y1="400" x2="390" y2="400"/>
+    <line x1="312" y1="431" x2="390" y2="431"/>
+    <line x1="312" y1="462" x2="390" y2="462"/>
+  </g>
+  <text class="f1_109rhs3_lb" font-size="22" x="353" y="510" text-anchor="middle">橫箍筋柱</text>
+
+  <!-- 螺箍筋柱立面 -->
+  <polyline class="f1_109rhs3_tn" points="501,237 551,237 551,229 569,244 569,237 620,237"/>
+  <polyline class="f1_109rhs3_tn" points="501,468 551,468 551,476 569,461 569,468 620,468"/>
+  <line class="f1_109rhs3_tn" x1="512" y1="237" x2="512" y2="468"/>
+  <line class="f1_109rhs3_tn" x1="607" y1="237" x2="607" y2="468"/>
+  <line class="f1_109rhs3_bar" x1="523" y1="237" x2="523" y2="468"/>
+  <line class="f1_109rhs3_bar" x1="596" y1="237" x2="596" y2="468"/>
+  <g class="f1_109rhs3_ln">
+    <line x1="596" y1="242" x2="523" y2="273"/>
+    <line x1="596" y1="304" x2="523" y2="335"/>
+    <line x1="596" y1="367" x2="523" y2="398"/>
+    <line x1="596" y1="429" x2="523" y2="460"/>
+    <line x1="523" y1="273" x2="596" y2="304" stroke-dasharray="9 7"/>
+    <line x1="523" y1="335" x2="596" y2="367" stroke-dasharray="9 7"/>
+    <line x1="523" y1="398" x2="596" y2="429" stroke-dasharray="9 7"/>
+  </g>
+  <text class="f1_109rhs3_lb" font-size="22" x="567" y="510" text-anchor="middle">螺箍筋柱</text>
+</svg>
+
+<!-- 子圖2：螺箍筋圍束力示意 -->
+<svg x="710" y="40" width="290" height="140" viewBox="710 40 290 140" overflow="visible">
+  <defs>
+    <marker id="f2_109rhs3_ah" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.5 L7,3.5 L0,6.5 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f2_109rhs3_ln{fill:none;stroke:#111;stroke-width:1.8}
+    .f2_109rhs3_tn{fill:none;stroke:#111;stroke-width:1}
+    .f2_109rhs3_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <path class="f2_109rhs3_ln" d="M777,97 A40,40 0 0,1 857,97"/>
+  <line class="f2_109rhs3_ln" x1="777" y1="97" x2="857" y2="97" stroke-width="1.2"/>
+  <text class="f2_109rhs3_lb" font-size="14" x="746" y="62">螺箍筋</text>
+  <text class="f2_109rhs3_lb" font-size="14" x="817" y="89" text-anchor="middle">核心混凝土</text>
+  <g class="f2_109rhs3_tn" stroke-dasharray="3 2" marker-end="url(#f2_109rhs3_ah)">
+    <line x1="782" y1="113" x2="782" y2="100"/>
+    <line x1="791" y1="113" x2="791" y2="100"/>
+    <line x1="800" y1="113" x2="800" y2="100"/>
+    <line x1="809" y1="113" x2="809" y2="100"/>
+    <line x1="818" y1="113" x2="818" y2="100"/>
+    <line x1="827" y1="113" x2="827" y2="100"/>
+    <line x1="836" y1="113" x2="836" y2="100"/>
+    <line x1="845" y1="113" x2="845" y2="100"/>
+    <line x1="853" y1="113" x2="853" y2="100"/>
+  </g>
+  <line class="f2_109rhs3_tn" x1="777" y1="99" x2="777" y2="126" marker-end="url(#f2_109rhs3_ah)"/>
+  <line class="f2_109rhs3_tn" x1="857" y1="99" x2="857" y2="126" marker-end="url(#f2_109rhs3_ah)"/>
+  <text class="f2_109rhs3_lb" font-size="14" x="818" y="124" text-anchor="middle">側向力</text>
+  <text class="f2_109rhs3_lb" font-size="14" x="780" y="144" text-anchor="middle">箍筋拉力</text>
+  <text class="f2_109rhs3_lb" font-size="14" x="780" y="161" text-anchor="middle">（圍束力）</text>
+  <text class="f2_109rhs3_lb" font-size="14" x="868" y="144" text-anchor="middle">箍筋拉力</text>
+  <text class="f2_109rhs3_lb" font-size="14" x="868" y="161" text-anchor="middle">（圍束力）</text>
+</svg>
+
+<!-- 子圖3：RC柱軸壓破壞示意 -->
+<svg x="650" y="225" width="350" height="260" viewBox="650 225 350 260" overflow="visible">
+  <style>
+    .f3_109rhs3_ln{fill:none;stroke:#111;stroke-width:1.4}
+    .f3_109rhs3_tn{fill:none;stroke:#111;stroke-width:0.9}
+    .f3_109rhs3_bar{fill:none;stroke:#111;stroke-width:3}
+    .f3_109rhs3_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <polyline class="f3_109rhs3_tn" points="762,237 803,237 803,229 821,244 821,237 865,237"/>
+  <polyline class="f3_109rhs3_tn" points="762,468 803,468 803,476 821,461 821,468 865,468"/>
+  <!-- 殘存之外圍混凝土面（中段剝落） -->
+  <line class="f3_109rhs3_tn" x1="771" y1="237" x2="771" y2="296"/>
+  <line class="f3_109rhs3_tn" x1="771" y1="388" x2="771" y2="468"/>
+  <line class="f3_109rhs3_tn" x1="865" y1="237" x2="865" y2="310"/>
+  <line class="f3_109rhs3_tn" x1="865" y1="410" x2="865" y2="468"/>
+  <!-- 挫屈之主筋 -->
+  <path class="f3_109rhs3_bar" d="M781,237 L781,290 C776,301 786,310 779,322 C773,334 784,344 778,356 C773,368 785,377 780,390 C776,400 783,409 781,418 L781,468"/>
+  <path class="f3_109rhs3_bar" d="M855,237 L855,296 C862,308 851,318 859,330 C865,342 853,352 860,364 C866,376 853,386 858,398 C861,408 854,414 855,422 L855,468"/>
+  <!-- 螺箍筋 -->
+  <g class="f3_109rhs3_ln">
+    <line x1="855" y1="243" x2="781" y2="274"/>
+    <line x1="855" y1="305" x2="781" y2="336"/>
+    <line x1="855" y1="368" x2="781" y2="399"/>
+    <line x1="855" y1="430" x2="781" y2="461"/>
+    <line x1="781" y1="274" x2="855" y2="305" stroke-dasharray="9 7"/>
+    <line x1="781" y1="336" x2="855" y2="368" stroke-dasharray="9 7"/>
+    <line x1="781" y1="399" x2="855" y2="430" stroke-dasharray="9 7"/>
+  </g>
+  <!-- 剪力斜裂 -->
+  <line class="f3_109rhs3_tn" x1="796" y1="317" x2="814" y2="352"/>
+  <line class="f3_109rhs3_tn" x1="840" y1="317" x2="823" y2="359"/>
+  <!-- 標註 -->
+  <text class="f3_109rhs3_lb" font-size="15" x="772" y="314" text-anchor="end">外圍混凝土剝落</text>
+  <text class="f3_109rhs3_lb" font-size="15" x="767" y="354" text-anchor="end">核心混凝土</text>
+  <text class="f3_109rhs3_lb" font-size="15" x="772" y="373" text-anchor="end">壓碎或剪力斜裂</text>
+  <line class="f3_109rhs3_tn" x1="756" y1="363" x2="794" y2="350"/>
+  <text class="f3_109rhs3_lb" font-size="15" x="866" y="339">主筋挫屈</text>
+  <text class="f3_109rhs3_lb" font-size="15" x="866" y="368">箍筋降伏</text>
+</svg>
+</svg>
+</svg>

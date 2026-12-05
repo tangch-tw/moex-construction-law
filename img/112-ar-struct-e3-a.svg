@@ -1,0 +1,158 @@
+<svg width="1000" height="950" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 950" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="30" y="15" width="940" height="459.6" viewBox="0 0 900 440" overflow="visible">
+  <style>
+    .f1_e3t_ln{fill:none;stroke:#111;stroke-width:1.8;stroke-linecap:square}
+    .f1_e3t_dim{fill:none;stroke:#111;stroke-width:1.1}
+    .f1_e3t_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+    .f1_e3t_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f1_e3t_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+    <marker id="f1_e3t_as" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- ===== 左：整體構架 ABCDEF ===== -->
+  <line class="f1_e3t_ln" x1="106" y1="82" x2="286" y2="82"/>
+  <line class="f1_e3t_ln" x1="106" y1="82" x2="106" y2="350"/>
+  <line class="f1_e3t_ln" x1="286" y1="82" x2="286" y2="218"/>
+  <line class="f1_e3t_ln" x1="286" y1="218" x2="467" y2="218"/>
+  <text class="f1_e3t_tx" x="102" y="76" text-anchor="end">B</text>
+  <text class="f1_e3t_tx" x="280" y="106" text-anchor="end">C</text>
+  <text class="f1_e3t_tx" x="278" y="212" text-anchor="end">D</text>
+  <text class="f1_e3t_tx" x="376" y="210" text-anchor="middle">E</text>
+  <text class="f1_e3t_tx" x="474" y="236">F</text>
+  <text class="f1_e3t_tx" x="122" y="344">A</text>
+
+  <!-- D 鉸接點 -->
+  <circle cx="286" cy="218" r="5" fill="#fff" stroke="#111" stroke-width="1.6"/>
+
+  <!-- 20kN 集中載重於 C -->
+  <text class="f1_e3t_it" x="286" y="28" text-anchor="middle">20kN</text>
+  <line class="f1_e3t_ln" x1="286" y1="38" x2="286" y2="78" marker-end="url(#f1_e3t_ar)"/>
+
+  <!-- 10kN 集中載重於 F -->
+  <text class="f1_e3t_it" x="462" y="162" text-anchor="middle">10kN</text>
+  <line class="f1_e3t_ln" x1="467" y1="172" x2="467" y2="214" marker-end="url(#f1_e3t_ar)"/>
+
+  <!-- E 滾支承 -->
+  <circle cx="376" cy="229" r="11" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <rect x="358" y="240" width="36" height="3" fill="#111"/>
+  <g class="f1_e3t_dim">
+    <line x1="358" y1="254" x2="369" y2="243"/><line x1="367" y1="254" x2="378" y2="243"/>
+    <line x1="376" y1="254" x2="387" y2="243"/><line x1="385" y1="254" x2="394" y2="244"/>
+  </g>
+  <line class="f1_e3t_ln" x1="376" y1="292" x2="376" y2="246" marker-end="url(#f1_e3t_ar)"/>
+  <text class="f1_e3t_it" x="370" y="286" text-anchor="end">R<tspan font-size="13" dy="5">E</tspan></text>
+
+  <!-- A 固定端與反力 -->
+  <rect x="90" y="348" width="32" height="3" fill="#111"/>
+  <g class="f1_e3t_dim">
+    <line x1="90" y1="364" x2="103" y2="351"/><line x1="100" y1="364" x2="113" y2="351"/>
+    <line x1="110" y1="364" x2="122" y2="352"/><line x1="92" y1="361" x2="102" y2="351"/>
+  </g>
+  <line class="f1_e3t_ln" x1="128" y1="352" x2="168" y2="352" marker-end="url(#f1_e3t_ar)"/>
+  <text class="f1_e3t_it" x="176" y="358">H<tspan font-size="13" dy="5">A</tspan></text>
+  <line class="f1_e3t_ln" x1="106" y1="404" x2="106" y2="352" marker-end="url(#f1_e3t_ar)"/>
+  <text class="f1_e3t_it" x="106" y="424" text-anchor="middle">R<tspan font-size="13" dy="5">A</tspan></text>
+  <path class="f1_e3t_ln" d="M92,366 C94,388 120,394 132,376" marker-end="url(#f1_e3t_ar)"/>
+  <text class="f1_e3t_it" x="84" y="384" text-anchor="end">M<tspan font-size="13" dy="5">A</tspan></text>
+
+  <!-- 30m 高度尺寸 -->
+  <line class="f1_e3t_dim" x1="61" y1="82" x2="61" y2="350" marker-start="url(#f1_e3t_as)" marker-end="url(#f1_e3t_as)"/>
+  <line class="f1_e3t_dim" x1="54" y1="82" x2="68" y2="82"/>
+  <line class="f1_e3t_dim" x1="54" y1="350" x2="68" y2="350"/>
+  <text class="f1_e3t_it" x="50" y="222" text-anchor="end">30m</text>
+
+  <!-- 15m 高度尺寸 -->
+  <line class="f1_e3t_dim" x1="516" y1="82" x2="516" y2="218" marker-start="url(#f1_e3t_as)" marker-end="url(#f1_e3t_as)"/>
+  <line class="f1_e3t_dim" x1="509" y1="82" x2="523" y2="82"/>
+  <line class="f1_e3t_dim" x1="509" y1="218" x2="523" y2="218"/>
+  <text class="f1_e3t_it" x="530" y="156">15m</text>
+
+  <!-- 水平尺寸 20m + 10m + 10m -->
+  <line class="f1_e3t_dim" x1="106" y1="315" x2="467" y2="315" marker-start="url(#f1_e3t_as)" marker-end="url(#f1_e3t_as)"/>
+  <g class="f1_e3t_dim">
+    <line x1="106" y1="307" x2="106" y2="323"/>
+    <line x1="286" y1="307" x2="286" y2="323"/>
+    <line x1="376" y1="307" x2="376" y2="323"/>
+    <line x1="467" y1="307" x2="467" y2="323"/>
+    <path d="M282,311 L290,315 L282,319" fill="#111" stroke="none"/>
+    <path d="M290,311 L282,315 L290,319" fill="#111" stroke="none"/>
+    <path d="M372,311 L380,315 L372,319" fill="#111" stroke="none"/>
+    <path d="M380,311 L372,315 L380,319" fill="#111" stroke="none"/>
+  </g>
+  <text class="f1_e3t_it" x="196" y="306" text-anchor="middle">20m</text>
+  <text class="f1_e3t_it" x="331" y="306" text-anchor="middle">10m</text>
+  <text class="f1_e3t_it" x="421" y="306" text-anchor="middle">10m</text>
+
+  <!-- 分隔線 -->
+  <line x1="588" y1="75" x2="588" y2="435" stroke="#4a4a4a" stroke-width="1.2"/>
+
+  <!-- ===== 右：DEF 自由體 ===== -->
+  <line class="f1_e3t_ln" x1="656" y1="221" x2="828" y2="221"/>
+  <text class="f1_e3t_tx" x="742" y="212" text-anchor="middle">E</text>
+  <text class="f1_e3t_tx" x="836" y="240">F</text>
+  <line class="f1_e3t_ln" x1="656" y1="200" x2="656" y2="246" marker-end="url(#f1_e3t_ar)"/>
+  <text class="f1_e3t_it" x="650" y="268" text-anchor="middle">V<tspan font-size="13" dy="5">D</tspan></text>
+  <text class="f1_e3t_it" x="827" y="163" text-anchor="middle">10kN</text>
+  <line class="f1_e3t_ln" x1="828" y1="173" x2="828" y2="217" marker-end="url(#f1_e3t_ar)"/>
+  <circle cx="742" cy="232" r="11" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <rect x="724" y="243" width="36" height="3" fill="#111"/>
+  <g class="f1_e3t_dim">
+    <line x1="724" y1="257" x2="735" y2="246"/><line x1="733" y1="257" x2="744" y2="246"/>
+    <line x1="742" y1="257" x2="753" y2="246"/><line x1="751" y1="257" x2="760" y2="247"/>
+  </g>
+  <line class="f1_e3t_ln" x1="742" y1="295" x2="742" y2="249" marker-end="url(#f1_e3t_ar)"/>
+  <text class="f1_e3t_it" x="750" y="293">R<tspan font-size="13" dy="5">E</tspan></text>
+  <line class="f1_e3t_dim" x1="656" y1="325" x2="828" y2="325" marker-start="url(#f1_e3t_as)" marker-end="url(#f1_e3t_as)"/>
+  <g class="f1_e3t_dim">
+    <line x1="656" y1="317" x2="656" y2="333"/>
+    <line x1="742" y1="317" x2="742" y2="333"/>
+    <line x1="828" y1="317" x2="828" y2="333"/>
+    <path d="M738,321 L746,325 L738,329" fill="#111" stroke="none"/>
+    <path d="M746,321 L738,325 L746,329" fill="#111" stroke="none"/>
+  </g>
+  <text class="f1_e3t_it" x="699" y="316" text-anchor="middle">10m</text>
+  <text class="f1_e3t_it" x="785" y="316" text-anchor="middle">10m</text>
+</svg>
+<svg x="250" y="495" width="500" height="437.5" viewBox="0 0 440 385" overflow="visible">
+  <style>
+    .f2_e3b_ln{fill:none;stroke:#111;stroke-width:1.8;stroke-linecap:square}
+    .f2_e3b_dim{fill:none;stroke:#111;stroke-width:1.2}
+    .f2_e3b_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+    .f2_e3b_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f2_e3b_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- AB 桿自由體 -->
+  <line class="f2_e3b_ln" x1="88" y1="27" x2="88" y2="301"/>
+  <text class="f2_e3b_tx" x="100" y="48">B</text>
+  <text class="f2_e3b_tx" x="100" y="296">A</text>
+  <text class="f2_e3b_it" x="78" y="178" text-anchor="end">30m</text>
+
+  <!-- B 端彎矩 200 -->
+  <path class="f2_e3b_ln" d="M66,22 C78,10 104,10 118,22" marker-end="url(#f2_e3b_ar)"/>
+  <text class="f2_e3b_tx" x="58" y="20" text-anchor="end">200</text>
+
+  <!-- A 端軸力 10、剪力 0、彎矩 200 -->
+  <line class="f2_e3b_ln" x1="88" y1="355" x2="88" y2="299" marker-end="url(#f2_e3b_ar)"/>
+  <text class="f2_e3b_tx" x="88" y="376" text-anchor="middle">10</text>
+  <line class="f2_e3b_ln" x1="100" y1="305" x2="146" y2="305" marker-end="url(#f2_e3b_ar)"/>
+  <text class="f2_e3b_tx" x="154" y="312">0</text>
+  <path class="f2_e3b_ln" d="M64,326 C74,344 104,346 118,330" marker-end="url(#f2_e3b_ar)"/>
+  <text class="f2_e3b_tx" x="58" y="336" text-anchor="end">200</text>
+
+  <!-- 剪力圖 V（全桿為零） -->
+  <line class="f2_e3b_ln" x1="223" y1="28" x2="223" y2="316"/>
+  <text class="f2_e3b_it" x="0" y="0" transform="translate(217,340) rotate(-90)">V</text>
+
+  <!-- 彎矩圖 M（定值 200） -->
+  <rect class="f2_e3b_ln" x="330" y="27" width="45" height="273"/>
+  <text class="f2_e3b_it" x="0" y="0" transform="translate(326,322) rotate(-90)">M</text>
+  <text class="f2_e3b_tx" x="382" y="306">200</text>
+  <text class="f2_e3b_tx" x="396" y="62">彎<tspan x="396" dy="30">矩</tspan><tspan x="396" dy="30">繪</tspan><tspan x="396" dy="30">在</tspan><tspan x="396" dy="30">受</tspan><tspan x="396" dy="30">壓</tspan><tspan x="396" dy="30">側</tspan></text>
+</svg>
+</svg>

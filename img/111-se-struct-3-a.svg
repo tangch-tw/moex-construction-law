@@ -1,0 +1,127 @@
+<svg width="1000" height="358" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 358" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="20" y="15" width="470" height="324.5" viewBox="0 0 420 290" overflow="visible">
+  <style>
+    .f1_s3a_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f1_s3a_dim{fill:none;stroke:#111;stroke-width:1}
+    .f1_s3a_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .f1_s3a_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111;font-style:italic}
+    .f1_s3a_cap{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111}
+  </style>
+  <defs>
+    <marker id="f1_s3a_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 剛性梁 EI=∞ -->
+  <rect x="93" y="66" width="182" height="12" fill="#4a4a4a" stroke="#111" stroke-width="1.4"/>
+  <text class="f1_s3a_it" x="190" y="48" text-anchor="middle">EI = ∞</text>
+
+  <!-- 柱 -->
+  <rect class="f1_s3a_ln" x="96" y="78" width="8" height="152"/>
+  <rect class="f1_s3a_ln" x="266" y="78" width="8" height="152"/>
+  <text class="f1_s3a_it" x="74" y="158" text-anchor="end">EI</text>
+  <text class="f1_s3a_it" x="232" y="158" text-anchor="end">EI</text>
+
+  <!-- 側向力 P -->
+  <text class="f1_s3a_tx" x="44" y="40" text-anchor="middle">P</text>
+  <path d="M40,66 L76,66 L76,60 L94,72 L76,84 L76,78 L40,78 Z" fill="#111"/>
+
+  <!-- 側移 Δ -->
+  <line class="f1_s3a_dim" x1="252" y1="50" x2="300" y2="50" marker-end="url(#f1_s3a_ar)"/>
+  <text class="f1_s3a_it" x="308" y="57">Δ</text>
+
+  <!-- 節點代號 -->
+  <text class="f1_s3a_it" x="112" y="102">B</text>
+  <text class="f1_s3a_it" x="248" y="102">D</text>
+  <text class="f1_s3a_it" x="112" y="222">A</text>
+  <text class="f1_s3a_it" x="248" y="222">C</text>
+
+  <!-- 地盤（固定端） -->
+  <rect x="20" y="230" width="341" height="3" fill="#111"/>
+  <g class="f1_s3a_dim">
+    <line x1="22" y1="245" x2="34" y2="233"/><line x1="40" y1="245" x2="52" y2="233"/>
+    <line x1="58" y1="245" x2="70" y2="233"/><line x1="76" y1="245" x2="88" y2="233"/>
+    <line x1="94" y1="245" x2="106" y2="233"/><line x1="112" y1="245" x2="124" y2="233"/>
+    <line x1="130" y1="245" x2="142" y2="233"/><line x1="148" y1="245" x2="160" y2="233"/>
+    <line x1="166" y1="245" x2="178" y2="233"/><line x1="184" y1="245" x2="196" y2="233"/>
+    <line x1="202" y1="245" x2="214" y2="233"/><line x1="220" y1="245" x2="232" y2="233"/>
+    <line x1="238" y1="245" x2="250" y2="233"/><line x1="256" y1="245" x2="268" y2="233"/>
+    <line x1="274" y1="245" x2="286" y2="233"/><line x1="292" y1="245" x2="304" y2="233"/>
+    <line x1="310" y1="245" x2="322" y2="233"/><line x1="328" y1="245" x2="340" y2="233"/>
+    <line x1="346" y1="245" x2="358" y2="233"/>
+  </g>
+
+  <!-- 高度 L -->
+  <line class="f1_s3a_dim" x1="305" y1="78" x2="305" y2="230" marker-start="url(#f1_s3a_ar)" marker-end="url(#f1_s3a_ar)"/>
+  <line class="f1_s3a_dim" x1="297" y1="78" x2="313" y2="78"/>
+  <line class="f1_s3a_dim" x1="297" y1="230" x2="313" y2="230"/>
+  <text class="f1_s3a_it" x="320" y="160">L</text>
+
+  <text class="f1_s3a_cap" x="190" y="278" text-anchor="middle">設計時之構架系統</text>
+</svg>
+<svg x="510" y="15" width="470" height="324.5" viewBox="0 0 420 290" overflow="visible">
+  <style>
+    .f2_s3b_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .f2_s3b_dim{fill:none;stroke:#111;stroke-width:1}
+    .f2_s3b_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .f2_s3b_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111;font-style:italic}
+    .f2_s3b_cap{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111}
+  </style>
+  <defs>
+    <marker id="f2_s3b_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+    <pattern id="f2_s3b_brick" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="14" height="14" fill="#4a4a4a" fill-opacity="0.28"/>
+      <path d="M0,0 L0,14 M0,0 L14,0" fill="none" stroke="#111" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+
+  <!-- 剛性梁 EI=∞ -->
+  <rect x="90" y="66" width="182" height="12" fill="#4a4a4a" stroke="#111" stroke-width="1.4"/>
+  <text class="f2_s3b_it" x="187" y="48" text-anchor="middle">EI = ∞</text>
+
+  <!-- 磚牆（填充牆） -->
+  <rect x="18" y="179" width="169" height="51" fill="url(#f2_s3b_brick)" stroke="#111" stroke-width="1.2"/>
+
+  <!-- 柱 -->
+  <rect class="f2_s3b_ln" x="93" y="78" width="8" height="152" fill="#fff"/>
+  <rect class="f2_s3b_ln" x="263" y="78" width="8" height="152" fill="#fff"/>
+
+  <!-- 側向力 P -->
+  <text class="f2_s3b_tx" x="41" y="40" text-anchor="middle">P</text>
+  <path d="M37,66 L73,66 L73,60 L91,72 L73,84 L73,78 L37,78 Z" fill="#111"/>
+
+  <!-- 側移 Δ -->
+  <line class="f2_s3b_dim" x1="249" y1="50" x2="297" y2="50" marker-end="url(#f2_s3b_ar)"/>
+  <text class="f2_s3b_it" x="305" y="57">Δ</text>
+
+  <!-- 節點代號 -->
+  <text class="f2_s3b_it" x="108" y="102">B</text>
+  <text class="f2_s3b_it" x="245" y="102">D</text>
+  <text class="f2_s3b_it" x="67" y="158" font-weight="bold" text-anchor="end">A'</text>
+  <text class="f2_s3b_it" x="245" y="222">C</text>
+
+  <!-- 地盤 -->
+  <rect x="17" y="230" width="341" height="3" fill="#111"/>
+  <g class="f2_s3b_dim">
+    <line x1="19" y1="245" x2="31" y2="233"/><line x1="37" y1="245" x2="49" y2="233"/>
+    <line x1="55" y1="245" x2="67" y2="233"/><line x1="73" y1="245" x2="85" y2="233"/>
+    <line x1="91" y1="245" x2="103" y2="233"/><line x1="109" y1="245" x2="121" y2="233"/>
+    <line x1="127" y1="245" x2="139" y2="233"/><line x1="145" y1="245" x2="157" y2="233"/>
+    <line x1="163" y1="245" x2="175" y2="233"/><line x1="181" y1="245" x2="193" y2="233"/>
+    <line x1="199" y1="245" x2="211" y2="233"/><line x1="217" y1="245" x2="229" y2="233"/>
+    <line x1="235" y1="245" x2="247" y2="233"/><line x1="253" y1="245" x2="265" y2="233"/>
+    <line x1="271" y1="245" x2="283" y2="233"/><line x1="289" y1="245" x2="301" y2="233"/>
+    <line x1="307" y1="245" x2="319" y2="233"/><line x1="325" y1="245" x2="337" y2="233"/>
+    <line x1="343" y1="245" x2="355" y2="233"/>
+  </g>
+
+  <!-- 有效柱高 2/3 L -->
+  <line class="f2_s3b_dim" x1="131" y1="78" x2="131" y2="179" marker-start="url(#f2_s3b_ar)" marker-end="url(#f2_s3b_ar)"/>
+  <text class="f2_s3b_tx" x="140" y="122">2</text>
+  <line class="f2_s3b_dim" x1="138" y1="128" x2="152" y2="128"/>
+  <text class="f2_s3b_tx" x="140" y="146">3</text>
+  <text class="f2_s3b_it" x="157" y="136">L</text>
+
+  <text class="f2_s3b_cap" x="187" y="278" text-anchor="middle">實際完成構架系統</text>
+</svg>
+</svg>
