@@ -39,7 +39,7 @@
    "type": "申論題（作圖／計算）",
    "mode": "review",
    "question": "如圖示，兩平行桿件 AD 與 BC 長度均為 250 mm，且與鉛錘方向夾角為 θ = 30°，水平桿件 AB 長度為 500 mm 於中點懸掛一物體重 135 N，桿件不計重量且端點均為鉸接，求平衡時所需之水平拉力為何？（25 分）",
-   "question_image": "img/109-pu-mech-1-q.svg",
+   "question_image": "img/109-pu-mech-1-q.png",
    "answer_image": "img/109-pu-mech-1-a.png",
    "reference_answer": "以 θ 為廣義座標，採虛功原理：\n非保守力所作虛功 δW = P·δx = P·l·cosθ·δθ\n系統位能 U = −135·l·cosθ，微分得 δU = 135·l·sinθ·δθ\n依虛功原理 δW = δU，得 P·l·cosθ = 135·l·sinθ\n故 P = 135 × (sinθ / cosθ)，θ = 30° 時 P = 77.94 N。",
    "law_tags": [
@@ -93,7 +93,7 @@
    "type": "申論題（作圖／計算）",
    "mode": "review",
    "question": "如圖示，長度為 2L 之梁，A 點為鉸接、B 點為滾接，承受三角形分布力作用，試繪出其剪力圖與彎矩圖，並標示出最大、最小之剪力與彎矩大小及其位置。（25 分）",
-   "question_image": "img/109-pu-mech-2-q.svg",
+   "question_image": "img/109-pu-mech-2-q.png",
    "answer_image": "img/109-pu-mech-2-a.svg",
    "reference_answer": "分段建立負載函數後積分求剪力與彎矩函數，並依對稱性繪製 V 圖與 M 圖。\n關鍵值：剪力最大 3ω₀L/8（支承內側），端部 ω₀L/8；彎矩跨中 ω₀L²/12（正），支承處 −ω₀L²/48。\n完整列式與 V、M 圖詳參考解圖。",
    "law_tags": [
@@ -146,7 +146,7 @@
    "type": "申論題（作圖／計算）",
    "mode": "review",
    "question": "圖示桁架，於點 C 承受一水平力 P 作用，已知桿件 BD 之斷面積為 1920 mm²，楊氏係數為 200 GPa，且其伸長量不得大於 0.8 mm，求最大作用力 P 為何？（25 分）",
-   "question_image": "img/109-pu-mech-3-q.svg",
+   "question_image": "img/109-pu-mech-3-q.png",
    "answer_image": "img/109-pu-mech-3-a.png",
    "reference_answer": "BD 桿件內力 S_BD = (√61 / 5) P（拉力）\n伸長量 δ = S_BD·(√61) / (AE) = 61P / (5AE)\n代入數據 P = 5 × (0.8×10⁻³) × (1920×10⁻⁶) × (200×10⁹) / 61 = 2.518×10⁴ N。",
    "law_tags": [
