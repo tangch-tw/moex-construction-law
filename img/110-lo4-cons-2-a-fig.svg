@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="660" viewBox="0 0 1040 660" role="img"
+     aria-label="淺基礎四種型式示意：獨立基腳、聯合基腳、連續基腳、筏式基礎">
+<style>
+ .t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:21px;fill:#111}
+ .s{fill:none;stroke:#111;stroke-width:2.6;stroke-linejoin:round}
+ .c{fill:#d9d9d9;stroke:#111;stroke-width:2}
+ .g{fill:none;stroke:#bbb;stroke-width:1}
+</style>
+<rect width="1040" height="660" fill="#fff"/>
+
+<text class="t" x="40" y="34">獨立基腳（平面）</text>
+<g><rect class="g" x="40" y="52" width="200" height="150"/>
+  <rect class="s" x="60" y="66" width="160" height="122"/>
+  <rect class="c" x="126" y="112" width="30" height="30"/></g>
+
+<text class="t" x="300" y="34">獨立基腳（剖面）</text>
+<g class="s"><path d="M352,60 V130 M398,60 V130 M320,170 H430 M320,170 L352,130 H398 L430,170"/></g>
+
+<text class="t" x="600" y="34">聯合基腳</text>
+<g class="s"><path d="M620,60 V130 M662,60 V130 M760,60 V130 M802,60 V130
+  M596,172 H826 M596,172 L620,130 H802 L826,172"/></g>
+
+<text class="t" x="40" y="300">連續基腳</text>
+<g class="s"><path d="M70,320 V392 M112,320 V392 M210,320 V392 M252,320 V392 M350,320 V392 M392,320 V392
+  M44,430 H418 M44,430 L70,392 H392 L418,430"/></g>
+
+<text class="t" x="600" y="300">筏式基礎</text>
+<g class="s"><path d="M596,320 V430 M826,320 V430 M596,430 H826 M596,500 H826 M596,430 V500 M826,430 V500"/>
+  <path d="M640,430 V500 M700,430 V500 M760,430 V500"/>
+  <path d="M596,430 L640,500 M640,430 L596,500 M700,430 L760,500 M760,430 L700,500"/></g>
+
+<text class="t" x="40" y="560">說明：獨立基腳承單柱；聯合基腳以一基礎版承兩支以上之柱；</text>
+<text class="t" x="40" y="594">　　　連續基腳以連續基礎版承多支柱或牆；筏式基礎以大型基礎版</text>
+<text class="t" x="40" y="628">　　　或結合地梁及地下室牆體，承建築物所有柱或牆之載重。</text>
+</svg>
