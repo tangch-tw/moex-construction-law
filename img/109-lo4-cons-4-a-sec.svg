@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img"
+     aria-label="輕型鋼 C 型斷面與型鋼 H 型斷面之尺寸標示方式">
+<style>
+ .t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+ .n{font-family:"Times New Roman",serif;font-size:20px;fill:#111;font-style:italic}
+ .ln{fill:#d9d9d9;stroke:#111;stroke-width:1.6}
+ .d{fill:none;stroke:#111;stroke-width:1}
+</style>
+<rect width="760" height="330" fill="#fff"/>
+<text class="t" x="60" y="28">輕型鋼（冷軋型鋼）C 型斷面</text>
+<text class="t" x="450" y="28">型鋼　H 型斷面</text>
+<!-- C 型鋼 -->
+<path class="ln" d="M190,70 H120 V250 H190 V232 H138 V88 H190 Z"/>
+<g class="d">
+  <path d="M100,70 H112 M100,250 H112 M106,70 V250"/>
+  <path d="M120,268 V280 M190,268 V280 M120,274 H190"/>
+  <path d="M138,78 H190 M160,70 V88"/>
+  <path d="M196,232 H214 M196,250 H214 M205,232 V250"/>
+</g>
+<text class="n" x="78" y="166">A</text>
+<text class="n" x="150" y="298">B</text>
+<text class="n" x="166" y="68">t</text>
+<text class="n" x="220" y="248">C</text>
+<!-- H 型鋼 -->
+<path class="ln" d="M520,70 H660 V92 H602 V228 H660 V250 H520 V228 H578 V92 H520 Z"/>
+<g class="d">
+  <path d="M500,70 H512 M500,250 H512 M506,70 V250"/>
+  <path d="M520,268 V280 M660,268 V280 M520,274 H660"/>
+  <path d="M578,160 H556 M602,160 H624"/>
+  <path d="M668,70 H686 M668,92 H686 M677,70 V92"/>
+</g>
+<text class="n" x="478" y="166">A</text>
+<text class="n" x="582" y="298">B</text>
+<text class="n" x="574" y="152">t1</text>
+<text class="n" x="692" y="88">t2</text>
+</svg>
