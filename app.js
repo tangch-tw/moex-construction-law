@@ -325,6 +325,31 @@ function figHTML(src, caption){
   return '<figure class="qfig"><img src="' + esc(src) + '" alt="' + esc(caption) + '" loading="lazy">' +
          '<figcaption>' + esc(caption) + "</figcaption></figure>";
 }
+function tabHTML(t){
+  if(!t || !t.rows || !t.rows.length) return "";
+  let h = '<figure class="qtab"><table>';
+  if(t.head && t.head.length){
+    h += "<thead><tr>";
+    t.head.forEach(c => { h += "<th>" + esc(c) + "</th>"; });
+    h += "</tr></thead>";
+  }
+  h += "<tbody>";
+  t.rows.forEach(r => {
+    h += "<tr>";
+    r.forEach(c => { h += "<td>" + esc(c).replace(/\n/g, "<br>") + "</td>"; });
+    h += "</tr>";
+  });
+  h += "</tbody></table>";
+  if(t.caption) h += "<figcaption>" + esc(t.caption) + "</figcaption>";
+  return h + "</figure>";
+}
+function tabText(t){
+  const L = [];
+  if(t.caption) L.push("　" + t.caption);
+  if(t.head && t.head.length) L.push("　" + t.head.join("｜"));
+  (t.rows || []).forEach(r => L.push("　" + r.map(c => String(c).replace(/\n/g, " ")).join("｜")));
+  return L;
+}
 function renderQ(){
   if(PENDING && PENDING.fixCand){ delete PENDING.fixCand; PENDING = null; save(); }
   CUR = pick();
@@ -485,6 +510,7 @@ function submit(){
   const ab = el("afigbox"); ab.innerHTML = "";
   if(CUR.answer_image) ab.innerHTML = figHTML(CUR.answer_image, "參考解圖");
   (CUR.figures || []).filter(f => f.role === "answer").forEach(f => { ab.innerHTML += figHTML(f.file, f.caption); });
+  (CUR.answer_tables || []).forEach(t => { ab.innerHTML += tabHTML(t); });
 
   const ma = el("myAns"); ma.innerHTML = "";
   (text || "（未作答，於紙上作答）").split(/\n+/).forEach(p => {
@@ -540,6 +566,7 @@ function buildFix(q, text, pick, res, isMcq){
     qimg:q.question_image || "", afigs:[]
   };
   if(q.answer_image) f.afigs.push({file:q.answer_image, caption:"參考解圖"});
+  f.atabs = q.answer_tables || [];
   (q.figures || []).filter(x => x.role === "answer")
     .forEach(x => f.afigs.push({file:x.file, caption:x.caption || "參考解圖"}));
   (q.figures || []).filter(x => x.role === "question" && !f.qimg)
@@ -591,6 +618,7 @@ function fixHTML(){
            (f.partial ? "　（答 " + f.partial.map(x => "(" + x + ")").join(" 或 ") + " 者均給分）" : "") + "</p>";
       if(f.explanation) h += '<div class="fixexp"><b>解析</b>' +
         esc(f.explanation).replace(/\n/g, "<br>") + "</div>";
+      (f.atabs || []).forEach(t => { h += tabHTML(t); });
     } else {
       if(f.myAns) h += '<div class="fixmine"><b>你的作答</b>' +
         esc(f.myAns).replace(/\n/g, "<br>") + "</div>";
@@ -602,6 +630,7 @@ function fixHTML(){
       if(f.ref) h += '<div class="fixexp"><b>參考答案</b>' +
         esc(f.ref).replace(/\n/g, "<br>") + "</div>";
       (f.afigs || []).forEach(x => { h += figHTML(x.file, x.caption); });
+      (f.atabs || []).forEach(t => { h += tabHTML(t); });
     }
     if(f.legal) h += '<p class="fixlaw">【法源】' + esc(f.legal) + "</p>";
     h += "</article>";
@@ -625,10 +654,12 @@ function fixText(){
              (f.allc ? "　（本題一律給分）" : "") +
              (f.partial ? "　（答 " + f.partial.map(x => "(" + x + ")").join(" 或 ") + " 者均給分）" : ""));
       if(f.explanation) L.push("解析：" + f.explanation);
+      (f.atabs || []).forEach(t => tabText(t).forEach(x => L.push(x)));
     } else {
       if(f.myAns) L.push("你的作答：" + f.myAns);
       (f.missed || []).forEach(m => L.push("    未答要點：" + m));
       if(f.ref) L.push("參考答案：" + f.ref);
+      (f.atabs || []).forEach(t => tabText(t).forEach(x => L.push(x)));
       if((f.afigs || []).length) L.push("（參考解圖請見 PDF／列印版本）");
     }
     if(f.legal) L.push("【法源】" + f.legal);

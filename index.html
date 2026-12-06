@@ -78,6 +78,17 @@
   .qfig{margin:18px 0}
   .qfig img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
   .qfig figcaption{font-size:.98rem;color:var(--muted);margin-top:7px;text-align:center}
+  .qtab{margin:18px 0}
+  .qtab table{width:100%;border-collapse:collapse;font-size:.97rem;background:var(--panel)}
+  .qtab th,.qtab td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left;line-height:1.65}
+  .qtab th{background:var(--accent-soft);color:var(--ink);font-weight:700;white-space:nowrap}
+  .qtab td:first-child{white-space:nowrap;font-weight:600}
+  .qtab figcaption{font-size:.98rem;color:var(--muted);margin-top:7px;text-align:center}
+  @media(max-width:620px){
+    .qtab table{font-size:.9rem}
+    .qtab th,.qtab td{padding:6px 7px}
+    .qtab td:first-child,.qtab th{white-space:normal}
+  }
   .ans p{font-family:"Noto Serif TC","Songti TC","PMingLiU","MingLiU",serif;
     font-size:1.14rem;line-height:2.1;margin:14px 0;text-align:justify}
   .counter{font-size:1rem;color:var(--muted);text-align:right;margin-top:8px}

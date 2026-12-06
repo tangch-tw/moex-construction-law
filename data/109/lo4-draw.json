@@ -324,12 +324,48 @@
    ],
    "answer_status": "drafted",
    "graded": true,
-   "answer_image": "img/109-lo4-draw-3-fig.png",
    "exam": "特種考試地方政府公務人員考試四等考試",
    "year_roc": 109,
    "category": "建築工程",
    "subject": "建築圖學概要",
-   "unit": "u5"
+   "unit": "u5",
+   "answer_tables": [
+    {
+     "caption": "各 LOD 階段之模型內容與交付時機",
+     "head": [
+      "LOD 階段",
+      "概要",
+      "交付時機"
+     ],
+     "rows": [
+      [
+       "LOD 100",
+       "整體建築量體之面積、高度、體積、位置、座向等資訊，可以 3D 模型或其他資料型式表達。",
+       "概念設計（Conceptual Design）圖"
+      ],
+      [
+       "LOD 200",
+       "模型元件（Model Elements）為具近似數量、尺寸、形狀、位置、方向等資訊之泛用型系統或集合體（Generalized Systems or Assemblies）。非幾何屬性資訊也可建置於模型元件中。",
+       "初步設計（Preliminary Design）圖"
+      ],
+      [
+       "LOD 300",
+       "模型元件為具精確數量、尺寸、形狀、位置、方向等資訊之特定集合體（Specific Assemblies）。非幾何屬性資訊也可建置於模型元件中。",
+       "細部設計（Detailed Design）圖"
+      ],
+      [
+       "LOD 400",
+       "模型元件為具精確數量、尺寸、形狀、位置、方向等資訊及具完整製造、組裝、細部施作所需資訊之特定集合體（Specific Assemblies）。非幾何屬性資訊也可建置於模型元件中。",
+       "施工（Construction）圖"
+      ],
+      [
+       "LOD 500",
+       "模型元件為具實際數量、尺寸、形狀、位置、方向等精確資訊之完工集合體（Constructed Assemblies）。非幾何屬性資訊也可建置於模型元件中。",
+       "竣工（As-built）圖"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "109-lo4-draw-4",
