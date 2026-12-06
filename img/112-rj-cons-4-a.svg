@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="640" viewBox="0 0 1080 640" role="img"
+     aria-label="參考題解：鉛心橡膠支承墊簡圖與基礎隔震、中間層隔震之比較表">
+<style>
+ .t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+ .s{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:16px;fill:#111}
+ .c{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111;text-anchor:middle}
+ .ln{fill:none;stroke:#111;stroke-width:1.5}
+ .th{fill:none;stroke:#111;stroke-width:1.1}
+ .plate{fill:#9a9a9a;stroke:#111;stroke-width:1.2}
+ .rub{fill:#ededed;stroke:#111;stroke-width:1.2}
+ .lead{fill:#8d8d8d;stroke:#111;stroke-width:1.2}
+</style>
+<rect width="1080" height="640" fill="#fff"/>
+<text class="t" x="24" y="34">（二）簡圖</text>
+
+<!-- 隔震支承墊斷面 -->
+<g transform="translate(330,70)">
+  <rect class="plate" x="0" y="0" width="420" height="14"/>
+  <rect class="rub" x="30" y="14" width="360" height="166"/>
+  <g class="th">
+    <path d="M62,38 q40,-5 80,0 t80,0 t80,0 t58,0"/>
+    <path d="M62,58 q40,5 80,0 t80,0 t80,0 t58,0"/>
+    <path d="M62,78 q40,-5 80,0 t80,0 t80,0 t58,0"/>
+    <path d="M62,98 q40,5 80,0 t80,0 t80,0 t58,0"/>
+    <path d="M62,118 q40,-5 80,0 t80,0 t80,0 t58,0"/>
+    <path d="M62,138 q40,5 80,0 t80,0 t80,0 t58,0"/>
+    <path d="M62,158 q40,-5 80,0 t80,0 t80,0 t58,0"/>
+  </g>
+  <rect class="lead" x="196" y="14" width="34" height="166"/>
+  <rect class="plate" x="0" y="180" width="420" height="14"/>
+  <!-- 引線 -->
+  <g class="th">
+    <line x1="246" y1="6" x2="286" y2="-58"/><line x1="286" y1="-58" x2="306" y2="-58"/>
+    <line x1="252" y1="40" x2="300" y2="-34"/><line x1="300" y1="-34" x2="306" y2="-34"/>
+    <line x1="252" y1="70" x2="300" y2="-10"/><line x1="300" y1="-10" x2="306" y2="-10"/>
+    <circle cx="252" cy="40" r="4" fill="#fff"/><circle cx="252" cy="70" r="4" fill="#fff"/>
+    <line x1="213" y1="186" x2="213" y2="226"/><line x1="213" y1="226" x2="258" y2="226"/>
+  </g>
+  <text class="s" x="314" y="-52">端部鋼板</text>
+  <text class="s" x="314" y="-28">積層橡膠</text>
+  <text class="s" x="314" y="-4">鋼板</text>
+  <text class="s" x="266" y="232">鉛心</text>
+</g>
+
+<!-- 比較表 -->
+<g transform="translate(40,330)">
+  <rect class="ln" x="0" y="0" width="1000" height="280"/>
+  <line class="ln" x1="0" y1="48" x2="1000" y2="48"/>
+  <line class="ln" x1="0" y1="96" x2="1000" y2="96"/>
+  <line class="ln" x1="0" y1="200" x2="1000" y2="200"/>
+  <line class="ln" x1="150" y1="0" x2="150" y2="280"/>
+  <line class="ln" x1="500" y1="0" x2="500" y2="280"/>
+  <text class="c" x="75" y="32">項目</text>
+  <text class="c" x="325" y="32">基礎隔震</text>
+  <text class="c" x="750" y="32">中間層隔震</text>
+  <text class="c" x="75" y="80">配置方式</text>
+  <text class="s" x="166" y="80">設置於地下基礎層</text>
+  <text class="s" x="516" y="80">設置於地面層以上</text>
+  <text class="c" x="75" y="156">優點</text>
+  <text class="s" x="166" y="156">建物日常使用機能較不受限。</text>
+  <text class="s" x="516" y="126">地面層無須留設碰撞空間、伸縮縫，工程技術</text>
+  <text class="s" x="516" y="152">較為簡易，對於受鄰房條件限制較少，另外對</text>
+  <text class="s" x="516" y="178">於排水等處理相對簡易。</text>
+  <text class="c" x="75" y="246">缺點</text>
+  <text class="s" x="166" y="234">排水、通風等條件需另外考量，</text>
+  <text class="s" x="166" y="260">施工較困難。</text>
+  <text class="s" x="516" y="234">對於建物日常生活機能設備影響較大，電梯、</text>
+  <text class="s" x="516" y="260">管線等需額外考量變形、韌性之設計。</text>
+</g>
+</svg>

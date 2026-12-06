@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="420" viewBox="0 0 1080 420" role="img"
+     aria-label="參考題解：瀝青鋪面斷面，自上而下為瀝青整平層、瀝青混凝土細粒料四十公釐與粗粒料六十公釐、碎石透水層二百至三百公釐、不織布、原土夯實">
+<defs>
+<pattern id="agg" width="34" height="26" patternUnits="userSpaceOnUse">
+  <rect width="34" height="26" fill="#fff"/>
+  <g fill="none" stroke="#333" stroke-width="1.1">
+    <circle cx="9" cy="8" r="6"/><circle cx="26" cy="15" r="7"/><circle cx="14" cy="22" r="5"/><circle cx="31" cy="3" r="4"/>
+  </g>
+</pattern>
+<pattern id="soil" width="22" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
+  <rect width="22" height="16" fill="#fff"/>
+  <path d="M0,16 L11,0 L22,16" fill="none" stroke="#444" stroke-width="1"/>
+</pattern>
+<pattern id="fine" width="10" height="10" patternUnits="userSpaceOnUse">
+  <rect width="10" height="10" fill="#fff"/>
+  <g fill="#444"><circle cx="2" cy="3" r="1"/><circle cx="7" cy="6" r="1"/><circle cx="4" cy="9" r="0.9"/><circle cx="9" cy="1" r="0.9"/></g>
+</pattern>
+<pattern id="coarse" width="14" height="14" patternUnits="userSpaceOnUse">
+  <rect width="14" height="14" fill="#fff"/>
+  <g fill="#444"><circle cx="3" cy="4" r="1.7"/><circle cx="10" cy="9" r="1.9"/><circle cx="6" cy="12" r="1.4"/><circle cx="12" cy="2" r="1.3"/></g>
+</pattern>
+</defs>
+<style>
+ .t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+ .n{font-family:"Times New Roman",serif;font-size:19px;fill:#111}
+ .ln{fill:none;stroke:#111;stroke-width:1.5}
+ .th{fill:none;stroke:#111;stroke-width:1.1}
+ .lead{fill:none;stroke:#111;stroke-width:1}
+</style>
+<rect width="1080" height="420" fill="#fff"/>
+<g transform="translate(330,0)">
+  <!-- 瀝青整平層 -->
+  <rect x="0" y="52" width="400" height="12" style="fill:#d8d8d8;stroke:#111;stroke-width:1.5"/>
+  <!-- 細粒料瀝青混凝土 -->
+  <rect x="0" y="64" width="400" height="38" style="fill:url(#fine);stroke:#111;stroke-width:1.1"/>
+  <!-- 粗粒料瀝青混凝土 -->
+  <rect x="0" y="102" width="400" height="24" style="fill:url(#coarse);stroke:#111;stroke-width:1.1"/>
+  <rect x="0" y="126" width="400" height="46" style="fill:url(#agg);stroke:#111;stroke-width:1.1"/>
+  <!-- 不織布 -->
+  <line x1="0" y1="172" x2="400" y2="172" stroke="#111" stroke-width="2" stroke-dasharray="7 4"/>
+  <!-- 原土夯實 -->
+  <rect x="0" y="174" width="400" height="48" style="fill:url(#soil);stroke:#111;stroke-width:1.1"/>
+  <line class="ln" x1="0" y1="222" x2="400" y2="222"/>
+</g>
+<!-- 右側尺寸 -->
+<text class="t" x="748" y="80">40 mm 細</text>
+<text class="t" x="748" y="106">60 mm 粗</text>
+<text class="t" x="748" y="146">200~300 mm</text>
+<!-- 上方標註 -->
+<text class="t" x="392" y="22">瀝青混凝土</text>
+<text class="t" x="614" y="22">瀝青整平層</text>
+<g class="lead">
+  <path d="M500,28 L556,56"/>
+  <path d="M672,28 L700,52"/>
+  <path d="M530,34 L470,96"/>
+</g>
+<!-- 下方標註 -->
+<text class="t" x="392" y="262">原土夯實</text>
+<text class="t" x="392" y="290">不織布</text>
+<text class="t" x="392" y="318">碎石透水層</text>
+<text class="t" x="636" y="268">瀝青</text>
+<g class="lead">
+  <path d="M492,256 L512,228"/>
+  <path d="M470,284 L560,176"/>
+  <path d="M506,312 L640,146"/>
+  <path d="M662,254 L676,146"/>
+</g>
+<text class="t" x="760" y="258">◎ 面層越薄，基底需越穩固</text>
+<text class="t" x="790" y="288">（一定厚度）</text>
+</svg>
