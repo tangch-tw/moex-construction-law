@@ -434,7 +434,7 @@
    ],
    "answer_status": "drafted",
    "graded": true,
-   "answer_image": "img/109-lo3-build-2-fig.png",
+   "answer_image": "img/109-lo3-build-2-fig.svg",
    "exam": "特種考試地方政府公務人員考試三等考試",
    "year_roc": 109,
    "category": "建築工程",
@@ -449,7 +449,7 @@
    "mode": "review",
    "question": "請繪圖說明鋼筋混凝土構造之耐震補強中，有關梁之彎矩補強方式，請分別說明正彎矩及負彎矩補強方式及位置。（25 分）",
    "question_image": "img/109-lo3-build-3-q.png",
-   "answer_image": "img/109-lo3-build-3-a.png",
+   "answer_image": "img/109-lo3-build-3-a.svg",
    "reference_answer": "（一）正彎矩補強：於梁底（或梁底加梁側）以鋼板補強，補強範圍約為跨度中央 3/5 L。剖面構造由外而內為樹脂砂漿粉刷、鋼板補強、環氧樹脂接著，並以錨栓固定於梁上。亦可採梁底或梁底加梁側擴樑（斷面增大工法）方式辦理。\n\n（二）負彎矩補強：補強位置在梁端（支承處）之梁頂，作法為將梁頂保護層敲除後植筋，補強鋼筋需深入正彎矩區一個樑深，另一端深入柱內 15d（d 為鋼筋直徑）。\n\n（三）配置原則：補強範圍依彎矩圖配置，正彎矩（+M）在跨中、負彎矩（−M）在梁端，補強材之錨定長度須延伸至彎矩反曲點之外，確保力量得以傳遞。詳參考解圖。",
    "legal_source": "建築物耐震能力評估及補強技術指針",
    "law_tags": [

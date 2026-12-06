@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="620" viewBox="0 0 1060 620" role="img"
+     aria-label="參考題解：砂井（樁）排水法示意圖與施工步驟、原理說明表">
+<style>
+ .t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+ .s{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+ .bd{fill:none;stroke:#111;stroke-width:1.5}
+ .ln{fill:none;stroke:#111;stroke-width:1.4}
+ .pile{fill:#9e9e9e;stroke:#111;stroke-width:1.2}
+ .lay{fill:#c9c9c9;stroke:#111;stroke-width:1.2}
+ .arw{fill:#fff;stroke:#111;stroke-width:1.4}
+</style>
+<rect width="1060" height="620" fill="#fff"/>
+<text class="t" x="18" y="28">砂井（樁）排水法</text>
+
+<!-- 加載重量塊體 -->
+<path class="ln" d="M250,72 L760,72 L812,128 L198,128 Z" fill="#fff"/>
+<text class="t" x="505" y="110" text-anchor="middle">加載重量</text>
+<!-- 砂土層 -->
+<rect class="lay" x="198" y="128" width="614" height="18"/>
+<!-- 砂樁 -->
+<g class="pile">
+  <rect x="286" y="146" width="22" height="130"/>
+  <rect x="380" y="146" width="22" height="130"/>
+  <rect x="474" y="146" width="22" height="130"/>
+  <rect x="568" y="146" width="22" height="130"/>
+  <rect x="662" y="146" width="22" height="130"/>
+</g>
+<!-- 兩側排水箭頭 -->
+<g>
+  <path class="arw" d="M186,126 L166,138 L186,150 L186,144 L204,144 L204,132 L186,132 Z"/>
+  <text class="s" x="196" y="134">排</text><text class="s" x="196" y="156">水</text>
+  <path class="arw" d="M824,126 L844,138 L824,150 L824,144 L806,144 L806,132 L824,132 Z"/>
+  <text class="s" x="786" y="134">排</text><text class="s" x="786" y="156">水</text>
+</g>
+<!-- 中央兩組對向排水箭頭 -->
+<g transform="translate(430,208)">
+  <path class="arw" d="M18,0 L-2,12 L18,24 L18,18 L36,18 L36,6 L18,6 Z"/>
+  <text class="s" x="46" y="8">排</text><text class="s" x="46" y="28">水</text>
+  <path class="arw" d="M92,0 L112,12 L92,24 L92,18 L74,18 L74,6 L92,6 Z"/>
+</g>
+<g transform="translate(560,208)">
+  <path class="arw" d="M18,0 L-2,12 L18,24 L18,18 L36,18 L36,6 L18,6 Z"/>
+  <text class="s" x="46" y="8">排</text><text class="s" x="46" y="28">水</text>
+  <path class="arw" d="M92,0 L112,12 L92,24 L92,18 L74,18 L74,6 L92,6 Z"/>
+</g>
+<!-- 標註 -->
+<text class="t" x="742" y="208">原地盤</text>
+<text class="t" x="742" y="272">砂樁</text>
+<line class="ln" x1="736" y1="266" x2="686" y2="256"/>
+
+<!-- 表格 -->
+<g transform="translate(14,316)">
+  <rect class="bd" x="0" y="0" width="1032" height="222"/>
+  <line class="bd" x1="200" y1="0" x2="200" y2="222"/>
+  <line class="bd" x1="0" y1="92" x2="1032" y2="92"/>
+  <text class="t" x="100" y="54" text-anchor="middle">施工步驟</text>
+  <text class="t" x="100" y="166" text-anchor="middle">原理</text>
+  <text class="t" x="216" y="42">於原地盤中（黏土）打入砂樁，地面鋪設砂土層，上方加載重量，水分</text>
+  <text class="t" x="216" y="74">由原地層排向地面砂土層，再抽排出基地。</text>
+  <text class="t" x="216" y="130">常用於黏土地盤，因水分閉塞現象難以重力排水支土層，係利用上方加</text>
+  <text class="t" x="216" y="162">載重量，增加地盤壓力，水分受壓藉由砂樁透排水層擠出，達到降低水</text>
+  <text class="t" x="216" y="194">位、固化地盤、快速壓密等效果。</text>
+</g>
+</svg>

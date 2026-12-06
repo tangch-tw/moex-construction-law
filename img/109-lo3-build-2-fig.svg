@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img"
+     aria-label="參考題解：導入 PCM 之計畫管理、監造管理、工程管理說明表，以及 PCM 廠商與業主、統包、監造之關係圖兩式">
+<defs><marker id="a2" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+<path d="M0,1 L9.5,5 L0,9 z" fill="#111"/></marker></defs>
+<style>
+ .t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111}
+ .c{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111;text-anchor:middle}
+ .bd{fill:none;stroke:#111;stroke-width:1.5}
+ .ar{fill:none;stroke:#111;stroke-width:1.5}
+ .dh{fill:none;stroke:#111;stroke-width:1.5;stroke-dasharray:8 5}
+</style>
+<rect width="1200" height="560" fill="#fff"/>
+<text class="t" x="20" y="28">（二）導入 PCM 狀況：</text>
+
+<g transform="translate(96,40)">
+  <rect class="bd" x="0" y="0" width="1030" height="132"/>
+  <line class="bd" x1="0" y1="44" x2="1030" y2="44"/>
+  <line class="bd" x1="0" y1="88" x2="1030" y2="88"/>
+  <line class="bd" x1="212" y1="0" x2="212" y2="132"/>
+  <text class="c" x="106" y="30">計畫管理</text>
+  <text class="c" x="106" y="74">監造管理</text>
+  <text class="c" x="106" y="118">工程管理</text>
+  <text class="t" x="228" y="30">由業主委託之 PCM 廠商，代業主執行權計畫之管理。</text>
+  <text class="t" x="228" y="74">除專案管理外，亦執行案件之監造作業，如統包工程。</text>
+  <text class="t" x="228" y="118">主要執行工程之管理，可於案件之不同階段管理。</text>
+</g>
+
+<text class="t" x="20" y="208">（三）PCM 廠商與各方關係</text>
+
+<!-- 左圖 -->
+<g transform="translate(60,228)">
+  <rect class="bd" x="116" y="0" width="118" height="46"/><text class="c" x="175" y="31">業主</text>
+  <rect class="bd" x="116" y="110" width="118" height="46"/><text class="c" x="175" y="141">PCM</text>
+  <rect class="bd" x="116" y="208" width="118" height="46"/><text class="c" x="175" y="239">統包</text>
+  <rect class="bd" x="348" y="208" width="118" height="46"/><text class="c" x="407" y="239">監造</text>
+  <path class="ar" d="M175,46 V104" marker-end="url(#a2)"/>
+  <text class="t" x="188" y="86">委任</text>
+  <path class="ar" d="M175,156 V202" marker-end="url(#a2)"/>
+  <text class="t" x="188" y="190">審查</text>
+  <path class="ar" d="M116,16 H44 V228 H110" marker-end="url(#a2)"/>
+  <text class="t" x="8" y="112">承</text><text class="t" x="8" y="140">攬</text>
+  <path class="ar" d="M234,16 H408 V202" marker-end="url(#a2)"/>
+  <text class="t" x="420" y="112">委</text><text class="t" x="420" y="140">任</text>
+  <path class="dh" d="M234,134 H330 V220"/>
+  <text class="t" x="248" y="124">審查</text>
+  <path class="dh" d="M342,231 H246" marker-end="url(#a2)"/>
+  <text class="t" x="262" y="262">監督</text>
+</g>
+
+<!-- 右圖 -->
+<g transform="translate(620,228)">
+  <rect class="bd" x="116" y="0" width="118" height="46"/><text class="c" x="175" y="31">業主</text>
+  <rect class="bd" x="290" y="110" width="178" height="80"/>
+  <text class="c" x="379" y="142">PCM</text><text class="c" x="379" y="172">（含監造）</text>
+  <rect class="bd" x="116" y="208" width="118" height="46"/><text class="c" x="175" y="239">統包</text>
+  <path class="ar" d="M116,16 H44 V228 H110" marker-end="url(#a2)"/>
+  <text class="t" x="8" y="112">承</text><text class="t" x="8" y="140">攬</text>
+  <path class="ar" d="M234,16 H380 V104" marker-end="url(#a2)"/>
+  <text class="t" x="394" y="58">委</text><text class="t" x="394" y="86">任</text>
+  <path class="dh" d="M379,190 V231 H246" marker-end="url(#a2)"/>
+  <text class="t" x="276" y="268">審查及監督</text>
+</g>
+</svg>

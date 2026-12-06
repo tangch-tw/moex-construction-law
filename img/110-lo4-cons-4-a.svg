@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="600" viewBox="0 0 1100 600" role="img"
+     aria-label="參考題解：網圖與要徑，作業 A 至 I 之箭線網路，要徑為 A 到 B 到 I 到 E 共六十天">
+<defs><marker id="arw" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+<path d="M0,1 L9.5,5 L0,9 z" fill="#111"/></marker></defs>
+<style>
+ .t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+ .lb{font-family:"Times New Roman",serif;font-size:21px;fill:#111}
+ .nd{font-family:"Times New Roman",serif;font-size:19px;fill:#111;text-anchor:middle}
+ .bd{fill:none;stroke:#111;stroke-width:1.5}
+ .ed{fill:none;stroke:#111;stroke-width:1.6}
+ .cp{fill:none;stroke:#9fc7b4;stroke-width:9;stroke-linecap:round}
+</style>
+<rect width="1100" height="600" fill="#fff"/>
+<rect class="bd" x="20" y="16" width="1060" height="560"/>
+<line class="bd" x1="130" y1="16" x2="130" y2="576"/>
+<line class="bd" x1="20" y1="392" x2="1080" y2="392"/>
+<line class="bd" x1="20" y1="484" x2="1080" y2="484"/>
+<text class="t" x="52" y="212">圖例</text>
+<text class="t" x="44" y="424">施工</text><text class="t" x="44" y="452">順序</text>
+<text class="t" x="44" y="516">工程</text><text class="t" x="44" y="544">規劃</text>
+
+<!-- 要徑底色：① → ② → ③ → I → ⑤ → ⑧ -->
+<g class="cp">
+  <path d="M232,230 L232,150 L330,150"/>
+  <path d="M374,150 L470,150"/>
+  <path d="M492,128 L492,66 L830,66 L830,128"/>
+  <path d="M852,150 L980,150 L980,236"/>
+</g>
+
+<!-- 作業箭線 -->
+<g class="ed" marker-end="url(#arw)">
+  <path d="M232,230 L232,150 L324,150"/>
+  <path d="M376,150 L464,150"/>
+  <path d="M516,150 L604,150"/>
+  <path d="M656,150 L824,150"/>
+  <path d="M492,128 L492,66 L830,66 L830,126"/>
+  <path d="M856,150 L980,150 L980,230"/>
+  <path d="M232,252 L232,310 L336,310"/>
+  <path d="M388,310 L776,310"/>
+  <path d="M828,310 L980,310 L980,254"/>
+</g>
+
+<!-- 節點 -->
+<g>
+  <circle cx="232" cy="241" r="19" fill="#fff" stroke="#111" stroke-width="1.6"/><text class="nd" x="232" y="248">1</text>
+  <circle cx="350" cy="150" r="19" fill="#fff" stroke="#111" stroke-width="1.6"/><text class="nd" x="350" y="157">2</text>
+  <circle cx="490" cy="150" r="19" fill="#fff" stroke="#111" stroke-width="1.6"/><text class="nd" x="490" y="157">3</text>
+  <circle cx="630" cy="150" r="19" fill="#fff" stroke="#111" stroke-width="1.6"/><text class="nd" x="630" y="157">4</text>
+  <circle cx="830" cy="150" r="19" fill="#fff" stroke="#111" stroke-width="1.6"/><text class="nd" x="830" y="157">5</text>
+  <circle cx="362" cy="310" r="19" fill="#fff" stroke="#111" stroke-width="1.6"/><text class="nd" x="362" y="317">6</text>
+  <circle cx="802" cy="310" r="19" fill="#fff" stroke="#111" stroke-width="1.6"/><text class="nd" x="802" y="317">7</text>
+  <circle cx="980" cy="241" r="19" fill="#fff" stroke="#111" stroke-width="1.6"/><text class="nd" x="980" y="248">8</text>
+</g>
+
+<!-- 作業標示 -->
+<text class="lb" x="256" y="134">A 10</text>
+<text class="lb" x="396" y="134">B 10</text>
+<text class="lb" x="536" y="134">C 10</text>
+<text class="lb" x="676" y="134">D 10</text>
+<text class="lb" x="878" y="134">E 10</text>
+<text class="lb" x="624" y="52">I 30</text>
+<text class="lb" x="256" y="296">F 15</text>
+<text class="lb" x="500" y="296">G 10</text>
+<text class="lb" x="862" y="296">H 10</text>
+
+<text class="t" x="146" y="424">如圖例計算要徑為作業：A→B→I→E ＝ 60 天。</text>
+<text class="t" x="146" y="458">各作業順序如：B 作業早於 I 及 C 作業，作業 E 晚於 I 及 D 作業。</text>
+<text class="t" x="146" y="518">網圖作業時間最長之作業路徑既為要徑。了解要徑，並計算相關工項之總浮時、</text>
+<text class="t" x="146" y="550">自由浮時、干擾浮時等，以便對工程進行規劃管理。</text>
+</svg>
