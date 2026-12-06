@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="460" viewBox="0 0 1140 460" role="img"
+     aria-label="參考題解：建築立面之陰影作圖，屋簷落在地面與牆面之陰影以黑色表示，牆面受遮蔽之陰影以灰色表示，牆面設有拱形開口">
+<style>
+ .blk{fill:#2b2b2b}
+ .gry{fill:#c9c9c9}
+ .ln{fill:none;stroke:#111;stroke-width:1.4}
+ .th{fill:none;stroke:#111;stroke-width:1}
+</style>
+<rect width="1140" height="460" fill="#fff"/>
+
+<!-- 黑色投影（屋頂與牆頂之陰影） -->
+<path class="blk" d="M255,95 H385 V33 H530 V95 H700 L765,170 H530 V170 H320 V260 H255 Z"/>
+<!-- 上方白色開口（女兒牆後退面） -->
+<rect x="412" y="55" width="114" height="110" fill="#fff"/>
+<!-- 建築白色正面 -->
+<path class="ln" d="M320,170 H755 V400 H410 V300 H370 V215 H410 V170" fill="#fff"/>
+<!-- 小開口（左側突出） -->
+<rect class="ln" x="370" y="215" width="44" height="90" fill="#fff"/>
+<!-- 灰色陰影（牆面上之陰影） -->
+<path class="gry" d="M660,265 H755 V400 H530 V355 H660 Z"/>
+<path class="th" d="M530,400 L660,355"/>
+<!-- 拱形開口 -->
+<path class="th" d="M545,268 a55,55 0 0 1 110,0" fill="none" stroke-dasharray="4 3"/>
+<line class="th" x1="545" y1="268" x2="545" y2="400" stroke-dasharray="4 3"/>
+<line class="th" x1="655" y1="268" x2="655" y2="400" stroke-dasharray="4 3"/>
+<!-- 外框線 -->
+<path class="ln" d="M320,170 H755 V400 H410"/>
+<line class="ln" x1="755" y1="265" x2="755" y2="400"/>
+</svg>

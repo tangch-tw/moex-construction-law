@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1120" viewBox="0 0 1160 1120" role="img"
+     aria-label="參考題解：隔音地板大樣施工圖與牆角收頭、踢腳之大樣施工圖及材料說明">
+<defs>
+<pattern id="rcc" width="44" height="36" patternUnits="userSpaceOnUse">
+  <rect width="44" height="36" fill="#fff"/>
+  <g fill="none" stroke="#555" stroke-width="1.1">
+    <circle cx="11" cy="9" r="7"/><circle cx="32" cy="21" r="9"/><circle cx="19" cy="29" r="4"/><circle cx="40" cy="4" r="3.4"/>
+  </g>
+  <g fill="#555"><circle cx="24" cy="6" r="1.6"/><circle cx="6" cy="24" r="1.4"/><circle cx="36" cy="33" r="1.5"/></g>
+</pattern>
+<pattern id="hz" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+  <rect width="10" height="10" fill="#fff"/><line x1="0" y1="0" x2="0" y2="10" stroke="#333" stroke-width="1"/>
+</pattern>
+</defs>
+<style>
+ .t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:21px;fill:#111}
+ .s{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+ .n{font-family:"Times New Roman",serif;font-size:20px;fill:#111}
+ .ln{fill:none;stroke:#111;stroke-width:1.5}
+ .th{fill:none;stroke:#111;stroke-width:1}
+</style>
+<rect width="1160" height="1120" fill="#fff"/>
+
+<text class="t" x="20" y="34">（一）「隔音地板」大樣施工圖</text>
+
+<!-- 牆體 -->
+<rect x="210" y="70" width="110" height="382" style="fill:url(#rcc);stroke:#111;stroke-width:1.4"/>
+<!-- 樓板 -->
+<rect x="320" y="282" width="490" height="170" style="fill:url(#rcc);stroke:#111;stroke-width:1.4"/>
+<!-- 地板層次 -->
+<rect x="320" y="252" width="490" height="12" style="fill:#fff;stroke:#111;stroke-width:1.3"/>
+<rect x="320" y="264" width="490" height="7" style="fill:url(#hz);stroke:#111;stroke-width:1"/>
+<rect x="320" y="271" width="490" height="6" style="fill:#d9d9d9;stroke:#111;stroke-width:1"/>
+<line class="th" x1="320" y1="280" x2="810" y2="280"/>
+<!-- EPE 緩衝邊條 -->
+<rect x="320" y="248" width="14" height="34" style="fill:#efefef;stroke:#111;stroke-width:1.2"/>
+<!-- 折斷線 -->
+<path class="th" d="M250,70 l14,-10 l12,18 l14,-12"/>
+<path class="th" d="M800,300 l12,14 l-14,12 l16,12"/>
+<!-- 引線 -->
+<g class="th">
+  <line x1="534" y1="86" x2="534" y2="252"/>
+  <line x1="534" y1="86" x2="548" y2="86"/><line x1="534" y1="124" x2="548" y2="124"/>
+  <line x1="534" y1="162" x2="548" y2="162"/><line x1="534" y1="200" x2="548" y2="200"/>
+  <line x1="534" y1="238" x2="548" y2="238"/>
+  <line x1="534" y1="252" x2="534" y2="372"/>
+  <circle cx="534" cy="276" r="4" fill="#fff"/><circle cx="534" cy="368" r="4" fill="#fff"/>
+  <path d="M334,250 L352,150"/>
+</g>
+<text class="t" x="556" y="94">木地板（含夾板和制音墊 12 mm）</text>
+<text class="t" x="556" y="132">夾板</text>
+<text class="t" x="556" y="170">默泥黑制音墊 5 mm</text>
+<text class="t" x="556" y="208">默泥黑制音墊專用膠</text>
+<text class="t" x="556" y="246">RC 樓板</text>
+<text class="t" x="340" y="140">斷音抗收縮 EPE</text>
+<text class="t" x="340" y="174">緩衝邊條</text>
+<text class="t" x="340" y="208">厚 8 mm × 高 50 mm</text>
+
+<text class="t" x="20" y="512">（二）其牆角收頭與踢角之大樣施工圖</text>
+
+<!-- 踢腳大樣 -->
+<g transform="translate(0,0)">
+  <!-- 牆體 -->
+  <rect x="214" y="678" width="52" height="300" style="fill:url(#hz);stroke:#111;stroke-width:1.3"/>
+  <!-- 木筋與踢腳板 -->
+  <rect class="ln" x="230" y="690" width="22" height="270" fill="#fff"/>
+  <path class="th" d="M236,700 q10,60 0,120 q-10,60 0,120 M246,700 q-10,60 0,120 q10,60 0,120"/>
+  <!-- 地坪 -->
+  <rect x="120" y="978" width="400" height="34" style="fill:url(#rcc);stroke:#111;stroke-width:1.3"/>
+  <line class="ln" x1="266" y1="930" x2="520" y2="930"/>
+  <line class="th" x1="266" y1="940" x2="520" y2="940"/>
+  <!-- 牆面粉刷 -->
+  <line class="ln" x1="266" y1="678" x2="266" y2="930"/>
+  <line class="th" x1="276" y1="678" x2="276" y2="922"/>
+  <!-- 左側輔助線 -->
+  <g class="th" stroke-dasharray="7 5">
+    <path d="M150,700 L214,678 M150,700 L150,968 M150,968 L214,978"/>
+    <path d="M186,692 L186,960"/>
+  </g>
+  <g class="th">
+    <line x1="88" y1="690" x2="130" y2="690"/><line x1="88" y1="706" x2="130" y2="706"/>
+    <line x1="88" y1="930" x2="130" y2="930"/><line x1="88" y1="962" x2="130" y2="962"/>
+    <line x1="206" y1="612" x2="206" y2="664"/><line x1="222" y1="612" x2="222" y2="664"/>
+    <line x1="238" y1="612" x2="238" y2="664"/><line x1="254" y1="612" x2="254" y2="664"/>
+    <line x1="196" y1="628" x2="266" y2="628"/>
+  </g>
+  <!-- 編號引線 -->
+  <g class="th">
+    <line x1="282" y1="690" x2="368" y2="690"/>
+    <line x1="268" y1="718" x2="368" y2="718"/>
+    <line x1="252" y1="746" x2="368" y2="746"/>
+    <line x1="240" y1="774" x2="368" y2="774"/>
+    <line x1="196" y1="802" x2="368" y2="802"/>
+    <line x1="228" y1="830" x2="368" y2="830"/>
+    <line x1="320" y1="858" x2="368" y2="858"/>
+    <line x1="334" y1="886" x2="368" y2="886"/>
+    <line x1="320" y1="858" x2="320" y2="930"/>
+    <line x1="334" y1="886" x2="334" y2="974"/>
+    <circle cx="196" cy="802" r="4" fill="#111"/><circle cx="228" cy="830" r="4" fill="#111"/>
+    <circle cx="320" cy="930" r="4" fill="#111"/><circle cx="334" cy="974" r="4" fill="#111"/>
+  </g>
+  <g class="n">
+    <text x="378" y="698">1</text><text x="378" y="726">2</text><text x="378" y="754">3</text><text x="378" y="782">4</text>
+    <text x="378" y="810">5</text><text x="378" y="838">6</text><text x="378" y="866">7</text><text x="378" y="894">8</text>
+  </g>
+</g>
+
+<!-- 說明清單 -->
+<g class="s">
+  <text x="556" y="556">1.牆面-粉面類</text>
+  <text x="556" y="588">2.面層-木材踢腳板</text>
+  <text x="586" y="620">材質：(1)柳安木</text>
+  <text x="676" y="652">(2)杉木</text>
+  <text x="676" y="684">(3)檜木</text>
+  <text x="586" y="716">厚度：16、19</text>
+  <text x="586" y="748">常用高度：60、100、120</text>
+  <text x="556" y="780">3.截頭鋼釘固定，上下交錯@900，釘孔補土批平</text>
+  <text x="556" y="812">4.木筋-角材 19×30, @900</text>
+  <text x="586" y="844">材質：(1)柳安木</text>
+  <text x="676" y="876">(2)杉木</text>
+  <text x="676" y="908">(3)耐水合板</text>
+  <text x="556" y="940">5.預埋木磚-柳安木角材@900</text>
+  <text x="586" y="972">尺寸：100×30</text>
+  <text x="556" y="1004">6.結構體-RC 或紅磚</text>
+  <text x="556" y="1036">7.地坪粉飾面材</text>
+  <text x="556" y="1068">8.地坪粉底層</text>
+</g>
+</svg>
