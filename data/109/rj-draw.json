@@ -85,7 +85,7 @@
    "mode": "review",
    "question": "某一建築結構物平面圖、立面圖如附圖，請繪製其外觀 45°／45° 等角透視圖，尺寸及比例尺自訂。（25 分）",
    "question_image": "img/109-rj-draw-2-q.png",
-   "answer_image": "img/109-rj-draw-2-a.png",
+   "answer_image": "img/109-rj-draw-2-a.svg",
    "reference_answer": "依平面圖與兩向立面圖建立量體關係，以 45°／45° 等角方式繪製外觀透視圖。\n量體包含：長方形主體、屋頂上之圓柱形水塔、斜屋頂突出物（含老虎窗），主體正面設四格方窗、側面設橫長窗。完整透視圖詳參考解圖。",
    "legal_source": "",
    "law_tags": [
