@@ -1,0 +1,489 @@
+<svg width="1000" height="1833" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1833" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="20" y="0" width="440" height="480" viewBox="20 0 440 480" overflow="visible">
+<style>
+  .f1_109ars1_ln{fill:none;stroke:#111;stroke-width:1.4}
+  .f1_109ars1_th{fill:none;stroke:#111;stroke-width:0.9}
+  .f1_109ars1_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:7 4}
+  .f1_109ars1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+  .f1_109ars1_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:17px}
+  .f1_109ars1_cp{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:21px}
+</style>
+<defs><pattern id="f1_109ars1_hx" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="0.9"/></pattern><marker id="f1_109ars1_ah" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker></defs>
+<line class="f1_109ars1_ln" x1="36.6" y1="80.3" x2="174" y2="80.3"/>
+<line class="f1_109ars1_ln" x1="221.2" y1="80.3" x2="370.2" y2="80.3"/>
+<line class="f1_109ars1_ln" x1="36.6" y1="114.2" x2="174" y2="114.2"/>
+<line class="f1_109ars1_ln" x1="221.2" y1="114.2" x2="370.2" y2="114.2"/>
+<line class="f1_109ars1_ln" x1="36.6" y1="286.4" x2="174" y2="286.4"/>
+<line class="f1_109ars1_ln" x1="221.2" y1="286.4" x2="370.2" y2="286.4"/>
+<line class="f1_109ars1_ln" x1="36.6" y1="328.3" x2="174" y2="328.3"/>
+<line class="f1_109ars1_ln" x1="221.2" y1="328.3" x2="370.2" y2="328.3"/>
+<rect x="154.3" y="28.5" width="19.6" height="51.7" fill="url(#f1_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="221.2" y="28.5" width="21.4" height="51.7" fill="url(#f1_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="154.3" y="114.2" width="19.6" height="172.2" fill="url(#f1_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="221.2" y="114.2" width="21.4" height="172.2" fill="url(#f1_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="154.3" y="328.3" width="19.6" height="65.1" fill="url(#f1_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="221.2" y="328.3" width="21.4" height="65.1" fill="url(#f1_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<line class="f1_109ars1_ln" x1="174" y1="28.5" x2="174" y2="393.4"/>
+<line class="f1_109ars1_ln" x1="221.2" y1="28.5" x2="221.2" y2="393.4"/>
+<line class="f1_109ars1_th" x1="168.6" y1="170.4" x2="168.6" y2="390.7"/>
+<line class="f1_109ars1_th" x1="225.7" y1="170.4" x2="225.7" y2="390.7"/>
+<line class="f1_109ars1_th" x1="163.2" y1="130.2" x2="230.2" y2="130.2"/>
+<line class="f1_109ars1_th" x1="163.2" y1="151.7" x2="230.2" y2="151.7"/>
+<line class="f1_109ars1_th" x1="163.2" y1="171.3" x2="230.2" y2="171.3"/>
+<line class="f1_109ars1_th" x1="163.2" y1="194.5" x2="230.2" y2="194.5"/>
+<line class="f1_109ars1_th" x1="163.2" y1="217.7" x2="230.2" y2="217.7"/>
+<line class="f1_109ars1_th" x1="163.2" y1="240.9" x2="230.2" y2="240.9"/>
+<line class="f1_109ars1_th" x1="163.2" y1="264" x2="230.2" y2="264"/>
+<line class="f1_109ars1_th" x1="163.2" y1="332.7" x2="230.2" y2="332.7"/>
+<line class="f1_109ars1_th" x1="163.2" y1="355" x2="230.2" y2="355"/>
+<line class="f1_109ars1_th" x1="163.2" y1="378.2" x2="230.2" y2="378.2"/>
+<line class="f1_109ars1_th" x1="254.2" y1="184.7" x2="276.5" y2="184.7"/>
+<line class="f1_109ars1_th" x1="228.4" y1="217.7" x2="275.6" y2="217.7"/>
+<line class="f1_109ars1_th" x1="248.9" y1="252.5" x2="272.1" y2="252.5"/>
+<text class="f1_109ars1_lb" x="281" y="190">加設主筋（直通）</text>
+<text class="f1_109ars1_lb" x="281" y="223">加設箍筋</text>
+<text class="f1_109ars1_lb" x="281" y="257.8">擴大柱斷面</text>
+<text class="f1_109ars1_lb" x="249.8" y="102.6">原 RC 梁</text>
+<text class="f1_109ars1_lb" x="249.8" y="310.4">原 RC 梁</text>
+<text class="f1_109ars1_lb" x="197.1" y="26.8" text-anchor="middle">原</text>
+<text class="f1_109ars1_lb" x="197.1" y="51.7" text-anchor="middle">RC</text>
+<text class="f1_109ars1_lb" x="197.1" y="75.8" text-anchor="middle">柱</text>
+<text class="f1_109ars1_cp" x="198.9" y="417.5" text-anchor="middle">立面圖</text>
+<line class="f1_109ars1_ln" x1="166.8" y1="421.9" x2="231" y2="421.9"/>
+<text class="f1_109ars1_cp" x="200.7" y="458.5" text-anchor="middle">擴柱補強示意圖</text>
+</svg>
+<svg x="420" y="0" width="580" height="415" viewBox="420 0 580 415" overflow="visible">
+<style>
+  .f2_109ars1_ln{fill:none;stroke:#111;stroke-width:1.4}
+  .f2_109ars1_th{fill:none;stroke:#111;stroke-width:0.9}
+  .f2_109ars1_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:7 4}
+  .f2_109ars1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+  .f2_109ars1_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:17px}
+  .f2_109ars1_cp{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:21px}
+</style>
+<defs><pattern id="f2_109ars1_hx" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="0.9"/></pattern><marker id="f2_109ars1_ah" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker></defs>
+<rect x="578.9" y="84.7" width="91" height="11.6" fill="url(#f2_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="578.9" y="141.8" width="91" height="10.7" fill="url(#f2_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="578.9" y="198" width="91" height="11.6" fill="url(#f2_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="578.9" y="254.2" width="91" height="11.6" fill="url(#f2_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="578.9" y="300.6" width="91" height="21.4" fill="url(#f2_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="578.9" y="84.7" width="10.7" height="237.3" fill="url(#f2_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect class="f2_109ars1_ln" x="578.9" y="84.7" width="91" height="237.3" rx="0"/>
+<line class="f2_109ars1_ln" x1="669.9" y1="84.7" x2="669.9" y2="322"/>
+<line class="f2_109ars1_ln" x1="680.6" y1="84.7" x2="680.6" y2="322"/>
+<line class="f2_109ars1_ln" x1="680.6" y1="84.7" x2="827.8" y2="84.7"/>
+<line class="f2_109ars1_ln" x1="680.6" y1="95.5" x2="827.8" y2="95.5"/>
+<line class="f2_109ars1_ln" x1="827.8" y1="80.3" x2="827.8" y2="99.9"/>
+<line class="f2_109ars1_ln" x1="680.6" y1="141.8" x2="827.8" y2="141.8"/>
+<line class="f2_109ars1_ln" x1="680.6" y1="151.7" x2="827.8" y2="151.7"/>
+<line class="f2_109ars1_ln" x1="827.8" y1="137.4" x2="827.8" y2="156.1"/>
+<line class="f2_109ars1_ln" x1="680.6" y1="198" x2="827.8" y2="198"/>
+<line class="f2_109ars1_ln" x1="680.6" y1="208.7" x2="827.8" y2="208.7"/>
+<line class="f2_109ars1_ln" x1="827.8" y1="193.6" x2="827.8" y2="213.2"/>
+<line class="f2_109ars1_ln" x1="680.6" y1="254.2" x2="827.8" y2="254.2"/>
+<line class="f2_109ars1_ln" x1="680.6" y1="264.9" x2="827.8" y2="264.9"/>
+<line class="f2_109ars1_ln" x1="827.8" y1="249.8" x2="827.8" y2="269.4"/>
+<line class="f2_109ars1_ln" x1="680.6" y1="300.6" x2="827.8" y2="300.6"/>
+<line class="f2_109ars1_ln" x1="680.6" y1="311.3" x2="827.8" y2="311.3"/>
+<line class="f2_109ars1_ln" x1="827.8" y1="296.2" x2="827.8" y2="315.8"/>
+<polyline class="f2_109ars1_th" points="827.8,311.3 823.4,314.5 832.3,317.2 827.8,322"/>
+<line class="f2_109ars1_ln" x1="482.6" y1="199.8" x2="578.9" y2="199.8"/>
+<polyline class="f2_109ars1_th" points="487.4,207.9 492.8,199.8 498.1,207.9"/>
+<polyline class="f2_109ars1_th" points="511.5,207.9 516.9,199.8 522.2,207.9"/>
+<polyline class="f2_109ars1_th" points="535.6,207.9 540.9,199.8 546.3,207.9"/>
+<polyline class="f2_109ars1_th" points="559.7,207.9 565,199.8 570.4,207.9"/>
+<text class="f2_109ars1_lb" x="492.4" y="189.1">GL.</text>
+<line class="f2_109ars1_ln" x1="713.6" y1="322.9" x2="781.4" y2="322.9"/>
+<polyline class="f2_109ars1_th" points="717,331 722.4,322.9 727.7,331"/>
+<polyline class="f2_109ars1_th" points="734,331 739.3,322.9 744.7,331"/>
+<polyline class="f2_109ars1_th" points="750.9,331 756.3,322.9 761.6,331"/>
+<polyline class="f2_109ars1_th" points="767.9,331 773.2,322.9 778.6,331"/>
+<circle class="f2_109ars1_th" cx="676.2" cy="147.2" r="25" fill="none"/>
+<polyline class="f2_109ars1_th" points="604.8,86.5 631.6,28.5 653,28.5"/>
+<text class="f2_109ars1_lb" x="656.6" y="33">新設構架</text>
+<polyline class="f2_109ars1_th" points="798.4,84.7 826.9,28.5 845.7,28.5"/>
+<text class="f2_109ars1_lb" x="849.2" y="33">原有結構</text>
+<line class="f2_109ars1_th" x1="693.1" y1="162.4" x2="716.3" y2="162.4"/>
+<text class="f2_109ars1_lb" x="719.9" y="168.6">新舊結構界面見詳圖 A</text>
+<text class="f2_109ars1_lb" x="727" y="75.8">RFL.</text>
+<text class="f2_109ars1_lb" x="727" y="132">2FL.</text>
+<text class="f2_109ars1_lb" x="728.8" y="190">1FL.</text>
+<text class="f2_109ars1_lb" x="724.4" y="242.6">B1FL.</text>
+<text class="f2_109ars1_cp" x="699.4" y="365.7" text-anchor="middle">加設外側構架補強詳圖</text>
+<line class="f2_109ars1_ln" x1="599.5" y1="370.2" x2="799.3" y2="370.2"/>
+<text class="f2_109ars1_cp" x="702.9" y="389.8" text-anchor="middle">Scale: N.T.S</text>
+</svg>
+<svg x="70" y="495" width="545" height="345" viewBox="70 495 545 345" overflow="visible">
+<style>
+  .f3_109ars1_ln{fill:none;stroke:#111;stroke-width:1.4}
+  .f3_109ars1_th{fill:none;stroke:#111;stroke-width:0.9}
+  .f3_109ars1_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:7 4}
+  .f3_109ars1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+  .f3_109ars1_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:17px}
+  .f3_109ars1_cp{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:21px}
+</style>
+<defs><pattern id="f3_109ars1_hx" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="0.9"/></pattern><marker id="f3_109ars1_ah" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker></defs>
+<rect x="145.4" y="537" width="167.7" height="41" fill="url(#f3_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="145.4" y="597.7" width="167.7" height="112.4" fill="url(#f3_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="145.4" y="729.7" width="167.7" height="23.2" fill="url(#f3_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<line class="f3_109ars1_ln" x1="119.5" y1="537" x2="330.1" y2="537"/>
+<line class="f3_109ars1_ln" x1="119.5" y1="578.1" x2="330.1" y2="578.1"/>
+<line class="f3_109ars1_ln" x1="119.5" y1="597.7" x2="330.1" y2="597.7"/>
+<line class="f3_109ars1_ln" x1="119.5" y1="710.1" x2="330.1" y2="710.1"/>
+<line class="f3_109ars1_ln" x1="119.5" y1="729.7" x2="330.1" y2="729.7"/>
+<line class="f3_109ars1_ln" x1="119.5" y1="752.9" x2="330.1" y2="752.9"/>
+<line class="f3_109ars1_ln" x1="119.5" y1="537" x2="119.5" y2="752.9"/>
+<line class="f3_109ars1_ln" x1="330.1" y1="537" x2="330.1" y2="752.9"/>
+<line class="f3_109ars1_ln" x1="80.3" y1="578.1" x2="119.5" y2="578.1"/>
+<line class="f3_109ars1_ln" x1="80.3" y1="710.1" x2="119.5" y2="710.1"/>
+<line class="f3_109ars1_ln" x1="330.1" y1="578.1" x2="376.4" y2="578.1"/>
+<line class="f3_109ars1_ln" x1="330.1" y1="710.1" x2="376.4" y2="710.1"/>
+<line class="f3_109ars1_ln" x1="87.4" y1="633.4" x2="87.4" y2="579.8" marker-end="url(#f3_109ars1_ah)"/>
+<line class="f3_109ars1_ln" x1="87.4" y1="655.7" x2="87.4" y2="708.3" marker-end="url(#f3_109ars1_ah)"/>
+<line class="f3_109ars1_ln" x1="369.3" y1="633.4" x2="369.3" y2="579.8" marker-end="url(#f3_109ars1_ah)"/>
+<line class="f3_109ars1_ln" x1="369.3" y1="655.7" x2="369.3" y2="708.3" marker-end="url(#f3_109ars1_ah)"/>
+<polyline class="f3_109ars1_th" points="80.3,570.9 75.8,575.2 84.7,578.8 80.3,585.2"/>
+<polyline class="f3_109ars1_th" points="80.3,702.9 75.8,707.2 84.7,710.8 80.3,717.2"/>
+<polyline class="f3_109ars1_th" points="369.3,570.9 364.9,575.2 373.8,578.8 369.3,585.2"/>
+<polyline class="f3_109ars1_th" points="369.3,702.9 364.9,707.2 373.8,710.8 369.3,717.2"/>
+<polyline class="f3_109ars1_th" points="108.8,628.9 119.5,639.6 108.8,650.3 98.1,639.6 108.8,628.9"/>
+<text class="f3_109ars1_sm" x="108.8" y="645" text-anchor="middle">A</text>
+<line class="f3_109ars1_ln" x1="358.6" y1="679.8" x2="142.7" y2="679.8" marker-end="url(#f3_109ars1_ah)"/>
+<text class="f3_109ars1_lb" x="362.2" y="685.1">原有柱</text>
+<line class="f3_109ars1_ln" x1="358.6" y1="647.6" x2="249.8" y2="647.6" marker-end="url(#f3_109ars1_ah)"/>
+<text class="f3_109ars1_lb" x="362.2" y="653">新增剪力牆</text>
+<polyline class="f3_109ars1_th" points="183.8,537 183.8,517.4 207,517.4"/>
+<text class="f3_109ars1_lb" x="210.5" y="522.7">原有梁</text>
+<text class="f3_109ars1_lb" x="387.2" y="713.6">註： 新增之剪力牆與原</text>
+<text class="f3_109ars1_lb" x="424.6" y="740.4">有結構梁，柱相接</text>
+<text class="f3_109ars1_lb" x="424.6" y="765.4">處，須植筋與之連</text>
+<text class="f3_109ars1_lb" x="424.6" y="792.1">接（號數及間距同</text>
+<text class="f3_109ars1_lb" x="424.6" y="815.3">剪力牆配筋）。</text>
+<text class="f3_109ars1_cp" x="225.7" y="795.7" text-anchor="middle">增設 RC 剪力強補強示意圖</text>
+</svg>
+<svg x="550" y="470" width="450" height="290" viewBox="550 470 450 290" overflow="visible">
+<style>
+  .f4_109ars1_ln{fill:none;stroke:#111;stroke-width:1.4}
+  .f4_109ars1_th{fill:none;stroke:#111;stroke-width:0.9}
+  .f4_109ars1_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:7 4}
+  .f4_109ars1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+  .f4_109ars1_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:17px}
+  .f4_109ars1_cp{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:21px}
+</style>
+<defs><pattern id="f4_109ars1_hx" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="0.9"/></pattern><marker id="f4_109ars1_ah" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker></defs>
+<line class="f4_109ars1_ln" x1="680.6" y1="488" x2="680.6" y2="651.2"/>
+<line class="f4_109ars1_ln" x1="720.8" y1="488" x2="720.8" y2="651.2"/>
+<line class="f4_109ars1_ln" x1="720.8" y1="548.6" x2="801.1" y2="548.6"/>
+<line class="f4_109ars1_ln" x1="720.8" y1="588.8" x2="801.1" y2="588.8"/>
+<line class="f4_109ars1_ln" x1="604.8" y1="550.4" x2="680.6" y2="550.4"/>
+<line class="f4_109ars1_ln" x1="604.8" y1="588.8" x2="680.6" y2="588.8"/>
+<line class="f4_109ars1_th" x1="630.7" y1="560.2" x2="706.5" y2="560.2"/>
+<line class="f4_109ars1_th" x1="630.7" y1="578.9" x2="706.5" y2="578.9"/>
+<polyline class="f4_109ars1_th" points="685.1,488 691,483.5 695.9,492.4 704.7,488"/>
+<polyline class="f4_109ars1_th" points="685.1,644.1 691,639.6 695.9,648.5 704.7,644.1"/>
+<polyline class="f4_109ars1_th" points="792.1,558.4 787.7,563.2 796.6,567.3 792.1,574.5"/>
+<polyline class="f4_109ars1_th" points="604.8,558.4 600.4,563.2 609.3,567.3 604.8,574.5"/>
+<polyline class="f4_109ars1_th" points="700.3,496 700.3,505.8 746.7,505.8"/>
+<text class="f4_109ars1_lb" x="750.2" y="510.3">原有柱</text>
+<polyline class="f4_109ars1_th" points="740.4,568.2 760,529 786.8,529"/>
+<text class="f4_109ars1_lb" x="790.4" y="533.5">原有梁</text>
+<text class="f4_109ars1_lb" x="569.1" y="533.5">新增梁</text>
+<polyline class="f4_109ars1_th" points="635.1,529 657.4,529 670.8,560.2"/>
+<text class="f4_109ars1_lb" x="752" y="612">原有結構植筋，</text>
+<text class="f4_109ars1_lb" x="752" y="636">與新設構架連接</text>
+<text class="f4_109ars1_cp" x="716.3" y="670.8" text-anchor="middle">詳圖 A</text>
+<line class="f4_109ars1_ln" x1="639.6" y1="676.2" x2="800.2" y2="676.2"/>
+<text class="f4_109ars1_cp" x="719" y="695.8" text-anchor="middle">Scale: N.T.S</text>
+<text class="f4_109ars1_cp" x="736" y="729.7" text-anchor="middle">加設外側構架補強示意圖</text>
+</svg>
+<svg x="30" y="875" width="470" height="520" viewBox="30 875 470 520" overflow="visible">
+<style>
+  .f5_109ars1_ln{fill:none;stroke:#111;stroke-width:1.4}
+  .f5_109ars1_th{fill:none;stroke:#111;stroke-width:0.9}
+  .f5_109ars1_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:7 4}
+  .f5_109ars1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+  .f5_109ars1_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:17px}
+  .f5_109ars1_cp{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:21px}
+</style>
+<defs><pattern id="f5_109ars1_hx" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="0.9"/></pattern><marker id="f5_109ars1_ah" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker></defs>
+<rect class="f5_109ars1_ln" x="112.4" y="947.4" width="58.9" height="58.9" rx="0"/>
+<rect x="105.3" y="940.2" width="14.3" height="14.3" fill="#4a4a4a" fill-opacity="0.6" stroke="#111" stroke-width="1.2"/>
+<rect x="164.1" y="940.2" width="14.3" height="14.3" fill="#4a4a4a" fill-opacity="0.6" stroke="#111" stroke-width="1.2"/>
+<rect x="105.3" y="999.1" width="14.3" height="14.3" fill="#4a4a4a" fill-opacity="0.6" stroke="#111" stroke-width="1.2"/>
+<rect x="164.1" y="999.1" width="14.3" height="14.3" fill="#4a4a4a" fill-opacity="0.6" stroke="#111" stroke-width="1.2"/>
+<line class="f5_109ars1_ln" x1="57.1" y1="959.9" x2="105.3" y2="959.9"/>
+<line class="f5_109ars1_ln" x1="178.4" y1="959.9" x2="210.5" y2="959.9"/>
+<line class="f5_109ars1_ln" x1="57.1" y1="993.8" x2="105.3" y2="993.8"/>
+<line class="f5_109ars1_ln" x1="178.4" y1="993.8" x2="210.5" y2="993.8"/>
+<line class="f5_109ars1_ln" x1="121.3" y1="924.2" x2="121.3" y2="940.2"/>
+<line class="f5_109ars1_ln" x1="155.2" y1="924.2" x2="155.2" y2="940.2"/>
+<line class="f5_109ars1_ln" x1="121.3" y1="1013.4" x2="121.3" y2="1031.2"/>
+<line class="f5_109ars1_ln" x1="155.2" y1="1013.4" x2="155.2" y2="1031.2"/>
+<polyline class="f5_109ars1_th" points="169.5,1004.5 185.5,1025.9"/>
+<text class="f5_109ars1_lb" x="189.1" y="1031.2">補強柱</text>
+<text class="f5_109ars1_cp" x="141.8" y="1058" text-anchor="middle">平面圖</text>
+<line class="f5_109ars1_ln" x1="110.6" y1="1062.4" x2="173.1" y2="1062.4"/>
+<rect x="89.2" y="1207.9" width="99.9" height="99.9" fill="url(#f5_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="103.5" y="1222.1" width="71.4" height="71.4" rx="5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<rect class="f5_109ars1_ln" x="110.6" y="1229.3" width="57.1" height="57.1" rx="4"/>
+<rect class="f5_109ars1_th" x="116.9" y="1235.5" width="44.6" height="44.6" rx="3"/>
+<text class="f5_109ars1_sm" x="139.2" y="1267.6" text-anchor="middle">原RC柱</text>
+<text class="f5_109ars1_lb" x="128.5" y="1150.8">加設箍筋</text>
+<text class="f5_109ars1_lb" x="117.8" y="1177.5">（或鋼絲網）</text>
+<polyline class="f5_109ars1_th" points="112.4,1182.9 105.3,1220.3"/>
+<text class="f5_109ars1_lb" x="60.7" y="1179.3" text-anchor="middle">新</text>
+<text class="f5_109ars1_lb" x="60.7" y="1201.6" text-anchor="middle">灌</text>
+<text class="f5_109ars1_lb" x="60.7" y="1223.9" text-anchor="middle">混</text>
+<text class="f5_109ars1_lb" x="60.7" y="1246.2" text-anchor="middle">凝</text>
+<text class="f5_109ars1_lb" x="60.7" y="1268.5" text-anchor="middle">土</text>
+<polyline class="f5_109ars1_th" points="73.1,1182.9 94.6,1218.6"/>
+<text class="f5_109ars1_cp" x="135.6" y="1322" text-anchor="middle">斷面圖</text>
+<line class="f5_109ars1_ln" x1="103.5" y1="1326.5" x2="167.7" y2="1326.5"/>
+<line class="f5_109ars1_ln" x1="344.3" y1="897.4" x2="344.3" y2="950.9"/>
+<line class="f5_109ars1_ln" x1="412.1" y1="897.4" x2="412.1" y2="950.9"/>
+<line class="f5_109ars1_ln" x1="285.5" y1="950.9" x2="344.3" y2="950.9"/>
+<line class="f5_109ars1_ln" x1="412.1" y1="950.9" x2="462.1" y2="950.9"/>
+<text class="f5_109ars1_lb" x="378.2" y="908.1" text-anchor="middle">原</text>
+<text class="f5_109ars1_lb" x="378.2" y="931.3" text-anchor="middle">RC</text>
+<text class="f5_109ars1_lb" x="378.2" y="954.5" text-anchor="middle">柱</text>
+<line class="f5_109ars1_ln" x1="285.5" y1="991.1" x2="462.1" y2="991.1"/>
+<line class="f5_109ars1_th" x1="331.8" y1="1009.8" x2="331.8" y2="1100.8"/>
+<line class="f5_109ars1_th" x1="350.4" y1="1009.8" x2="350.4" y2="1100.8"/>
+<line class="f5_109ars1_th" x1="369" y1="1009.8" x2="369" y2="1100.8"/>
+<line class="f5_109ars1_th" x1="387.5" y1="1009.8" x2="387.5" y2="1100.8"/>
+<line class="f5_109ars1_th" x1="406.1" y1="1009.8" x2="406.1" y2="1100.8"/>
+<line class="f5_109ars1_th" x1="424.6" y1="1009.8" x2="424.6" y2="1100.8"/>
+<line class="f5_109ars1_th" x1="331.8" y1="1009.8" x2="424.6" y2="1009.8"/>
+<line class="f5_109ars1_th" x1="331.8" y1="1028" x2="424.6" y2="1028"/>
+<line class="f5_109ars1_th" x1="331.8" y1="1046.2" x2="424.6" y2="1046.2"/>
+<line class="f5_109ars1_th" x1="331.8" y1="1064.4" x2="424.6" y2="1064.4"/>
+<line class="f5_109ars1_th" x1="331.8" y1="1082.6" x2="424.6" y2="1082.6"/>
+<line class="f5_109ars1_th" x1="331.8" y1="1100.8" x2="424.6" y2="1100.8"/>
+<text class="f5_109ars1_lb" x="248" y="1011.6">5cm 空隙</text>
+<polyline class="f5_109ars1_th" points="328.3,1008 349.7,1013.4"/>
+<text class="f5_109ars1_lb" x="463.9" y="1070.5" text-anchor="middle">主</text>
+<text class="f5_109ars1_lb" x="463.9" y="1093.7" text-anchor="middle">筋</text>
+<text class="f5_109ars1_lb" x="463.9" y="1116.9" text-anchor="middle">不</text>
+<text class="f5_109ars1_lb" x="463.9" y="1140.1" text-anchor="middle">穿</text>
+<text class="f5_109ars1_lb" x="463.9" y="1163.2" text-anchor="middle">透</text>
+<polyline class="f5_109ars1_th" points="381.8,1066.9 453.2,1075.8"/>
+<line class="f5_109ars1_ln" x1="296.2" y1="1100.8" x2="438.9" y2="1100.8"/>
+<line class="f5_109ars1_ds" x1="344.3" y1="1100.8" x2="344.3" y2="1200.7"/>
+<line class="f5_109ars1_ds" x1="406.8" y1="1100.8" x2="406.8" y2="1200.7"/>
+<line class="f5_109ars1_ln" x1="285.5" y1="1200.7" x2="344.3" y2="1200.7"/>
+<line class="f5_109ars1_ln" x1="406.8" y1="1200.7" x2="462.1" y2="1200.7"/>
+<line class="f5_109ars1_ln" x1="280.1" y1="1243.5" x2="344.3" y2="1243.5"/>
+<line class="f5_109ars1_ln" x1="405" y1="1243.5" x2="462.1" y2="1243.5"/>
+<line class="f5_109ars1_ln" x1="344.3" y1="1243.5" x2="344.3" y2="1302.4"/>
+<line class="f5_109ars1_ln" x1="405" y1="1243.5" x2="405" y2="1302.4"/>
+<text class="f5_109ars1_lb" x="239.1" y="1266.7">5cm 空隙</text>
+<polyline class="f5_109ars1_th" points="319.4,1263.2 342.6,1248.9"/>
+<text class="f5_109ars1_cp" x="380.9" y="1322" text-anchor="middle">立面圖</text>
+<line class="f5_109ars1_ln" x1="349.7" y1="1326.5" x2="412.1" y2="1326.5"/>
+<text class="f5_109ars1_cp" x="256" y="1370.2" text-anchor="middle">柱加設箍筋補強工法示意圖</text>
+</svg>
+<svg x="545" y="875" width="455" height="520" viewBox="545 875 455 520" overflow="visible">
+<style>
+  .f6_109ars1_ln{fill:none;stroke:#111;stroke-width:1.4}
+  .f6_109ars1_th{fill:none;stroke:#111;stroke-width:0.9}
+  .f6_109ars1_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:7 4}
+  .f6_109ars1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+  .f6_109ars1_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:17px}
+  .f6_109ars1_cp{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:21px}
+</style>
+<defs><pattern id="f6_109ars1_hx" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="0.9"/></pattern><marker id="f6_109ars1_ah" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker></defs>
+<rect class="f6_109ars1_ln" x="683.3" y="938.4" width="48.2" height="48.2" rx="0"/>
+<polyline class="f6_109ars1_ln" points="686,935.8 680.6,935.8 680.6,989.3 686,989.3"/>
+<polyline class="f6_109ars1_ln" points="728.8,935.8 734.2,935.8 734.2,989.3 728.8,989.3"/>
+<line class="f6_109ars1_ln" x1="628" y1="947.4" x2="683.3" y2="947.4"/>
+<line class="f6_109ars1_ln" x1="731.5" y1="947.4" x2="786.8" y2="947.4"/>
+<line class="f6_109ars1_ln" x1="628" y1="972.3" x2="683.3" y2="972.3"/>
+<line class="f6_109ars1_ln" x1="731.5" y1="972.3" x2="786.8" y2="972.3"/>
+<line class="f6_109ars1_ln" x1="694" y1="897.4" x2="694" y2="933.1"/>
+<line class="f6_109ars1_ln" x1="720.8" y1="897.4" x2="720.8" y2="933.1"/>
+<line class="f6_109ars1_ln" x1="694" y1="992" x2="694" y2="1018.7"/>
+<line class="f6_109ars1_ln" x1="720.8" y1="992" x2="720.8" y2="1018.7"/>
+<polyline class="f6_109ars1_th" points="731.5,938.4 747.5,922.4"/>
+<text class="f6_109ars1_lb" x="751.1" y="927.7">角鋼及常狀鋼板補強</text>
+<text class="f6_109ars1_cp" x="710.1" y="1036.6" text-anchor="middle">平面圖</text>
+<line class="f6_109ars1_ln" x1="679.8" y1="1041" x2="740.4" y2="1041"/>
+<rect x="565.6" y="1090.1" width="53.5" height="55.3" fill="url(#f6_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="571.8" y="1096.3" width="41" height="42.8" rx="4" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<rect class="f6_109ars1_th" x="577.2" y="1101.7" width="30.3" height="32.1" rx="3"/>
+<text class="f6_109ars1_cp" x="595" y="1231" text-anchor="middle">斷面圖</text>
+<line class="f6_109ars1_ln" x1="564.7" y1="1235.5" x2="625.3" y2="1235.5"/>
+<line class="f6_109ars1_ln" x1="760" y1="1031.2" x2="760" y2="1090.1"/>
+<line class="f6_109ars1_ln" x1="804.6" y1="1031.2" x2="804.6" y2="1090.1"/>
+<line class="f6_109ars1_ln" x1="713.6" y1="1090.1" x2="760" y2="1090.1"/>
+<line class="f6_109ars1_ln" x1="804.6" y1="1090.1" x2="851" y2="1090.1"/>
+<line class="f6_109ars1_ln" x1="713.6" y1="1120.4" x2="851" y2="1120.4"/>
+<line class="f6_109ars1_ln" x1="760" y1="1120.4" x2="760" y2="1129.3"/>
+<line class="f6_109ars1_ln" x1="804.6" y1="1120.4" x2="804.6" y2="1129.3"/>
+<rect class="f6_109ars1_ln" x="752.9" y="1129.3" width="58.9" height="9.8" rx="0"/>
+<rect class="f6_109ars1_ln" x="752.9" y="1144.9" width="58.9" height="9.8" rx="0"/>
+<rect class="f6_109ars1_ln" x="752.9" y="1160.4" width="58.9" height="9.8" rx="0"/>
+<rect class="f6_109ars1_ln" x="752.9" y="1175.9" width="58.9" height="9.8" rx="0"/>
+<rect class="f6_109ars1_ln" x="752.9" y="1191.4" width="58.9" height="9.8" rx="0"/>
+<rect class="f6_109ars1_ln" x="752.9" y="1207" width="58.9" height="9.8" rx="0"/>
+<rect class="f6_109ars1_ln" x="752.9" y="1222.5" width="58.9" height="9.8" rx="0"/>
+<rect class="f6_109ars1_ln" x="752.9" y="1238" width="58.9" height="9.8" rx="0"/>
+<rect class="f6_109ars1_ln" x="752.9" y="1253.5" width="58.9" height="9.8" rx="0"/>
+<line class="f6_109ars1_th" x1="758.3" y1="1129.3" x2="758.3" y2="1268.5"/>
+<line class="f6_109ars1_th" x1="806.4" y1="1129.3" x2="806.4" y2="1268.5"/>
+<polyline class="f6_109ars1_th" points="777.9,1227.5 782.2,1223 785.7,1231.9 792.1,1227.5"/>
+<line class="f6_109ars1_ln" x1="760" y1="1268.5" x2="760" y2="1272.1"/>
+<line class="f6_109ars1_ln" x1="804.6" y1="1268.5" x2="804.6" y2="1272.1"/>
+<line class="f6_109ars1_ln" x1="708.3" y1="1272.1" x2="851" y2="1272.1"/>
+<line class="f6_109ars1_ln" x1="708.3" y1="1298.8" x2="760" y2="1298.8"/>
+<line class="f6_109ars1_ln" x1="804.6" y1="1298.8" x2="851" y2="1298.8"/>
+<line class="f6_109ars1_ln" x1="760" y1="1298.8" x2="760" y2="1323.8"/>
+<line class="f6_109ars1_ln" x1="804.6" y1="1298.8" x2="804.6" y2="1323.8"/>
+<text class="f6_109ars1_lb" x="633.4" y="1181.1">帶狀鋼板</text>
+<polyline class="f6_109ars1_th" points="717.2,1175.7 754.7,1161.5"/>
+<text class="f6_109ars1_lb" x="672.6" y="1234.6">角鋼</text>
+<polyline class="f6_109ars1_th" points="715.4,1229.3 756.5,1202.5"/>
+<text class="f6_109ars1_cp" x="779.7" y="1341.7" text-anchor="middle">立面圖</text>
+<line class="f6_109ars1_ln" x1="749.3" y1="1346.1" x2="810" y2="1346.1"/>
+<text class="f6_109ars1_cp" x="751.1" y="1372" text-anchor="middle">柱帶狀鋼板補強工法示意圖</text>
+</svg>
+<svg x="65" y="1380" width="430" height="425" viewBox="65 1380 430 425" overflow="visible">
+<style>
+  .f7_109ars1_ln{fill:none;stroke:#111;stroke-width:1.4}
+  .f7_109ars1_th{fill:none;stroke:#111;stroke-width:0.9}
+  .f7_109ars1_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:7 4}
+  .f7_109ars1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+  .f7_109ars1_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:17px}
+  .f7_109ars1_cp{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:21px}
+</style>
+<defs><pattern id="f7_109ars1_hx" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="0.9"/></pattern><marker id="f7_109ars1_ah" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker></defs>
+<rect x="122.2" y="1478.1" width="60.7" height="60.7" fill="url(#f7_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="131.1" y="1487.1" width="42.8" height="42.8" rx="5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<rect class="f7_109ars1_th" x="136.5" y="1492.4" width="32.1" height="32.1" rx="4"/>
+<polyline class="f7_109ars1_th" points="175.7,1489.7 201.6,1489.7"/>
+<text class="f7_109ars1_lb" x="205.2" y="1495.1">介面注入</text>
+<text class="f7_109ars1_lb" x="205.2" y="1520.1">環氧樹脂</text>
+<polyline class="f7_109ars1_th" points="179.3,1532.6 223.9,1549.5"/>
+<text class="f7_109ars1_lb" x="227.5" y="1554.9">鋼板</text>
+<text class="f7_109ars1_cp" x="160.6" y="1575.4" text-anchor="middle">斷面圖</text>
+<line class="f7_109ars1_ln" x1="129.3" y1="1579.8" x2="191.8" y2="1579.8"/>
+<rect x="80.3" y="1641.4" width="75.8" height="69.6" fill="url(#f7_109ars1_hx)" stroke="#111" stroke-width="1.4"/>
+<rect x="89.2" y="1650.3" width="58" height="51.7" rx="5" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<line class="f7_109ars1_ln" x1="156.1" y1="1653" x2="210.5" y2="1653"/>
+<line class="f7_109ars1_ln" x1="156.1" y1="1692.2" x2="210.5" y2="1692.2"/>
+<line class="f7_109ars1_ln" x1="99.9" y1="1585.2" x2="99.9" y2="1641.4"/>
+<line class="f7_109ars1_ln" x1="135.6" y1="1585.2" x2="135.6" y2="1641.4"/>
+<line class="f7_109ars1_ln" x1="99.9" y1="1711" x2="99.9" y2="1742.2"/>
+<line class="f7_109ars1_ln" x1="135.6" y1="1711" x2="135.6" y2="1742.2"/>
+<polyline class="f7_109ars1_th" points="144.5,1641.4 165,1617.3"/>
+<text class="f7_109ars1_lb" x="168.6" y="1616.4">介面灌注環氧樹脂</text>
+<polyline class="f7_109ars1_th" points="153.4,1649.4 169.5,1638.7"/>
+<text class="f7_109ars1_lb" x="173.1" y="1639.6">柱圍封鋼板</text>
+<text class="f7_109ars1_cp" x="121.3" y="1755.6" text-anchor="middle">平面圖</text>
+<line class="f7_109ars1_ln" x1="91" y1="1760" x2="153.4" y2="1760"/>
+<line class="f7_109ars1_ln" x1="328.3" y1="1402.3" x2="328.3" y2="1438"/>
+<line class="f7_109ars1_ln" x1="386.3" y1="1402.3" x2="386.3" y2="1438"/>
+<line class="f7_109ars1_ln" x1="288.1" y1="1438" x2="328.3" y2="1438"/>
+<line class="f7_109ars1_ln" x1="386.3" y1="1438" x2="426.4" y2="1438"/>
+<text class="f7_109ars1_lb" x="356.8" y="1413.9" text-anchor="middle">原</text>
+<text class="f7_109ars1_lb" x="356.8" y="1438.9" text-anchor="middle">RC</text>
+<text class="f7_109ars1_lb" x="356.8" y="1463" text-anchor="middle">柱</text>
+<text class="f7_109ars1_lb" x="389.8" y="1459.4">RC 梁</text>
+<line class="f7_109ars1_ln" x1="288.1" y1="1470.1" x2="426.4" y2="1470.1"/>
+<rect class="f7_109ars1_ln" x="310.4" y="1482.6" width="93.7" height="8" rx="0"/>
+<rect class="f7_109ars1_ln" x="310.4" y="1541.5" width="93.7" height="8" rx="0"/>
+<rect class="f7_109ars1_ln" x="310.4" y="1599.5" width="93.7" height="8" rx="0"/>
+<line class="f7_109ars1_ln" x1="318.5" y1="1490.6" x2="318.5" y2="1541.5"/>
+<line class="f7_109ars1_ln" x1="397" y1="1490.6" x2="397" y2="1541.5"/>
+<line class="f7_109ars1_ln" x1="318.5" y1="1549.5" x2="318.5" y2="1599.5"/>
+<line class="f7_109ars1_ln" x1="397" y1="1549.5" x2="397" y2="1599.5"/>
+<line class="f7_109ars1_ds" x1="324.7" y1="1490.6" x2="324.7" y2="1541.5"/>
+<line class="f7_109ars1_ds" x1="390.7" y1="1490.6" x2="390.7" y2="1541.5"/>
+<line class="f7_109ars1_ds" x1="324.7" y1="1549.5" x2="324.7" y2="1599.5"/>
+<line class="f7_109ars1_ds" x1="390.7" y1="1549.5" x2="390.7" y2="1599.5"/>
+<line class="f7_109ars1_ln" x1="285.5" y1="1567.4" x2="318.5" y2="1567.4"/>
+<line class="f7_109ars1_ln" x1="397" y1="1567.4" x2="426.4" y2="1567.4"/>
+<polyline class="f7_109ars1_th" points="349.7,1562.9 355.6,1558.4 360.5,1567.4 369.3,1562.9"/>
+<line class="f7_109ars1_ln" x1="288.1" y1="1612" x2="426.4" y2="1612"/>
+<line class="f7_109ars1_ln" x1="328.3" y1="1645.9" x2="328.3" y2="1692.2"/>
+<line class="f7_109ars1_ln" x1="386.3" y1="1645.9" x2="386.3" y2="1692.2"/>
+<line class="f7_109ars1_ln" x1="288.1" y1="1645.9" x2="328.3" y2="1645.9"/>
+<line class="f7_109ars1_ln" x1="386.3" y1="1645.9" x2="426.4" y2="1645.9"/>
+<polyline class="f7_109ars1_th" points="404.1,1486.2 433.5,1532.6 404.1,1545.9"/>
+<text class="f7_109ars1_lb" x="437.1" y="1562.9">加勁</text>
+<text class="f7_109ars1_lb" x="437.1" y="1587">鋼板</text>
+<text class="f7_109ars1_cp" x="356.8" y="1727.9" text-anchor="middle">立面圖</text>
+<line class="f7_109ars1_ln" x1="325.6" y1="1732.4" x2="388" y2="1732.4"/>
+<text class="f7_109ars1_cp" x="249.8" y="1777.9" text-anchor="middle">柱圍封鋼板補強工法示意圖</text>
+</svg>
+<svg x="460" y="1385" width="540" height="425" viewBox="460 1385 540 425" overflow="visible">
+<style>
+  .f8_109ars1_ln{fill:none;stroke:#111;stroke-width:1.4}
+  .f8_109ars1_th{fill:none;stroke:#111;stroke-width:0.9}
+  .f8_109ars1_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:7 4}
+  .f8_109ars1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:20px}
+  .f8_109ars1_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:17px}
+  .f8_109ars1_cp{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:21px}
+</style>
+<defs><pattern id="f8_109ars1_hx" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="0.9"/></pattern><marker id="f8_109ars1_ah" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#111"/></marker></defs>
+<rect x="485.3" y="1509.4" width="57.1" height="55.3" rx="10" fill="#4a4a4a" fill-opacity="0.55" stroke="#111" stroke-width="1.4"/>
+<rect x="490.6" y="1514.7" width="46.4" height="44.6" rx="8" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<text class="f8_109ars1_sm" x="513.8" y="1545" text-anchor="middle">RC柱</text>
+<text class="f8_109ars1_lb" x="503.1" y="1480.8">複合材料</text>
+<text class="f8_109ars1_lb" x="504.9" y="1504">圍束</text>
+<text class="f8_109ars1_lb" x="549.5" y="1504">R 角處理</text>
+<polyline class="f8_109ars1_th" points="496,1486.2 488.8,1509.4"/>
+<polyline class="f8_109ars1_th" points="544.2,1507.6 547.7,1513.8"/>
+<text class="f8_109ars1_cp" x="513.8" y="1589.7" text-anchor="middle">斷面圖</text>
+<line class="f8_109ars1_ln" x1="483.5" y1="1594.1" x2="544.2" y2="1594.1"/>
+<line class="f8_109ars1_ln" x1="626.2" y1="1454.1" x2="626.2" y2="1480.8"/>
+<line class="f8_109ars1_ln" x1="658.3" y1="1454.1" x2="658.3" y2="1480.8"/>
+<line class="f8_109ars1_ln" x1="562" y1="1480.8" x2="626.2" y2="1480.8"/>
+<line class="f8_109ars1_ln" x1="658.3" y1="1480.8" x2="736.8" y2="1480.8"/>
+<line class="f8_109ars1_ln" x1="560.2" y1="1507.6" x2="736.8" y2="1507.6"/>
+<rect x="626.2" y="1509.4" width="32.1" height="121.3" fill="#4a4a4a" fill-opacity="0.35" stroke="#111" stroke-width="1.4"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1516.5" x2="658.3" y2="1516.5"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1523.8" x2="658.3" y2="1523.8"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1531.1" x2="658.3" y2="1531.1"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1538.4" x2="658.3" y2="1538.4"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1545.8" x2="658.3" y2="1545.8"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1553.1" x2="658.3" y2="1553.1"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1560.4" x2="658.3" y2="1560.4"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1567.7" x2="658.3" y2="1567.7"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1575" x2="658.3" y2="1575"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1582.3" x2="658.3" y2="1582.3"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1589.7" x2="658.3" y2="1589.7"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1597" x2="658.3" y2="1597"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1604.3" x2="658.3" y2="1604.3"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1611.6" x2="658.3" y2="1611.6"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1618.9" x2="658.3" y2="1618.9"/>
+<line class="f8_109ars1_th" x1="626.2" y1="1626.2" x2="658.3" y2="1626.2"/>
+<line class="f8_109ars1_ln" x1="560.2" y1="1634.3" x2="736.8" y2="1634.3"/>
+<line class="f8_109ars1_ln" x1="562" y1="1664.6" x2="626.2" y2="1664.6"/>
+<line class="f8_109ars1_ln" x1="658.3" y1="1664.6" x2="736.8" y2="1664.6"/>
+<line class="f8_109ars1_ln" x1="626.2" y1="1664.6" x2="626.2" y2="1696.7"/>
+<line class="f8_109ars1_ln" x1="658.3" y1="1664.6" x2="658.3" y2="1696.7"/>
+<text class="f8_109ars1_cp" x="641.4" y="1727" text-anchor="middle">立面圖</text>
+<line class="f8_109ars1_ln" x1="610.2" y1="1731.5" x2="672.6" y2="1731.5"/>
+<rect x="771.6" y="1547.7" width="76.7" height="71.4" rx="9" fill="#4a4a4a" fill-opacity="0.55" stroke="#111" stroke-width="1.4"/>
+<rect x="776.1" y="1552.2" width="67.8" height="62.4" rx="6" fill="#fff" stroke="#111" stroke-width="1.4"/>
+<line class="f8_109ars1_ln" x1="735.1" y1="1566.5" x2="771.6" y2="1566.5"/>
+<line class="f8_109ars1_ln" x1="848.3" y1="1566.5" x2="940.2" y2="1566.5"/>
+<line class="f8_109ars1_ln" x1="735.1" y1="1596.8" x2="771.6" y2="1596.8"/>
+<line class="f8_109ars1_ln" x1="848.3" y1="1596.8" x2="940.2" y2="1596.8"/>
+<line class="f8_109ars1_ln" x1="795.7" y1="1477.3" x2="795.7" y2="1547.7"/>
+<line class="f8_109ars1_ln" x1="826" y1="1477.3" x2="826" y2="1547.7"/>
+<line class="f8_109ars1_ln" x1="795.7" y1="1619.1" x2="795.7" y2="1696.7"/>
+<line class="f8_109ars1_ln" x1="826" y1="1619.1" x2="826" y2="1696.7"/>
+<text class="f8_109ars1_sm" x="810" y="1591.4" text-anchor="middle">RC柱</text>
+<text class="f8_109ars1_lb" x="867.1" y="1591.4">RC樑</text>
+<text class="f8_109ars1_lb" x="867.1" y="1507.6">複合材料</text>
+<text class="f8_109ars1_lb" x="867.1" y="1532.6">圍封補強</text>
+<polyline class="f8_109ars1_th" points="843.9,1552.2 863.5,1539.7"/>
+<polyline class="f8_109ars1_th" points="848.3,1621.8 858.2,1628.9"/>
+<text class="f8_109ars1_lb" x="861.7" y="1634.3">R 角處理</text>
+<text class="f8_109ars1_cp" x="811.8" y="1709.2" text-anchor="middle">平面圖</text>
+<line class="f8_109ars1_ln" x1="781.4" y1="1713.6" x2="842.1" y2="1713.6"/>
+<text class="f8_109ars1_cp" x="704.7" y="1782.3" text-anchor="middle">柱圍封複合材料補強工法示意圖</text>
+</svg>
+</svg>

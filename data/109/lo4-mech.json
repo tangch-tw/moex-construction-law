@@ -34,7 +34,7 @@
    "mode": "review",
    "question": "如圖示鋼纜 ABCD 分別於 B 點與 C 點懸掛兩個載重，已知 d_C = 1.8 m，略去鋼纜重量。試求：\n（一）d_B 的距離；（15 分）\n（二）鋼纜最大的張力 T_max。（10 分）",
    "question_image": "img/109-lo4-mech-1-q.png",
-   "answer_image": "img/109-lo4-mech-1-a.png",
+   "answer_image": "img/109-lo4-mech-1-a.svg",
    "reference_answer": "（一）計算支承反力：\n整體力矩平衡 ΣM_A = 0：10 × 4 + 6 × 7 = R_D × 10，得 R_D = 8.2 kN。\n整體垂直力平衡 ΣF_y = 0：R_A + R_D = 10 + 6，得 R_A = 7.8 kN。\nCD 段斜率關係：H_D / R_D = 3 / 1.8，即 H_D / 8.2 = 3 / 1.8，得 H_D = 13.67 kN。\n整體水平力平衡 ΣF_x = 0：H_A = H_D = 13.67 kN。\n\n（二）計算 d_B：H_A / R_A = 4 / d_B，即 13.67 / 7.8 = 4 / d_B，得 d_B = 2.28 m。\n\n（三）鋼纜最大張力 T_max：CD 段的斜率大於 AB 段斜率，故最大繩張力發生在 CD 段。\nT_max = T_CD = √(H_D² + R_D²) = √(13.67² + 8.2²) = 15.93 kN。",
    "legal_source": "",
    "law_tags": [
@@ -190,7 +190,7 @@
    "mode": "review",
    "question": "請繪出 ABC 梁之剪力圖及彎矩圖（標示相關值或函數）。（25 分）",
    "question_image": "img/109-lo4-mech-4-q.png",
-   "answer_image": "img/109-lo4-mech-4-a.png",
+   "answer_image": "img/109-lo4-mech-4-a.svg",
    "reference_answer": "（一）計算支承反力：\nΣM_A = 0：(3 × 6) × 3 = (3/5) S_BD × 4，得 S_BD = 22.5 kN。\nΣF_y = 0：R_A + (3/5) S_BD = 3 × 6，得 R_A = 4.5 kN。\nΣF_x = 0：H_A = (4/5) S_BD = 18 kN。\n\n（二）繪製剪力彎矩圖：\n剪力圖：A 點 4.5 kN，向右遞減，於距 A 點 1.5 m 處為零，至 B 點左側為 −7.5 kN；B 點因 BD 桿垂直分力 13.5 kN 而跳升至 +6 kN，至 C 點遞減為零。\n彎矩圖：距 A 點 1.5 m 處有最大正彎矩 3.375 kN-m；B 點為負彎矩 −6 kN-m；A 點與 C 點為零。\n完整圖形詳參考解圖。",
    "legal_source": "",
    "law_tags": [

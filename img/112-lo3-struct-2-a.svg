@@ -1,0 +1,104 @@
+<svg width="1000" height="520" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>
+  .l32s2_ln{fill:none;stroke:#111;stroke-width:2.6;stroke-linecap:round}
+  .l32s2_nd{fill:#fff;stroke:#111;stroke-width:2.4}
+  .l32s2_sp{fill:#fff;stroke:#111;stroke-width:2.4}
+  .l32s2_pl{fill:#111}
+  .l32s2_hx{fill:none;stroke:#111;stroke-width:1.6}
+  .l32s2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  .l32s2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+</style>
+<defs>
+  <marker id="l32s2_ah" viewBox="0 0 10 10" refX="9.6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+</defs>
+<g class="l32s2_ln">
+  <line x1="99.0" y1="154.8" x2="739.8" y2="154.8"/>
+  <line x1="99.0" y1="315.0" x2="739.8" y2="315.0"/>
+  <line x1="99.0" y1="154.8" x2="99.0" y2="315.0"/>
+  <line x1="419.4" y1="154.8" x2="419.4" y2="315.0"/>
+  <line x1="739.8" y1="154.8" x2="739.8" y2="315.0"/>
+  <line x1="99.0" y1="315.0" x2="419.4" y2="154.8"/>
+  <line x1="419.4" y1="154.8" x2="739.8" y2="315.0"/>
+</g>
+<g class="l32s2_nd">
+  <circle cx="99.0" cy="154.8" r="11.6"/>
+  <circle cx="419.4" cy="154.8" r="11.6"/>
+  <circle cx="739.8" cy="154.8" r="11.6"/>
+  <circle cx="99.0" cy="315.0" r="11.6"/>
+  <circle cx="419.4" cy="315.0" r="11.6"/>
+  <circle cx="739.8" cy="315.0" r="11.6"/>
+</g>
+<line class="l32s2_ln" x1="99.0" y1="62.3" x2="99.0" y2="115.7" stroke-width="3"/>
+<path class="l32s2_pl" d="M86.5,115.7 L111.5,115.7 L99.0,154.8 z"/>
+<line class="l32s2_ln" x1="419.4" y1="62.3" x2="419.4" y2="115.7" stroke-width="3"/>
+<path class="l32s2_pl" d="M406.9,115.7 L431.9,115.7 L419.4,154.8 z"/>
+<line class="l32s2_ln" x1="739.8" y1="62.3" x2="739.8" y2="115.7" stroke-width="3"/>
+<path class="l32s2_pl" d="M727.3,115.7 L752.3,115.7 L739.8,154.8 z"/>
+<g class="l32s2_lb" font-size="28" text-anchor="middle">
+  <text x="95.4" y="55.2">1<tspan class="l32s2_it">kN</tspan></text>
+  <text x="412.3" y="55.2">2<tspan class="l32s2_it">kN</tspan></text>
+  <text x="745.1" y="55.2">1<tspan class="l32s2_it">kN</tspan></text>
+</g>
+<g class="l32s2_lb" font-size="28" text-anchor="middle">
+  <text x="61.6" y="151.3">A</text>
+  <text x="380.2" y="151.3">B</text>
+  <text x="775.4" y="151.3">C</text>
+  <text x="61.6" y="325.7">D</text>
+  <text x="419.4" y="368.4">E</text>
+  <text x="693.5" y="368.4">F</text>
+</g>
+<g class="l32s2_lb" font-size="26" text-anchor="middle">
+  <text x="257.4" y="147.7">0</text>
+  <text x="588.5" y="147.7">0</text>
+  <text x="437.2" y="258.1">0</text>
+  <text x="257.4" y="311.5">+2</text>
+  <text x="588.5" y="311.5">+2</text>
+  <text x="59.8" y="258.1">−1</text>
+  <text x="800.3" y="258.1">−1</text>
+</g>
+<g transform="translate(245.0,215.4) rotate(-26.57)">
+  <text class="l32s2_lb" font-size="26" text-anchor="middle" x="0" y="0">−√5</text>
+  <line class="l32s2_hx" x1="7" y1="-18.2" x2="20.5" y2="-18.2"/>
+</g>
+<g transform="translate(593.8,215.4) rotate(26.57)">
+  <text class="l32s2_lb" font-size="26" text-anchor="middle" x="0" y="0">−√5</text>
+  <line class="l32s2_hx" x1="7" y1="-18.2" x2="20.5" y2="-18.2"/>
+</g>
+<path class="l32s2_sp" d="M99.0,326.6 L72.3,340.8 L125.7,340.8 z"/>
+<rect class="l32s2_pl" x="68.7" y="340.8" width="60.6" height="4.5"/>
+  <circle class="l32s2_sp" cx="76.8" cy="351.4" r="6.1" stroke-width="1.8"/>
+  <circle class="l32s2_sp" cx="87.8" cy="351.4" r="6.1" stroke-width="1.8"/>
+  <circle class="l32s2_sp" cx="99.0" cy="351.4" r="6.1" stroke-width="1.8"/>
+  <circle class="l32s2_sp" cx="110.2" cy="351.4" r="6.1" stroke-width="1.8"/>
+  <circle class="l32s2_sp" cx="121.2" cy="351.4" r="6.1" stroke-width="1.8"/>
+<rect class="l32s2_pl" x="68.7" y="357.5" width="60.6" height="4.5"/>
+<g class="l32s2_hx">
+  <line x1="68.7" y1="385.1" x2="86.5" y2="362.0"/>
+  <line x1="78.5" y1="385.1" x2="96.3" y2="362.0"/>
+  <line x1="88.3" y1="385.1" x2="106.1" y2="362.0"/>
+  <line x1="98.1" y1="385.1" x2="115.9" y2="362.0"/>
+  <line x1="107.9" y1="385.1" x2="125.7" y2="362.0"/>
+  <line x1="117.7" y1="385.1" x2="135.5" y2="362.0"/>
+</g>
+<path class="l32s2_pl" d="M99.0,362.0 L86.5,392.3 L111.5,392.3 z"/>
+<line class="l32s2_ln" x1="99.0" y1="392.3" x2="99.0" y2="441.4" stroke-width="3"/>
+<path class="l32s2_sp" d="M739.8,326.6 L714.9,347.0 L764.6999999999999,347.0 z"/>
+<rect class="l32s2_pl" x="711.3" y="347.0" width="57.0" height="5.3"/>
+<g class="l32s2_hx">
+  <line x1="711.3" y1="375.4" x2="729.1" y2="352.3"/>
+  <line x1="721.1" y1="375.4" x2="738.9" y2="352.3"/>
+  <line x1="730.9" y1="375.4" x2="748.7" y2="352.3"/>
+  <line x1="740.7" y1="375.4" x2="758.5" y2="352.3"/>
+  <line x1="750.5" y1="375.4" x2="768.3" y2="352.3"/>
+  <line x1="760.3" y1="375.4" x2="778.1" y2="352.3"/>
+</g>
+<path class="l32s2_pl" d="M739.8,352.3 L727.3,382.6 L752.3,382.6 z"/>
+<line class="l32s2_ln" x1="739.8" y1="382.6" x2="739.8" y2="441.4" stroke-width="3"/>
+<g class="l32s2_lb" font-size="28">
+  <text x="81.2" y="493.0"><tspan class="l32s2_it">R</tspan><tspan class="l32s2_it" font-size="20" dy="7">D</tspan><tspan dy="-7"> = 2</tspan></text>
+  <text x="718.4" y="493.0"><tspan class="l32s2_it">R</tspan><tspan class="l32s2_it" font-size="20" dy="7">F</tspan><tspan dy="-7"> = 2</tspan></text>
+</g>
+<line class="l32s2_ln" x1="844.8" y1="315.0" x2="764.7" y2="315.0" stroke-width="3" marker-end="url(#l32s2_ah)"/>
+<text class="l32s2_lb" font-size="28" x="859.1" y="336.4"><tspan class="l32s2_it">H</tspan><tspan class="l32s2_it" font-size="20" dy="7">F</tspan><tspan dy="-7"> = 0</tspan></text>
+</svg>

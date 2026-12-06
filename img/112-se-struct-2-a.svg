@@ -1,0 +1,249 @@
+<svg width="1000" height="860" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 860" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="210" y="0" width="580" height="360" viewBox="210 0 580 360" overflow="visible">
+  <defs>
+    <marker id="f1_112ses2_ah" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="7" markerHeight="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L12,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f1_112ses2_ln{fill:none;stroke:#111;stroke-width:1.9}
+    .f1_112ses2_th{fill:none;stroke:#111;stroke-width:1.3}
+    .f1_112ses2_ar{fill:none;stroke:#111;stroke-width:1.9;marker-end:url(#f1_112ses2_ah)}
+    .f1_112ses2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f1_112ses2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <g class="f1_112ses2_ln">
+    <line class="f1_112ses2_ln" x1="308.0" y1="96.5" x2="691.0" y2="96.5"/>
+    <line class="f1_112ses2_ln" x1="308.0" y1="192.5" x2="691.0" y2="192.5"/>
+    <line class="f1_112ses2_ln" x1="308.0" y1="96.5" x2="308.0" y2="192.5"/>
+    <line class="f1_112ses2_ln" x1="404.0" y1="96.5" x2="404.0" y2="192.5"/>
+    <line class="f1_112ses2_ln" x1="499.0" y1="96.5" x2="499.0" y2="192.5"/>
+    <line class="f1_112ses2_ln" x1="595.0" y1="96.5" x2="595.0" y2="192.5"/>
+    <line class="f1_112ses2_ln" x1="691.0" y1="96.5" x2="691.0" y2="192.5"/>
+    <line class="f1_112ses2_ln" x1="308.0" y1="192.5" x2="404.0" y2="96.5"/>
+    <line class="f1_112ses2_ln" x1="404.0" y1="192.5" x2="499.0" y2="96.5"/>
+    <line class="f1_112ses2_ln" x1="499.0" y1="96.5" x2="595.0" y2="192.5"/>
+    <line class="f1_112ses2_ln" x1="595.0" y1="96.5" x2="691.0" y2="192.5"/>
+  </g>
+  <g class="f1_112ses2_ln">
+    <polygon points="308.0,193.0 301.0,203.0 315.0,203.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+    <line class="f1_112ses2_ln" x1="296.0" y1="203.0" x2="321.0" y2="203.0"/>
+  </g>
+  <g class="f1_112ses2_th">
+    <line x1="301.5" y1="203.0" x2="296.0" y2="208.5"/>
+    <line x1="307.0" y1="203.0" x2="296.0" y2="214.0"/>
+    <line x1="312.5" y1="203.0" x2="301.5" y2="214.0"/>
+    <line x1="318.0" y1="203.0" x2="307.0" y2="214.0"/>
+    <line x1="321.0" y1="205.5" x2="312.5" y2="214.0"/>
+    <line x1="321.0" y1="211.0" x2="318.0" y2="214.0"/>
+  </g>
+  <g class="f1_112ses2_ln">
+    <polygon points="499.0,194.0 492.0,203.0 506.0,203.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+    <line class="f1_112ses2_ln" x1="490.0" y1="203.0" x2="509.0" y2="203.0"/>
+    <line class="f1_112ses2_ln" x1="490.0" y1="210.0" x2="509.0" y2="210.0"/>
+  </g>
+  <g class="f1_112ses2_th">
+    <circle cx="494.5" cy="206.5" r="3.1" fill="#fff"/>
+    <circle cx="504.5" cy="206.5" r="3.1" fill="#fff"/>
+  </g>
+  <g class="f1_112ses2_th">
+    <line x1="492.5" y1="210.5" x2="487.0" y2="216.0"/>
+    <line x1="498.0" y1="210.5" x2="487.0" y2="221.5"/>
+    <line x1="503.5" y1="210.5" x2="492.5" y2="221.5"/>
+    <line x1="509.0" y1="210.5" x2="498.0" y2="221.5"/>
+    <line x1="512.0" y1="213.0" x2="503.5" y2="221.5"/>
+    <line x1="512.0" y1="218.5" x2="509.0" y2="221.5"/>
+  </g>
+  <g class="f1_112ses2_ar">
+    <line class="f1_112ses2_ar" x1="305.0" y1="192.5" x2="234.0" y2="192.5"/>
+    <line class="f1_112ses2_ar" x1="308.0" y1="211.0" x2="308.0" y2="288.0"/>
+    <line class="f1_112ses2_ar" x1="499.0" y1="288.0" x2="499.0" y2="219.0"/>
+    <line class="f1_112ses2_ar" x1="691.0" y1="20.0" x2="691.0" y2="91.0"/>
+  </g>
+  <g class="f1_112ses2_th">
+    <line class="f1_112ses2_th" x1="755.0" y1="99.0" x2="755.0" y2="138.0"/>
+    <line class="f1_112ses2_th" x1="755.0" y1="155.0" x2="755.0" y2="196.0"/>
+    <line class="f1_112ses2_th" x1="739.0" y1="99.0" x2="757.0" y2="99.0"/>
+    <line class="f1_112ses2_th" x1="739.0" y1="196.0" x2="757.0" y2="196.0"/>
+    <line class="f1_112ses2_th" x1="749.0" y1="105.0" x2="761.0" y2="93.0"/>
+    <line class="f1_112ses2_th" x1="749.0" y1="202.0" x2="761.0" y2="190.0"/>
+    <line class="f1_112ses2_th" x1="302.0" y1="336.0" x2="697.0" y2="336.0"/>
+    <line class="f1_112ses2_th" x1="308.0" y1="304.0" x2="308.0" y2="336.0"/>
+    <line class="f1_112ses2_th" x1="302.0" y1="342.0" x2="314.0" y2="330.0"/>
+    <line class="f1_112ses2_th" x1="404.0" y1="304.0" x2="404.0" y2="336.0"/>
+    <line class="f1_112ses2_th" x1="398.0" y1="342.0" x2="410.0" y2="330.0"/>
+    <line class="f1_112ses2_th" x1="499.0" y1="304.0" x2="499.0" y2="336.0"/>
+    <line class="f1_112ses2_th" x1="493.0" y1="342.0" x2="505.0" y2="330.0"/>
+    <line class="f1_112ses2_th" x1="595.0" y1="304.0" x2="595.0" y2="336.0"/>
+    <line class="f1_112ses2_th" x1="589.0" y1="342.0" x2="601.0" y2="330.0"/>
+    <line class="f1_112ses2_th" x1="691.0" y1="304.0" x2="691.0" y2="336.0"/>
+    <line class="f1_112ses2_th" x1="685.0" y1="342.0" x2="697.0" y2="330.0"/>
+  </g>
+  <g>
+    <text class="f1_112ses2_lb" font-size="21" x="299.0" y="86.0" text-anchor="middle">b</text>
+    <text class="f1_112ses2_lb" font-size="21" x="398.0" y="87.0" text-anchor="middle">d</text>
+    <text class="f1_112ses2_lb" font-size="21" x="491.0" y="87.0" text-anchor="middle">f</text>
+    <text class="f1_112ses2_lb" font-size="21" x="606.0" y="88.0" text-anchor="middle">h</text>
+    <text class="f1_112ses2_lb" font-size="21" x="705.0" y="91.0" text-anchor="middle">j</text>
+    <text class="f1_112ses2_lb" font-size="21" x="298.0" y="187.0" text-anchor="middle">a</text>
+    <text class="f1_112ses2_lb" font-size="21" x="394.0" y="187.0" text-anchor="middle">c</text>
+    <text class="f1_112ses2_lb" font-size="21" x="490.0" y="188.0" text-anchor="middle">e</text>
+    <text class="f1_112ses2_lb" font-size="21" x="606.0" y="188.0" text-anchor="middle">g</text>
+    <text class="f1_112ses2_lb" font-size="21" x="704.0" y="188.0" text-anchor="middle">i</text>
+    <text class="f1_112ses2_lb" font-size="21" x="258.0" y="178.0" text-anchor="middle">Ha</text>
+    <text class="f1_112ses2_lb" font-size="21" x="284.0" y="271.0" text-anchor="middle">Ra</text>
+    <text class="f1_112ses2_lb" font-size="21" x="483.0" y="272.0" text-anchor="middle">Re</text>
+    <text class="f1_112ses2_lb" font-size="21" x="674.0" y="35.0" text-anchor="middle">P</text>
+    <text class="f1_112ses2_lb" font-size="21" x="756.0" y="157.0" text-anchor="middle">L</text>
+    <text class="f1_112ses2_lb" font-size="21" x="357.5" y="330.0" text-anchor="middle">L</text>
+    <text class="f1_112ses2_lb" font-size="21" x="453.5" y="330.0" text-anchor="middle">L</text>
+    <text class="f1_112ses2_lb" font-size="21" x="549.5" y="330.0" text-anchor="middle">L</text>
+    <text class="f1_112ses2_lb" font-size="21" x="646.5" y="330.0" text-anchor="middle">L</text>
+  </g>
+</svg>
+<svg x="260" y="395" width="160" height="170" viewBox="260 395 160 170" overflow="visible">
+  <defs>
+    <marker id="f2_112ses2_ah" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="7" markerHeight="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L12,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f2_112ses2_ln{fill:none;stroke:#111;stroke-width:1.9}
+    .f2_112ses2_th{fill:none;stroke:#111;stroke-width:1.3}
+    .f2_112ses2_ar{fill:none;stroke:#111;stroke-width:1.9;marker-end:url(#f2_112ses2_ah)}
+    .f2_112ses2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f2_112ses2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <circle class="f2_112ses2_ln" cx="342.5" cy="484.0" r="3.6" fill="#fff"/>
+  <line class="f2_112ses2_ar" x1="343.0" y1="431.0" x2="343.0" y2="476.0"/>
+  <line class="f2_112ses2_ar" x1="290.0" y1="480.0" x2="334.0" y2="480.0"/>
+  <line class="f2_112ses2_ar" x1="343.0" y1="536.0" x2="343.0" y2="490.0"/>
+  <text class="f2_112ses2_lb" font-size="21" x="342.0" y="423.0" text-anchor="middle">P</text>
+  <text class="f2_112ses2_it" font-size="21" x="305.0" y="467.0" text-anchor="end">S<tspan dy="5" font-size="15">hj</tspan><tspan dy="-5"> </tspan></text>
+  <text class="f2_112ses2_lb" font-size="21" x="357.0" y="498.0" text-anchor="start">j</text>
+  <text class="f2_112ses2_it" font-size="21" x="357.0" y="539.0" text-anchor="start">S<tspan dy="5" font-size="15">ij</tspan><tspan dy="-5"> </tspan></text>
+</svg>
+<svg x="450" y="355" width="290" height="250" viewBox="450 355 290 250" overflow="visible">
+  <defs>
+    <marker id="f3_112ses2_ah" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="7" markerHeight="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L12,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f3_112ses2_ln{fill:none;stroke:#111;stroke-width:1.9}
+    .f3_112ses2_th{fill:none;stroke:#111;stroke-width:1.3}
+    .f3_112ses2_ar{fill:none;stroke:#111;stroke-width:1.9;marker-end:url(#f3_112ses2_ah)}
+    .f3_112ses2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f3_112ses2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <g class="f3_112ses2_ln">
+    <line class="f3_112ses2_ln" x1="523.0" y1="464.0" x2="698.5" y2="464.0"/>
+    <line class="f3_112ses2_ln" x1="523.0" y1="581.0" x2="698.5" y2="581.0"/>
+    <line class="f3_112ses2_ln" x1="581.5" y1="464.0" x2="581.5" y2="581.0"/>
+    <line class="f3_112ses2_ln" x1="698.5" y1="464.0" x2="698.5" y2="581.0"/>
+    <line class="f3_112ses2_ln" x1="581.5" y1="464.0" x2="698.5" y2="581.0"/>
+    <line class="f3_112ses2_ln" x1="523.0" y1="523.0" x2="581.5" y2="581.0"/>
+  </g>
+  <line class="f3_112ses2_ar" x1="519.0" y1="464.0" x2="473.0" y2="464.0"/>
+  <line class="f3_112ses2_ar" x1="519.0" y1="519.0" x2="488.0" y2="485.0"/>
+  <line class="f3_112ses2_ar" x1="470.0" y1="581.0" x2="519.0" y2="581.0"/>
+  <line class="f3_112ses2_ar" x1="699.0" y1="375.0" x2="699.0" y2="458.0"/>
+  <text class="f3_112ses2_lb" font-size="21" x="676.0" y="385.0" text-anchor="middle">P</text>
+  <text class="f3_112ses2_it" font-size="21" x="486.0" y="451.0" text-anchor="start">S<tspan dy="5" font-size="15">fh</tspan><tspan dy="-5"> </tspan></text>
+  <text class="f3_112ses2_it" font-size="21" x="482.0" y="521.0" text-anchor="start">S<tspan dy="5" font-size="15">fg</tspan><tspan dy="-5"> </tspan></text>
+  <text class="f3_112ses2_it" font-size="21" x="471.0" y="565.0" text-anchor="start">S<tspan dy="5" font-size="15">eg</tspan><tspan dy="-5"> </tspan></text>
+  <text class="f3_112ses2_lb" font-size="21" x="591.0" y="456.0" text-anchor="middle">h</text>
+  <text class="f3_112ses2_lb" font-size="21" x="715.0" y="469.0" text-anchor="middle">j</text>
+  <text class="f3_112ses2_lb" font-size="21" x="590.0" y="579.0" text-anchor="middle">g</text>
+  <text class="f3_112ses2_lb" font-size="21" x="715.0" y="583.0" text-anchor="middle">i</text>
+</svg>
+<svg x="230" y="600" width="540" height="260" viewBox="230 600 540 260" overflow="visible">
+  <defs>
+    <marker id="f4_112ses2_ah" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="7" markerHeight="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L12,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f4_112ses2_ln{fill:none;stroke:#111;stroke-width:1.9}
+    .f4_112ses2_th{fill:none;stroke:#111;stroke-width:1.3}
+    .f4_112ses2_ar{fill:none;stroke:#111;stroke-width:1.9;marker-end:url(#f4_112ses2_ah)}
+    .f4_112ses2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f4_112ses2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <g class="f4_112ses2_ln">
+    <line class="f4_112ses2_ln" x1="282.5" y1="699.0" x2="691.5" y2="699.0"/>
+    <line class="f4_112ses2_ln" x1="282.5" y1="804.5" x2="691.5" y2="804.5"/>
+    <line class="f4_112ses2_ln" x1="282.5" y1="699.0" x2="282.5" y2="804.5"/>
+    <line class="f4_112ses2_ln" x1="384.5" y1="699.0" x2="384.5" y2="804.5"/>
+    <line class="f4_112ses2_ln" x1="486.8" y1="699.0" x2="486.8" y2="804.5"/>
+    <line class="f4_112ses2_ln" x1="589.0" y1="699.0" x2="589.0" y2="804.5"/>
+    <line class="f4_112ses2_ln" x1="691.5" y1="699.0" x2="691.5" y2="804.5"/>
+    <line class="f4_112ses2_ln" x1="282.5" y1="804.5" x2="384.5" y2="699.0"/>
+    <line class="f4_112ses2_ln" x1="384.5" y1="804.5" x2="486.8" y2="699.0"/>
+    <line class="f4_112ses2_ln" x1="486.8" y1="699.0" x2="589.0" y2="804.5"/>
+    <line class="f4_112ses2_ln" x1="589.0" y1="699.0" x2="691.5" y2="804.5"/>
+  </g>
+  <g class="f4_112ses2_ln">
+    <polygon points="282.5,805.0 275.5,815.0 289.5,815.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+    <line class="f4_112ses2_ln" x1="270.0" y1="815.0" x2="295.0" y2="815.0"/>
+    <polygon points="486.8,805.0 479.8,814.0 493.8,814.0" fill="#fff" stroke="#111" stroke-width="1.6"/>
+    <line class="f4_112ses2_ln" x1="478.0" y1="814.0" x2="496.0" y2="814.0"/>
+    <line class="f4_112ses2_ln" x1="478.0" y1="821.0" x2="496.0" y2="821.0"/>
+  </g>
+  <g class="f4_112ses2_th">
+    <circle cx="482.2" cy="817.5" r="3.1" fill="#fff"/>
+    <circle cx="491.8" cy="817.5" r="3.1" fill="#fff"/>
+  </g>
+  <g class="f4_112ses2_th">
+    <line x1="275.5" y1="815.5" x2="270.0" y2="821.0"/>
+    <line x1="281.0" y1="815.5" x2="270.0" y2="826.5"/>
+    <line x1="286.5" y1="815.5" x2="275.5" y2="826.5"/>
+    <line x1="292.0" y1="815.5" x2="281.0" y2="826.5"/>
+    <line x1="295.0" y1="818.0" x2="286.5" y2="826.5"/>
+    <line x1="295.0" y1="823.5" x2="292.0" y2="826.5"/>
+  </g>
+  <g class="f4_112ses2_th">
+    <line x1="481.5" y1="821.5" x2="476.0" y2="827.0"/>
+    <line x1="487.0" y1="821.5" x2="476.0" y2="832.5"/>
+    <line x1="492.5" y1="821.5" x2="481.5" y2="832.5"/>
+    <line x1="498.0" y1="821.5" x2="487.0" y2="832.5"/>
+    <line x1="498.0" y1="827.0" x2="492.5" y2="832.5"/>
+  </g>
+  <line class="f4_112ses2_ar" x1="691.5" y1="619.0" x2="691.5" y2="690.0"/>
+  <g>
+    <text class="f4_112ses2_lb" font-size="21" x="272.0" y="694.0" text-anchor="middle">b</text>
+    <text class="f4_112ses2_lb" font-size="21" x="328.0" y="694.0" text-anchor="middle">0</text>
+    <text class="f4_112ses2_lb" font-size="21" x="384.0" y="694.0" text-anchor="middle">d</text>
+    <text class="f4_112ses2_lb" font-size="21" x="439.0" y="694.0" text-anchor="middle">P</text>
+    <text class="f4_112ses2_lb" font-size="21" x="489.0" y="693.0" text-anchor="middle">f</text>
+    <text class="f4_112ses2_lb" font-size="21" x="544.0" y="694.0" text-anchor="middle">P</text>
+    <text class="f4_112ses2_lb" font-size="21" x="590.0" y="693.0" text-anchor="middle">h</text>
+    <text class="f4_112ses2_lb" font-size="21" x="649.0" y="693.0" text-anchor="middle">0</text>
+    <text class="f4_112ses2_lb" font-size="21" x="713.0" y="694.0" text-anchor="middle">j</text>
+    <text class="f4_112ses2_lb" font-size="21" x="269.0" y="758.0" text-anchor="middle">0</text>
+    <text class="f4_112ses2_lb" font-size="21" x="676.0" y="626.0" text-anchor="middle">P</text>
+    <text class="f4_112ses2_lb" font-size="21" x="272.0" y="799.0" text-anchor="middle">a</text>
+    <text class="f4_112ses2_lb" font-size="21" x="374.0" y="797.0" text-anchor="middle">c</text>
+    <text class="f4_112ses2_lb" font-size="21" x="476.0" y="797.0" text-anchor="middle">c</text>
+    <text class="f4_112ses2_lb" font-size="21" x="602.0" y="797.0" text-anchor="middle">g</text>
+    <text class="f4_112ses2_lb" font-size="21" x="712.0" y="796.0" text-anchor="middle">i</text>
+    <text class="f4_112ses2_lb" font-size="21" x="368.0" y="766.0" text-anchor="middle">−P</text>
+    <text class="f4_112ses2_lb" font-size="21" x="506.0" y="765.0" text-anchor="middle">−2P</text>
+    <text class="f4_112ses2_lb" font-size="21" x="604.0" y="765.0" text-anchor="middle">−P</text>
+    <text class="f4_112ses2_lb" font-size="21" x="710.0" y="760.0" text-anchor="middle">−P</text>
+    <text class="f4_112ses2_lb" font-size="21" x="329.0" y="825.0" text-anchor="middle">−P</text>
+    <text class="f4_112ses2_lb" font-size="21" x="436.0" y="824.0" text-anchor="middle">−2P</text>
+    <text class="f4_112ses2_lb" font-size="21" x="544.0" y="823.0" text-anchor="middle">−2P</text>
+    <text class="f4_112ses2_lb" font-size="21" x="640.0" y="823.0" text-anchor="middle">−P</text>
+  </g>
+  <text class="f4_112ses2_lb" font-size="21" x="323.0" y="745.0" text-anchor="middle">&#8730;2P</text>
+  <line class="f4_112ses2_th" x1="314.5" y1="727.0" x2="329.5" y2="727.0" stroke-width="1.5"/>
+  <text class="f4_112ses2_lb" font-size="21" x="428.0" y="745.0" text-anchor="middle">&#8730;2P</text>
+  <line class="f4_112ses2_th" x1="419.5" y1="727.0" x2="434.5" y2="727.0" stroke-width="1.5"/>
+  <text class="f4_112ses2_lb" font-size="21" x="553.0" y="744.0" text-anchor="middle">&#8730;2P</text>
+  <line class="f4_112ses2_th" x1="544.5" y1="726.0" x2="559.5" y2="726.0" stroke-width="1.5"/>
+  <text class="f4_112ses2_lb" font-size="21" x="655.0" y="743.0" text-anchor="middle">&#8730;2P</text>
+  <line class="f4_112ses2_th" x1="646.5" y1="725.0" x2="661.5" y2="725.0" stroke-width="1.5"/>
+</svg>
+</svg>

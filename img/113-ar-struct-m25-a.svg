@@ -1,0 +1,57 @@
+<svg width="1000" height="640" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>
+  .f1_113ars25_ln{fill:none;stroke:#111;stroke-width:2.4;stroke-linecap:square}
+  .f1_113ars25_dn{fill:none;stroke:#111;stroke-width:2.2;stroke-dasharray:9 7;stroke-linecap:butt}
+  .f1_113ars25_ht{fill:none;stroke:#111;stroke-width:1.6}
+</style>
+<defs>
+  <marker id="f1_113ars25_ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+</defs>
+
+<!-- 變形後（虛線）：上層平移，下層柱繞基礎塑鉸轉動 -->
+<g class="f1_113ars25_dn">
+  <line x1="639" y1="70" x2="689" y2="70"/>
+  <line x1="689" y1="70" x2="689" y2="314"/>
+  <line x1="451" y1="70" x2="451" y2="314"/>
+  <line x1="639" y1="314" x2="689" y2="314"/>
+  <line x1="451" y1="314" x2="393" y2="540"/>
+  <line x1="689" y1="314" x2="639" y2="540"/>
+</g>
+
+<!-- 原構架 -->
+<g class="f1_113ars25_ln">
+  <line x1="393" y1="70" x2="639" y2="70"/>
+  <line x1="393" y1="314" x2="639" y2="314"/>
+  <line x1="393" y1="70" x2="393" y2="540"/>
+  <line x1="639" y1="70" x2="639" y2="540"/>
+</g>
+
+<!-- 水平力 -->
+<g>
+  <line x1="303" y1="70" x2="389" y2="70" stroke="#111" stroke-width="3" marker-end="url(#f1_113ars25_ar)"/>
+  <line x1="291" y1="314" x2="389" y2="314" stroke="#111" stroke-width="3" marker-end="url(#f1_113ars25_ar)"/>
+</g>
+
+<!-- 塑鉸 -->
+<g fill="#111">
+  <circle cx="393" cy="314" r="7.5"/>
+  <circle cx="639" cy="314" r="7.5"/>
+  <circle cx="393" cy="540" r="7.5"/>
+  <circle cx="639" cy="540" r="7.5"/>
+</g>
+
+<!-- 基礎底板（實心）與剖面線 -->
+<rect x="363" y="546" width="100" height="5" fill="#111"/>
+<rect x="609" y="546" width="100" height="5" fill="#111"/>
+<g class="f1_113ars25_ht">
+  <line x1="365" y1="577" x2="389" y2="551"/>
+  <line x1="389" y1="577" x2="413" y2="551"/>
+  <line x1="413" y1="577" x2="437" y2="551"/>
+  <line x1="437" y1="577" x2="461" y2="551"/>
+  <line x1="611" y1="577" x2="635" y2="551"/>
+  <line x1="635" y1="577" x2="659" y2="551"/>
+  <line x1="659" y1="577" x2="683" y2="551"/>
+  <line x1="683" y1="577" x2="707" y2="551"/>
+</g>
+</svg>

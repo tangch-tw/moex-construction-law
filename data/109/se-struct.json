@@ -34,7 +34,7 @@
    "mode": "review",
    "question": "試分析圖 1 所示梁結構，並回答下列問題：\n（一）繪出剪力圖與彎矩圖。（20 分）\n（二）若此梁為鋼筋混凝土構造，CD 段因圖中所示載重造成之剪力發生開裂，請以圖文說明剪力裂縫之形態。（5 分）",
    "question_image": "img/109-se-struct-1-q.png",
-   "answer_image": "img/109-se-struct-1-a.png",
+   "answer_image": "img/109-se-struct-1-a.svg",
    "reference_answer": "（一）靜定結構，取 B 點彎矩平衡：R_C × 3 + 5 × 1 = 3 × 3 × 3/2 + 10 × 4，得 R_C = 16.17 kN（↑）；垂直力平衡 R_B + R_C = 5 + 3 × 3 + 10，得 R_B = 7.83 kN（↑）。剪力圖與彎矩圖詳參考解圖，剪力零點距 B 點 0.943 m，最大正彎矩 3.666 kN-m，C 點彎矩 10 kN-m。\n\n（二）CD 段剪力為定值，由斷面剪應力公式 τ = VQ/(It) 可知近中性軸處剪應力最大；混凝土受拉能力較差，剪力所產生者為腹剪裂縫（Web-shear crack），自近中性軸處開始發生斜向裂縫並向兩端延伸。由主應力態理論，裂縫走向與樑軸向夾 45 度角，故可依 CD 段剪力方向判斷剪力斜拉裂縫之方向。",
    "legal_source": "",
    "law_tags": [
@@ -87,7 +87,7 @@
    "mode": "review",
    "question": "圖 2 所示桁架承受兩垂直集中載重：\n（一）判斷此桁架為靜定或靜不定，並說明判斷依據。（5 分）\n（二）計算構件 a、b、c 所受之力。（20 分）",
    "question_image": "img/109-se-struct-2-q.png",
-   "answer_image": "img/109-se-struct-2-a.png",
+   "answer_image": "img/109-se-struct-2-a.svg",
    "reference_answer": "（一）依結構判斷沒有外在不穩定及內在不穩定的狀況。桿件數 b = 24，支承反力數 r = 4，節點數 j = 13。依判別式 b + r − 2j = 24 + 4 − 2 × 13 = 2，為 2 次靜不定。\n\n（二）取分離體如圖 a，取 E 點彎矩平衡得 R_C = 0 kN；取整體結構如圖 b，A 點彎矩平衡 R_B × 12 = 15 × 6 + 24 × 9，得 R_B = 25.5 kN（↑）；整體垂直力平衡得 R_A = 13.5 kN（↑）。\n圖 a 垂直力平衡：S_b × 4/5 = R_B = 25.5，得 b 桿軸力 S_b = 31.875 kN（拉力）。\n圖 a 水平力平衡：S_b × 3/5 = S_a，得 a 桿軸力 S_a = 19.125 kN（壓力）。\n取結點 D 水平力平衡：S_b × 3/5 = S_c，得 c 桿軸力 S_c = 19.125 kN（拉力）。",
    "legal_source": "",
    "law_tags": [
@@ -289,7 +289,7 @@
    "answer_status": "drafted",
    "graded": true,
    "question_image": "img/109-se-struct-3-q.png",
-   "answer_image": "img/109-se-struct-3-a.png",
+   "answer_image": "img/109-se-struct-3-a.svg",
    "year_roc": 109,
    "exam": "公務人員高等考試三級考試",
    "category": "建築工程",

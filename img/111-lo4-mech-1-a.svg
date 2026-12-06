@@ -1,0 +1,145 @@
+<svg width="1000" height="474" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 474" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+
+<svg x="67.90" y="0" width="555.56" height="450.62" viewBox="55 0 450 365" overflow="visible">
+  <style>
+    .f1_111lo4m1_ln{fill:none;stroke:#111;stroke-width:1.9;stroke-linecap:square}
+    .f1_111lo4m1_ar{fill:none;stroke:#111;stroke-width:1.5}
+    .f1_111lo4m1_dim{fill:none;stroke:#111;stroke-width:0.9}
+    .f1_111lo4m1_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111}
+    .f1_111lo4m1_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f1_111lo4m1_ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+    <marker id="f1_111lo4m1_ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 構架：左柱 a-頂、頂梁、右柱 c-d -->
+  <line class="f1_111lo4m1_ln" x1="130" y1="80" x2="430" y2="80"/>
+  <line class="f1_111lo4m1_ln" x1="130" y1="80" x2="130" y2="198"/>
+  <line class="f1_111lo4m1_ln" x1="430" y1="80" x2="430" y2="263"/>
+
+  <!-- 7 kN 集中載重（距左柱 2m） -->
+  <line class="f1_111lo4m1_ar" x1="250" y1="34" x2="250" y2="80" marker-end="url(#f1_111lo4m1_ah)"/>
+  <text class="f1_111lo4m1_tx" x="250" y="27" text-anchor="middle">7 kN</text>
+
+  <!-- 節點 c -->
+  <text class="f1_111lo4m1_it" x="427" y="74" text-anchor="middle">c</text>
+
+  <!-- 左側 2m 尺寸 -->
+  <line class="f1_111lo4m1_dim" x1="101" y1="80" x2="116" y2="80"/>
+  <line class="f1_111lo4m1_dim" x1="101" y1="198" x2="116" y2="198"/>
+  <line class="f1_111lo4m1_dim" x1="108" y1="80" x2="108" y2="198" marker-start="url(#f1_111lo4m1_ad)" marker-end="url(#f1_111lo4m1_ad)"/>
+  <text class="f1_111lo4m1_it" x="100" y="147" text-anchor="end">2m</text>
+
+  <!-- a 滾支承（空心圓＋實心底板） -->
+  <circle cx="131" cy="208" r="10" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <text class="f1_111lo4m1_it" x="145" y="208" text-anchor="start">a</text>
+  <rect x="115" y="218" width="33" height="3" fill="#111"/>
+  <g class="f1_111lo4m1_dim">
+    <line x1="115" y1="233" x2="124" y2="221"/>
+    <line x1="124" y1="233" x2="133" y2="221"/>
+    <line x1="133" y1="233" x2="142" y2="221"/>
+    <line x1="142" y1="233" x2="148" y2="224"/>
+  </g>
+  <line class="f1_111lo4m1_ar" x1="132" y1="268" x2="132" y2="222" marker-end="url(#f1_111lo4m1_ah)"/>
+  <text class="f1_111lo4m1_it" x="132" y="292" text-anchor="middle">R<tspan font-size="11" dy="4">a</tspan></text>
+
+  <!-- 6 kN 水平載重（c 以下 2m 處） -->
+  <line class="f1_111lo4m1_ar" x1="386" y1="200" x2="430" y2="200" marker-end="url(#f1_111lo4m1_ah)"/>
+  <text class="f1_111lo4m1_tx" x="380" y="206" text-anchor="end">6 kN</text>
+
+  <!-- d 鉸支承、反力 -->
+  <text class="f1_111lo4m1_it" x="443" y="266" text-anchor="start">d</text>
+  <line class="f1_111lo4m1_ar" x1="432" y1="261" x2="386" y2="261" marker-end="url(#f1_111lo4m1_ah)"/>
+  <text class="f1_111lo4m1_it" x="380" y="267" text-anchor="end">H<tspan font-size="11" dy="4">d</tspan></text>
+  <path d="M430,264 L417,292 L443,292 Z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <rect x="412" y="292" width="37" height="3" fill="#111"/>
+  <g class="f1_111lo4m1_dim">
+    <line x1="412" y1="307" x2="421" y2="295"/>
+    <line x1="421" y1="307" x2="430" y2="295"/>
+    <line x1="430" y1="307" x2="439" y2="295"/>
+    <line x1="439" y1="307" x2="448" y2="295"/>
+  </g>
+  <line class="f1_111lo4m1_ar" x1="431" y1="342" x2="431" y2="296" marker-end="url(#f1_111lo4m1_ah)"/>
+  <text class="f1_111lo4m1_it" x="440" y="334" text-anchor="start">R<tspan font-size="11" dy="4">d</tspan></text>
+
+  <!-- 右側 2m／1m 尺寸 -->
+  <line class="f1_111lo4m1_dim" x1="461" y1="80" x2="476" y2="80"/>
+  <line class="f1_111lo4m1_dim" x1="461" y1="200" x2="476" y2="200"/>
+  <line class="f1_111lo4m1_dim" x1="461" y1="262" x2="476" y2="262"/>
+  <line class="f1_111lo4m1_dim" x1="468" y1="80" x2="468" y2="130" marker-start="url(#f1_111lo4m1_ad)"/>
+  <line class="f1_111lo4m1_dim" x1="468" y1="164" x2="468" y2="200" marker-end="url(#f1_111lo4m1_ad)"/>
+  <text class="f1_111lo4m1_it" x="468" y="152" text-anchor="middle">2m</text>
+  <line class="f1_111lo4m1_dim" x1="468" y1="200" x2="468" y2="220" marker-start="url(#f1_111lo4m1_ad)"/>
+  <line class="f1_111lo4m1_dim" x1="468" y1="244" x2="468" y2="262" marker-end="url(#f1_111lo4m1_ad)"/>
+  <text class="f1_111lo4m1_it" x="470" y="238" text-anchor="middle">1m</text>
+
+  <!-- 底部 2m／3m 尺寸 -->
+  <g class="f1_111lo4m1_dim">
+    <line x1="133" y1="336" x2="133" y2="352"/>
+    <line x1="253" y1="336" x2="253" y2="352"/>
+    <line x1="432" y1="336" x2="432" y2="352"/>
+    <line x1="133" y1="344" x2="253" y2="344" marker-start="url(#f1_111lo4m1_ad)" marker-end="url(#f1_111lo4m1_ad)"/>
+    <line x1="253" y1="344" x2="432" y2="344" marker-start="url(#f1_111lo4m1_ad)" marker-end="url(#f1_111lo4m1_ad)"/>
+  </g>
+  <text class="f1_111lo4m1_it" x="193" y="336" text-anchor="middle">2m</text>
+  <text class="f1_111lo4m1_it" x="343" y="336" text-anchor="middle">3m</text>
+</svg>
+
+<svg x="728.40" y="0" width="234.57" height="450.62" viewBox="590 0 190 365" overflow="visible">
+  <style>
+    .f2_111lo4m1_ln{fill:none;stroke:#111;stroke-width:1.9;stroke-linecap:square}
+    .f2_111lo4m1_ar{fill:none;stroke:#111;stroke-width:1.5}
+    .f2_111lo4m1_dim{fill:none;stroke:#111;stroke-width:0.9}
+    .f2_111lo4m1_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111}
+    .f2_111lo4m1_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f2_111lo4m1_ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+    <marker id="f2_111lo4m1_ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- cd 柱自由體 -->
+  <line class="f2_111lo4m1_ln" x1="700" y1="76" x2="700" y2="263"/>
+
+  <!-- c 端軸力（向下） -->
+  <line class="f2_111lo4m1_ar" x1="700" y1="32" x2="700" y2="76" marker-end="url(#f2_111lo4m1_ah)"/>
+  <!-- c 端彎矩 M_c（逆時針） -->
+  <path class="f2_111lo4m1_ar" d="M719,61 C718,43 689,39 681,53" marker-end="url(#f2_111lo4m1_ah)"/>
+  <text class="f2_111lo4m1_it" x="672" y="68" text-anchor="end">M<tspan font-size="11" dy="4">c</tspan></text>
+  <text class="f2_111lo4m1_it" x="695" y="90" text-anchor="end">c</text>
+  <!-- c 端剪力（向右） -->
+  <line class="f2_111lo4m1_ar" x1="714" y1="79" x2="758" y2="79" marker-end="url(#f2_111lo4m1_ah)"/>
+
+  <!-- 6 kN 水平載重 -->
+  <line class="f2_111lo4m1_ar" x1="656" y1="200" x2="700" y2="200" marker-end="url(#f2_111lo4m1_ah)"/>
+  <text class="f2_111lo4m1_tx" x="650" y="206" text-anchor="end">6 kN</text>
+
+  <!-- d 端 6 kN（向左） -->
+  <line class="f2_111lo4m1_ar" x1="702" y1="261" x2="655" y2="261" marker-end="url(#f2_111lo4m1_ah)"/>
+  <text class="f2_111lo4m1_tx" x="649" y="267" text-anchor="end">6 kN</text>
+  <text class="f2_111lo4m1_it" x="706" y="266" text-anchor="start">d</text>
+
+  <!-- d 鉸支承與 4 kN 反力 -->
+  <path d="M700,264 L687,291 L713,291 Z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <rect x="682" y="291" width="37" height="3" fill="#111"/>
+  <g class="f2_111lo4m1_dim">
+    <line x1="682" y1="306" x2="691" y2="294"/>
+    <line x1="691" y1="306" x2="700" y2="294"/>
+    <line x1="700" y1="306" x2="709" y2="294"/>
+    <line x1="709" y1="306" x2="718" y2="294"/>
+  </g>
+  <line class="f2_111lo4m1_ar" x1="701" y1="326" x2="701" y2="293" marker-end="url(#f2_111lo4m1_ah)"/>
+  <text class="f2_111lo4m1_tx" x="700" y="348" text-anchor="middle">4kN</text>
+
+  <!-- 2m／1m 尺寸 -->
+  <line class="f2_111lo4m1_dim" x1="738" y1="84" x2="738" y2="130" marker-start="url(#f2_111lo4m1_ad)"/>
+  <line class="f2_111lo4m1_dim" x1="738" y1="160" x2="738" y2="200" marker-end="url(#f2_111lo4m1_ad)"/>
+  <text class="f2_111lo4m1_it" x="737" y="150" text-anchor="middle">2m</text>
+  <line class="f2_111lo4m1_dim" x1="738" y1="200" x2="738" y2="216" marker-start="url(#f2_111lo4m1_ad)"/>
+  <line class="f2_111lo4m1_dim" x1="738" y1="246" x2="738" y2="262" marker-end="url(#f2_111lo4m1_ad)"/>
+  <text class="f2_111lo4m1_it" x="737" y="238" text-anchor="middle">1m</text>
+  <line class="f2_111lo4m1_dim" x1="731" y1="262" x2="746" y2="262"/>
+</svg>
+</svg>

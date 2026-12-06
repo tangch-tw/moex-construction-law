@@ -1,0 +1,153 @@
+<svg width="1000" height="572" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 572" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+
+<svg x="20" y="14" width="345" height="272" viewBox="0 318 345 272" overflow="visible">
+  <style>
+    .f1_109ses2_ln{fill:none;stroke:#111;stroke-width:1.8}
+    .f1_109ses2_sp{fill:#fff;stroke:#111;stroke-width:1.8}
+    .f1_109ses2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f1_109ses2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f1_109ses2_ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0.5,0.5 L9.5,5 L0.5,9.5" fill="none" stroke="#111" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <g class="f1_109ses2_ln">
+    <line x1="95" y1="348" x2="306" y2="348"/>
+    <line x1="136" y1="456" x2="306" y2="456"/>
+    <line x1="136" y1="348" x2="136" y2="456"/>
+    <line x1="222" y1="348" x2="222" y2="456"/>
+    <line x1="306" y1="348" x2="306" y2="456"/>
+    <line x1="136" y1="348" x2="222" y2="456"/>
+    <line x1="136" y1="456" x2="222" y2="348"/>
+    <line x1="222" y1="348" x2="306" y2="456"/>
+    <line x1="222" y1="456" x2="306" y2="348"/>
+    <line x1="136" y1="348" x2="92" y2="400"/>
+    <line x1="36" y1="349" x2="86" y2="349" marker-end="url(#f1_109ses2_ah)"/>
+    <line x1="89" y1="407" x2="58" y2="450" marker-end="url(#f1_109ses2_ah)"/>
+    <line x1="125" y1="474" x2="155" y2="474"/>
+    <line x1="295" y1="474" x2="323" y2="474"/>
+    <line x1="137" y1="520" x2="137" y2="479" marker-end="url(#f1_109ses2_ah)"/>
+    <line x1="308" y1="518" x2="308" y2="477" marker-end="url(#f1_109ses2_ah)"/>
+  </g>
+  <circle class="f1_109ses2_sp" cx="137" cy="465" r="7"/>
+  <circle class="f1_109ses2_sp" cx="308" cy="465" r="7"/>
+  <g class="f1_109ses2_lb" font-size="22">
+    <text x="137" y="339" text-anchor="middle">E</text>
+    <text x="121" y="452" text-anchor="end">B</text>
+    <text x="316" y="452">C</text>
+    <text x="207" y="575" font-size="22">圖 a</text>
+  </g>
+  <g class="f1_109ses2_it" font-size="22">
+    <text x="45" y="343">S<tspan font-size="15" dy="5">a</tspan></text>
+    <text x="46" y="417">S<tspan font-size="15" dy="5">b</tspan></text>
+    <text x="132" y="537" text-anchor="middle">R<tspan font-size="15" dy="5">B</tspan></text>
+    <text x="305" y="537" text-anchor="middle">R<tspan font-size="15" dy="5">C</tspan></text>
+  </g>
+</svg>
+
+<svg x="360" y="14" width="625" height="272" viewBox="340 318 625 272" overflow="visible">
+  <style>
+    .f2_109ses2_ln{fill:none;stroke:#111;stroke-width:1.8}
+    .f2_109ses2_sp{fill:#fff;stroke:#111;stroke-width:1.8}
+    .f2_109ses2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f2_109ses2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f2_109ses2_ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0.5,0.5 L9.5,5 L0.5,9.5" fill="none" stroke="#111" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <g class="f2_109ses2_ln">
+    <line x1="477" y1="337" x2="903" y2="337"/>
+    <line x1="393" y1="447" x2="648" y2="447"/>
+    <line x1="732" y1="447" x2="903" y2="447"/>
+    <line x1="477" y1="337" x2="477" y2="447"/>
+    <line x1="563" y1="337" x2="563" y2="447"/>
+    <line x1="648" y1="337" x2="648" y2="447"/>
+    <line x1="732" y1="337" x2="732" y2="447"/>
+    <line x1="817" y1="337" x2="817" y2="447"/>
+    <line x1="903" y1="337" x2="903" y2="447"/>
+    <line x1="393" y1="447" x2="477" y2="337"/>
+    <line x1="477" y1="447" x2="563" y2="337"/>
+    <line x1="563" y1="447" x2="648" y2="337"/>
+    <line x1="648" y1="447" x2="732" y2="337"/>
+    <line x1="732" y1="337" x2="817" y2="447"/>
+    <line x1="732" y1="447" x2="817" y2="337"/>
+    <line x1="817" y1="337" x2="903" y2="447"/>
+    <line x1="817" y1="447" x2="903" y2="337"/>
+    <path d="M393,447 L383,462 L403,462 Z" fill="#fff"/>
+    <line x1="377" y1="465" x2="418" y2="465"/>
+    <line x1="718" y1="472" x2="753" y2="472"/>
+    <line x1="888" y1="472" x2="920" y2="472"/>
+    <line x1="564" y1="453" x2="564" y2="483" marker-end="url(#f2_109ses2_ah)"/>
+    <line x1="648" y1="457" x2="648" y2="492" marker-end="url(#f2_109ses2_ah)"/>
+    <line x1="394" y1="512" x2="394" y2="471" marker-end="url(#f2_109ses2_ah)"/>
+    <line x1="733" y1="508" x2="733" y2="477" marker-end="url(#f2_109ses2_ah)"/>
+    <line x1="903" y1="507" x2="903" y2="477" marker-end="url(#f2_109ses2_ah)"/>
+  </g>
+  <circle class="f2_109ses2_sp" cx="733" cy="462" r="7"/>
+  <circle class="f2_109ses2_sp" cx="903" cy="462" r="7"/>
+  <g class="f2_109ses2_lb" font-size="22">
+    <text x="386" y="444" text-anchor="end">A</text>
+    <text x="680" y="332" text-anchor="middle">a</text>
+    <text x="678" y="391" text-anchor="middle">b</text>
+    <text x="607" y="442" text-anchor="middle">c</text>
+    <text x="655" y="448">D</text>
+    <text x="732" y="332" text-anchor="middle">E</text>
+    <text x="722" y="443" text-anchor="end">B</text>
+    <text x="910" y="443">C</text>
+    <text x="564" y="497" text-anchor="middle" font-size="17">15kN</text>
+    <text x="648" y="506" text-anchor="middle" font-size="17">24kN</text>
+    <text x="666" y="575">圖 b</text>
+  </g>
+  <g class="f2_109ses2_it" font-size="22">
+    <text x="394" y="532" text-anchor="middle">R<tspan font-size="15" dy="5">A</tspan></text>
+    <text x="733" y="535" text-anchor="middle">R<tspan font-size="15" dy="5">B</tspan></text>
+    <text x="903" y="535" text-anchor="middle">R<tspan font-size="15" dy="5">C</tspan></text>
+  </g>
+</svg>
+
+
+<svg x="322" y="300" width="445" height="262" viewBox="555 755 445 262" overflow="visible">
+  <style>
+    .f3_109ses2_ln{fill:none;stroke:#111;stroke-width:1.8}
+    .f3_109ses2_dh{fill:none;stroke:#111;stroke-width:1.8;stroke-dasharray:9 7}
+    .f3_109ses2_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f3_109ses2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="f3_109ses2_ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0.5,0.5 L9.5,5 L0.5,9.5" fill="none" stroke="#111" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <g class="f3_109ses2_ln">
+    <line x1="590" y1="905" x2="822" y2="905"/>
+    <line x1="683" y1="789" x2="774" y2="789"/>
+    <line x1="683" y1="789" x2="683" y2="905"/>
+    <line x1="774" y1="789" x2="774" y2="905"/>
+    <line x1="590" y1="905" x2="683" y2="789"/>
+    <line x1="683" y1="905" x2="774" y2="789"/>
+    <path d="M590,905 L580,919 L600,919 Z" fill="#fff"/>
+    <line x1="575" y1="921" x2="610" y2="921"/>
+    <line x1="594" y1="974" x2="594" y2="926" marker-end="url(#f3_109ses2_ah)"/>
+    <line x1="774" y1="911" x2="774" y2="939" marker-end="url(#f3_109ses2_ah)"/>
+    <line x1="830" y1="904" x2="883" y2="904" marker-end="url(#f3_109ses2_ah)"/>
+  </g>
+  <g class="f3_109ses2_dh">
+    <line x1="774" y1="789" x2="865" y2="789"/>
+    <line x1="774" y1="905" x2="865" y2="789"/>
+  </g>
+  <g class="f3_109ses2_lb" font-size="22">
+    <text x="839" y="784">F</text>
+    <text x="582" y="901" text-anchor="end">A</text>
+    <text x="776" y="957" text-anchor="middle" font-size="17">15kN</text>
+    <text x="713" y="998">圖 c</text>
+  </g>
+  <g class="f3_109ses2_it" font-size="22">
+    <text x="832" y="894">S<tspan font-size="15" dy="5">c</tspan></text>
+    <text x="592" y="993" text-anchor="middle">R<tspan font-size="15" dy="5">A</tspan></text>
+  </g>
+</svg>
+</svg>

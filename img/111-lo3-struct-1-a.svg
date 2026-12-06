@@ -1,0 +1,212 @@
+<svg width="1000" height="1306" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1306" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+
+<!-- 子圖A：梁各區段裂縫型態與受力分區 -->
+<svg x="10" y="10" width="980" height="315" viewBox="0 0 700 225" overflow="visible">
+  <style>
+    .fA_lo3s1_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .fA_lo3s1_ck{fill:none;stroke:#111;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
+    .fA_lo3s1_dim{fill:none;stroke:#111;stroke-width:1}
+    .fA_lo3s1_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:16px;fill:#111}
+    .fA_lo3s1_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:14px;fill:#111}
+  </style>
+  <defs>
+    <marker id="fA_lo3s1_am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+    <marker id="fA_lo3s1_ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 梁身 -->
+  <rect class="fA_lo3s1_ln" x="76" y="77" width="562" height="62" fill="none"/>
+
+  <!-- 裂縫 -->
+  <path class="fA_lo3s1_ck" d="M 465,90 L 488,105 L 515,128"/>
+  <path class="fA_lo3s1_ck" d="M 340,96 L 318,110 L 306,121 L 304,137"/>
+  <path class="fA_lo3s1_ck" d="M 79,87 L 86,89 L 106,114 L 122,121"/>
+  <path class="fA_lo3s1_ck" d="M 274,83 L 257,95 L 228,120"/>
+  <path class="fA_lo3s1_ck" d="M 215,84 L 190,109 L 172,120"/>
+  <path class="fA_lo3s1_ck" d="M 445,94 L 444,101 L 448,137"/>
+  <path class="fA_lo3s1_ck" d="M 564,94 L 588,120 L 603,130"/>
+  <path class="fA_lo3s1_ck" d="M 379,97 L 374,136"/>
+  <path class="fA_lo3s1_ck" d="M 425,97 L 423,114 L 428,124 L 430,136"/>
+  <path class="fA_lo3s1_ck" d="M 470,98 L 475,111 L 475,122 L 471,137"/>
+  <path class="fA_lo3s1_ck" d="M 403,98 L 401,100 L 402,120 L 400,136"/>
+  <path class="fA_lo3s1_ck" d="M 545,94 L 557,107 L 580,125"/>
+  <path class="fA_lo3s1_ck" d="M 362,100 L 358,108 L 358,116 L 353,131 L 354,136"/>
+  <path class="fA_lo3s1_ck" d="M 123,80 L 129,92 L 132,109 L 134,111"/>
+  <path class="fA_lo3s1_ck" d="M 164,81 L 167,100 L 165,107 L 161,111"/>
+  <path class="fA_lo3s1_ck" d="M 145,80 L 145,98 L 143,106"/>
+  <path class="fA_lo3s1_ck" d="M 333,109 L 327,133"/>
+  <path class="fA_lo3s1_ck" d="M 108,80 L 116,103"/>
+  <path class="fA_lo3s1_ck" d="M 489,114 L 488,132 L 486,136"/>
+  <path class="fA_lo3s1_ck" d="M 195,81 L 197,95"/>
+  <path class="fA_lo3s1_ck" d="M 97,81 L 101,91"/>
+
+  <!-- 載重 -->
+  <line class="fA_lo3s1_ln" x1="272" y1="60.5" x2="472" y2="46.5"/>
+  <g class="fA_lo3s1_ln" marker-end="url(#fA_lo3s1_am)">
+    <line x1="280.5" y1="59.9" x2="280.5" y2="77"/>
+    <line x1="300.5" y1="58.5" x2="300.5" y2="77"/>
+    <line x1="321.0" y1="57.1" x2="321.0" y2="77"/>
+    <line x1="342.0" y1="55.6" x2="342.0" y2="77"/>
+    <line x1="362.5" y1="54.2" x2="362.5" y2="77"/>
+    <line x1="383.5" y1="52.7" x2="383.5" y2="77"/>
+    <line x1="404.5" y1="51.2" x2="404.5" y2="77"/>
+    <line x1="425.0" y1="49.8" x2="425.0" y2="77"/>
+    <line x1="446.0" y1="48.3" x2="446.0" y2="77"/>
+    <line x1="466.5" y1="46.9" x2="466.5" y2="77"/>
+  </g>
+  <text class="fA_lo3s1_tx" x="426" y="30">載重</text>
+  <line class="fA_lo3s1_ln" x1="420" y1="24" x2="379" y2="41" marker-end="url(#fA_lo3s1_ad)"/>
+
+  <!-- 支承 -->
+  <path d="M151,139 L139,151 L163,151 Z" fill="#fff" stroke="#111" stroke-width="1.4"/>
+  <path d="M616,139 L604,151 L628,151 Z" fill="#fff" stroke="#111" stroke-width="1.4"/>
+
+  <!-- 分區界線與尺寸線 -->
+  <g class="fA_lo3s1_dim">
+    <line x1="97" y1="141" x2="97" y2="208"/>
+    <line x1="222" y1="141" x2="222" y2="208"/>
+    <line x1="284" y1="141" x2="284" y2="208"/>
+    <line x1="524" y1="141" x2="524" y2="208"/>
+    <line x1="616" y1="141" x2="616" y2="208"/>
+  </g>
+  <g class="fA_lo3s1_dim" marker-start="url(#fA_lo3s1_am)" marker-end="url(#fA_lo3s1_am)">
+    <line x1="99" y1="205.5" x2="220" y2="205.5"/>
+    <line x1="224" y1="205.5" x2="282" y2="205.5"/>
+    <line x1="286" y1="205.5" x2="522" y2="205.5"/>
+    <line x1="526" y1="205.5" x2="614" y2="205.5"/>
+  </g>
+  <text class="fA_lo3s1_tx" x="159" y="174" text-anchor="middle">連續支承</text>
+  <text class="fA_lo3s1_tx" x="612" y="174" text-anchor="middle">簡支承端</text>
+  <text class="fA_lo3s1_sm" x="159" y="199" text-anchor="middle">撓曲及撓曲剪力</text>
+  <text class="fA_lo3s1_sm" x="253" y="199" text-anchor="middle">腹版剪力</text>
+  <text class="fA_lo3s1_sm" x="404" y="199" text-anchor="middle">撓曲及撓曲剪力</text>
+  <text class="fA_lo3s1_sm" x="570" y="199" text-anchor="middle">腹版剪力</text>
+</svg>
+
+<!-- 子圖B：內力圖（彎矩圖、剪力圖、軸力圖） -->
+<svg x="10" y="339" width="980" height="323" viewBox="0 0 880 290" overflow="visible">
+  <style>
+    .fB_lo3s1_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .fB_lo3s1_th{fill:none;stroke:#111;stroke-width:1.2;stroke-linecap:square}
+    .fB_lo3s1_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+    .fB_lo3s1_sg{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+  </style>
+  <defs>
+    <marker id="fB_lo3s1_am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 彎矩圖 -->
+  <line class="fB_lo3s1_ln" x1="37" y1="17" x2="227" y2="17"/>
+  <g class="fB_lo3s1_th" marker-end="url(#fB_lo3s1_am)">
+    <line x1="37.0" y1="17" x2="37.0" y2="45"/>
+    <line x1="61.0" y1="17" x2="61.0" y2="45"/>
+    <line x1="84.5" y1="17" x2="84.5" y2="45"/>
+    <line x1="108.0" y1="17" x2="108.0" y2="45"/>
+    <line x1="132.0" y1="17" x2="132.0" y2="45"/>
+    <line x1="156.0" y1="17" x2="156.0" y2="45"/>
+    <line x1="179.5" y1="17" x2="179.5" y2="45"/>
+    <line x1="203.5" y1="17" x2="203.5" y2="45"/>
+    <line x1="227.0" y1="17" x2="227.0" y2="45"/>
+  </g>
+  <text class="fB_lo3s1_tx" x="233" y="38" font-style="italic">w</text>
+  <path class="fB_lo3s1_ln" d="M 36.5,233 L 36.5,90.5 L 225.5,90.5 L 225.5,233"/>
+  <path class="fB_lo3s1_th" d="M 36.5,121.5 Q 131,20.5 225.5,121.5"/>
+  <path class="fB_lo3s1_th" d="M 36.5,233 L 73.5,90.5"/>
+  <path class="fB_lo3s1_th" d="M 225.5,233 L 188.5,90.5"/>
+  <text class="fB_lo3s1_tx" x="127" y="274" text-anchor="middle">彎矩圖(繪於壓力側)</text>
+
+  <!-- 剪力圖 -->
+  <path class="fB_lo3s1_ln" d="M 345,233 L 345,90.5 L 571,90.5 L 571,233"/>
+  <path class="fB_lo3s1_th" d="M 345,233 L 382,233 L 382,90.5"/>
+  <path class="fB_lo3s1_th" d="M 571,233 L 534,233 L 534,90.5"/>
+  <line class="fB_lo3s1_th" x1="345" y1="56.5" x2="571" y2="124.5"/>
+  <text class="fB_lo3s1_sg" x="382" y="86" text-anchor="middle">＋</text>
+  <text class="fB_lo3s1_sg" x="515" y="112" text-anchor="middle">－</text>
+  <text class="fB_lo3s1_sg" x="364" y="166" text-anchor="middle">－</text>
+  <text class="fB_lo3s1_sg" x="552" y="166" text-anchor="middle">＋</text>
+  <text class="fB_lo3s1_tx" x="459" y="274" text-anchor="middle">剪力圖(順時為正)</text>
+
+  <!-- 軸力圖 -->
+  <path class="fB_lo3s1_ln" d="M 658.5,233 L 658.5,90.5 L 849.5,90.5 L 849.5,233"/>
+  <path class="fB_lo3s1_th" d="M 658.5,233 L 696.5,233 L 696.5,90.5"/>
+  <path class="fB_lo3s1_th" d="M 849.5,233 L 812,233 L 812,90.5"/>
+  <text class="fB_lo3s1_sg" x="677.5" y="166" text-anchor="middle">－</text>
+  <text class="fB_lo3s1_sg" x="831" y="166" text-anchor="middle">－</text>
+  <text class="fB_lo3s1_tx" x="757" y="274" text-anchor="middle">軸力圖(拉力為正)</text>
+</svg>
+
+<!-- 子圖C：可能裂縫示意 -->
+<svg x="10" y="676" width="980" height="620" viewBox="0 0 790 500" overflow="visible">
+  <style>
+    .fC_lo3s1_ln{fill:none;stroke:#111;stroke-width:1.6;stroke-linecap:square}
+    .fC_lo3s1_ck{fill:none;stroke:#111;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+    .fC_lo3s1_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:22px;fill:#111}
+  </style>
+
+  <!-- 門型剛架（梁柱斷面） -->
+  <path class="fC_lo3s1_ln" d="M 218,449 L 218,65 L 767,65 L 767,449"/>
+  <path class="fC_lo3s1_ln" d="M 264,449 L 264,111 L 720,111 L 720,449"/>
+
+  <!-- 裂縫 -->
+  <path class="fC_lo3s1_ck" d="M 553,81 L 568,92 L 571,97 L 573,108"/>
+  <path class="fC_lo3s1_ck" d="M 433,82 L 426,85 L 419,91 L 415,97 L 412,108"/>
+  <path class="fC_lo3s1_ck" d="M 712,68 L 711,84 L 717,91"/>
+  <path class="fC_lo3s1_ck" d="M 274,68 L 274,83 L 275,84 L 280,81"/>
+  <path class="fC_lo3s1_ck" d="M 493,87 L 493,108"/>
+  <path class="fC_lo3s1_ck" d="M 444,91 L 438,96 L 436,108"/>
+  <path class="fC_lo3s1_ck" d="M 543,91 L 549,100 L 550,108"/>
+  <path class="fC_lo3s1_ck" d="M 284,67 L 285,79"/>
+  <path class="fC_lo3s1_ck" d="M 516,97 L 516,109"/>
+  <path class="fC_lo3s1_ck" d="M 701,68 L 701,79"/>
+  <path class="fC_lo3s1_ck" d="M 349,82 L 338,93"/>
+  <path class="fC_lo3s1_ck" d="M 638,83 L 649,94"/>
+  <path class="fC_lo3s1_ck" d="M 470,98 L 470,108"/>
+  <path class="fC_lo3s1_ck" d="M 297,67 L 297,76"/>
+  <path class="fC_lo3s1_ck" d="M 690,68 L 690,76"/>
+  <path class="fC_lo3s1_ck" d="M 702,85 L 709,91"/>
+  <path class="fC_lo3s1_ck" d="M 220,120 L 235,120"/>
+  <path class="fC_lo3s1_ck" d="M 220,129 L 233,129"/>
+  <path class="fC_lo3s1_ck" d="M 247,124 L 238,126"/>
+  <path class="fC_lo3s1_ck" d="M 245,272 L 237,275"/>
+  <path class="fC_lo3s1_ck" d="M 245,197 L 238,201"/>
+  <path class="fC_lo3s1_ck" d="M 245,347 L 238,350"/>
+  <path class="fC_lo3s1_ck" d="M 244,421 L 237,425"/>
+  <path class="fC_lo3s1_ck" d="M 750,120 L 765,120"/>
+  <path class="fC_lo3s1_ck" d="M 722,113 L 722,125"/>
+  <path class="fC_lo3s1_ck" d="M 754,128 L 765,129"/>
+  <path class="fC_lo3s1_ck" d="M 740,124 L 749,127"/>
+  <path class="fC_lo3s1_ck" d="M 739,272 L 748,275"/>
+  <path class="fC_lo3s1_ck" d="M 739,421 L 748,425"/>
+  <path class="fC_lo3s1_ck" d="M 740,197 L 748,200"/>
+  <path class="fC_lo3s1_ck" d="M 739,346 L 747,350"/>
+  <path class="fC_lo3s1_ck" d="M 722,131 L 722,137"/>
+
+  <!-- 上方分區說明 -->
+  <text class="fC_lo3s1_tx" x="278" y="30" text-anchor="middle">彎矩大</text>
+  <text class="fC_lo3s1_tx" x="278" y="57" text-anchor="middle">剪力大</text>
+  <text class="fC_lo3s1_tx" x="400" y="30" text-anchor="middle">彎矩減小</text>
+  <text class="fC_lo3s1_tx" x="400" y="57" text-anchor="middle">剪力增大</text>
+  <text class="fC_lo3s1_tx" x="504" y="30" text-anchor="middle">彎矩大</text>
+  <text class="fC_lo3s1_tx" x="504" y="57" text-anchor="middle">剪力小</text>
+  <text class="fC_lo3s1_tx" x="642" y="30" text-anchor="middle">彎矩小</text>
+  <text class="fC_lo3s1_tx" x="642" y="57" text-anchor="middle">剪力大</text>
+
+  <!-- 左側柱說明 -->
+  <text class="fC_lo3s1_tx" x="161" y="109" text-anchor="middle">柱</text>
+  <text class="fC_lo3s1_tx" x="161" y="139" text-anchor="middle">剪力均勻</text>
+  <text class="fC_lo3s1_tx" x="161" y="169" text-anchor="middle">彎矩較大</text>
+  <text class="fC_lo3s1_tx" x="161" y="199" text-anchor="middle">軸壓作用</text>
+  <text class="fC_lo3s1_tx" x="161" y="333" text-anchor="middle">剪力均勻</text>
+  <text class="fC_lo3s1_tx" x="161" y="363" text-anchor="middle">軸壓作用</text>
+
+  <!-- 梁內裂縫種類 -->
+  <text class="fC_lo3s1_tx" x="264" y="144">撓曲裂縫</text>
+  <text class="fC_lo3s1_tx" x="385" y="144">撓剪裂縫</text>
+  <text class="fC_lo3s1_tx" x="485" y="144">撓曲裂縫</text>
+  <text class="fC_lo3s1_tx" x="613" y="144">腹剪裂縫</text>
+  <text class="fC_lo3s1_tx" x="264" y="174">撓剪裂縫</text>
+
+  <text class="fC_lo3s1_tx" x="452" y="486" text-anchor="middle">可能裂縫示意</text>
+</svg>
+</svg>

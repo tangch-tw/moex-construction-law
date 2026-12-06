@@ -86,7 +86,7 @@
    "mode": "review",
    "question": "有一重量為 w 之物體掛在 E 點，如下圖所示。下圖之系統是由五條不伸長之繩索所組成，若每條繩索之最大張力為 500 N，則此系統能支撐物體之最大重量 w_max 為多少？（25 分）",
    "question_image": "img/112-pu-mech-2-q.png",
-   "answer_image": "img/112-pu-mech-2-a.png",
+   "answer_image": "img/112-pu-mech-2-a.svg",
    "reference_answer": "（一）E 節點（三力平衡，用拉密定理）：\n　　T_BE / sin 120° ＝ T_DE / sin 143.13° ＝ w / sin 96.87°\n　　T_BE ＝ (sin 120° / sin 96.87°) w ＝ 0.8723 w\n　　T_DE ＝ (sin 143.13° / sin 96.87°) w ＝ 0.6043 w\n（二）B 節點：\n　　T_AB / sin 83.13° ＝ T_BC / sin 126.87° ＝ T_BE / sin 150°\n　　T_AB ＝ (sin 83.13° / sin 150°) × 0.8723 w ＝ 1.7321 w（控制值）\n　　T_BC ＝ (sin 126.87° / sin 150°) × 0.8723 w ＝ 1.3957 w\n（三）各繩索中以 T_AB 最大，故由其控制：\n　　當 T_AB ＝ 500 N，1.7321 w ＝ 500，得 w ＝ 288.67 N。",
    "legal_source": "",
    "law_tags": [

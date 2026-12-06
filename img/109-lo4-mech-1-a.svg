@@ -1,0 +1,99 @@
+<svg width="1000" height="394" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 394" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="40" y="26" width="920" height="342.4" viewBox="119.8 40 709.4 264" overflow="visible">
+  <style>
+    .f1_m1_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f1_m1_cb{fill:none;stroke:#111;stroke-width:4}
+    .f1_m1_hx{fill:none;stroke:#111;stroke-width:1}
+    .f1_m1_pl{fill:#111}
+    .f1_m1_sp{fill:#fff;stroke:#111;stroke-width:1.8}
+    .f1_m1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:21px}
+    .f1_m1_i{font-style:italic}
+  </style>
+  <defs>
+    <marker id="f1_m1_ah" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#111"/>
+    </marker>
+    <g id="f1_m1_pin">
+      <path class="f1_m1_sp" d="M0,0 L-13,14 L13,14 Z"/>
+      <rect class="f1_m1_pl" x="-21" y="14" width="42" height="3.5"/>
+      <g class="f1_m1_hx">
+        <line x1="-21" y1="27" x2="-13" y2="18"/>
+        <line x1="-11" y1="27" x2="-3" y2="18"/>
+        <line x1="-1" y1="27" x2="7" y2="18"/>
+        <line x1="9" y1="27" x2="17" y2="18"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- 尺寸線 -->
+  <g class="f1_m1_ln">
+    <line x1="221" y1="50" x2="221" y2="82"/>
+    <line x1="421" y1="50" x2="421" y2="82"/>
+    <line x1="573" y1="50" x2="573" y2="82"/>
+    <line x1="724" y1="50" x2="724" y2="82"/>
+    <line x1="295" y1="65" x2="224" y2="65" marker-end="url(#f1_m1_ah)"/>
+    <line x1="347" y1="65" x2="418" y2="65" marker-end="url(#f1_m1_ah)"/>
+    <line x1="471" y1="65" x2="424" y2="65" marker-end="url(#f1_m1_ah)"/>
+    <line x1="523" y1="65" x2="570" y2="65" marker-end="url(#f1_m1_ah)"/>
+    <line x1="622" y1="65" x2="576" y2="65" marker-end="url(#f1_m1_ah)"/>
+    <line x1="674" y1="65" x2="721" y2="65" marker-end="url(#f1_m1_ah)"/>
+  </g>
+  <g class="f1_m1_lb" text-anchor="middle">
+    <text x="321" y="72">4 m</text>
+    <text x="497" y="72">3 m</text>
+    <text x="648" y="72">3 m</text>
+  </g>
+
+  <!-- 鋼纜 -->
+  <polyline class="f1_m1_cb" points="221,92 421,207 573,169 724,92"/>
+
+  <!-- 支承 -->
+  <use href="#f1_m1_pin" x="221" y="92"/>
+  <use href="#f1_m1_pin" x="724" y="92"/>
+
+  <!-- 基準線與垂距 -->
+  <g class="f1_m1_ln">
+    <line x1="400" y1="90" x2="442" y2="90"/>
+    <line x1="551" y1="90" x2="595" y2="90"/>
+    <line x1="421" y1="148" x2="421" y2="95" marker-end="url(#f1_m1_ah)"/>
+    <line x1="421" y1="148" x2="421" y2="203" marker-end="url(#f1_m1_ah)"/>
+    <line x1="573" y1="130" x2="573" y2="95" marker-end="url(#f1_m1_ah)"/>
+    <line x1="573" y1="130" x2="573" y2="165" marker-end="url(#f1_m1_ah)"/>
+  </g>
+  <text class="f1_m1_lb" x="412" y="152" text-anchor="end"><tspan class="f1_m1_i">d</tspan><tspan class="f1_m1_i" dy="5" font-size="15">B</tspan></text>
+  <text class="f1_m1_lb" x="564" y="137" text-anchor="end"><tspan class="f1_m1_i">d</tspan><tspan class="f1_m1_i" dy="5" font-size="15">C</tspan><tspan dy="-5"> = 1.8m</tspan></text>
+
+  <!-- AB 段坡度三角 -->
+  <polyline class="f1_m1_ln" points="294,140 294,172 340,172"/>
+  <text class="f1_m1_lb" x="288" y="162" text-anchor="end"><tspan class="f1_m1_i">d</tspan><tspan class="f1_m1_i" dy="5" font-size="15">B</tspan></text>
+  <text class="f1_m1_lb" x="317" y="194" text-anchor="middle">4</text>
+
+  <!-- CD 段坡度三角 -->
+  <polyline class="f1_m1_ln" points="626,165 665,165 665,129"/>
+  <text class="f1_m1_lb" x="672" y="152">1.8</text>
+  <text class="f1_m1_lb" x="645" y="187" text-anchor="middle">3</text>
+
+  <!-- 載重 -->
+  <g class="f1_m1_ln">
+    <line x1="421" y1="207" x2="421" y2="263" marker-end="url(#f1_m1_ah)"/>
+    <line x1="573" y1="169" x2="573" y2="225" marker-end="url(#f1_m1_ah)"/>
+    <line x1="221" y1="168" x2="221" y2="122" marker-end="url(#f1_m1_ah)"/>
+    <line x1="724" y1="168" x2="724" y2="122" marker-end="url(#f1_m1_ah)"/>
+    <line x1="208" y1="97" x2="162" y2="97" marker-end="url(#f1_m1_ah)"/>
+    <line x1="740" y1="97" x2="786" y2="97" marker-end="url(#f1_m1_ah)"/>
+  </g>
+  <g class="f1_m1_lb">
+    <text x="421" y="290" text-anchor="middle">10 kN</text>
+    <text x="573" y="252" text-anchor="middle">6 kN</text>
+    <text x="221" y="192" text-anchor="middle"><tspan class="f1_m1_i">R</tspan><tspan class="f1_m1_i" dy="5" font-size="15">A</tspan></text>
+    <text x="724" y="192" text-anchor="middle"><tspan class="f1_m1_i">R</tspan><tspan class="f1_m1_i" dy="5" font-size="15">D</tspan></text>
+    <text x="155" y="103" text-anchor="end"><tspan class="f1_m1_i">H</tspan><tspan class="f1_m1_i" dy="5" font-size="15">A</tspan></text>
+    <text x="793" y="103"><tspan class="f1_m1_i">H</tspan><tspan class="f1_m1_i" dy="5" font-size="15">D</tspan></text>
+    <text class="f1_m1_i" x="212" y="84" text-anchor="end">A</text>
+    <text class="f1_m1_i" x="408" y="224" text-anchor="end">B</text>
+    <text class="f1_m1_i" x="586" y="182">C</text>
+    <text class="f1_m1_i" x="734" y="84">D</text>
+  </g>
+</svg>
+</svg>

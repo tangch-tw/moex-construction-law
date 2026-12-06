@@ -34,7 +34,7 @@
    "mode": "review",
    "question": "如圖所示構件，a 點為滾支承，e 點為鉸支承。求 e 點鉸支承之水平與垂直方向的反力、a 點滾支承垂直方向反力，及梁桿件在 c 點的彎矩。（25 分）",
    "question_image": "img/112-lo4-mech-1-q.png",
-   "answer_image": "img/112-lo4-mech-1-a.png",
+   "answer_image": "img/112-lo4-mech-1-a.svg",
    "reference_answer": "（一）計算支承反力：\n1. ΣM_e ＝ 0：R_a × 6 ＝ 10 × 4 ＋ 8 × 1，得 R_a ＝ 8 kN（↑）。\n2. ΣF_y ＝ 0：R_a ＋ R_e ＝ 8，代入 R_a ＝ 8，得 R_e ＝ 0。\n3. ΣF_x ＝ 0：H_e ＝ 10 kN（→）。\n（二）c 點彎矩 M_c：切開 c 點，取出 abc 自由體：\nΣM_c ＝ 0：R_a × 4 ＝ M_c，代入 R_a ＝ 8，得 M_c ＝ 32 kN-m。",
    "legal_source": "",
    "law_tags": [
@@ -87,7 +87,7 @@
    "mode": "review",
    "question": "如圖所示梁桿件，b 點為鉸支承，c 點為滾支承。求 b 點、c 點支承之垂直方向反力，及繪製梁桿件剪力圖及彎矩圖。（25 分）",
    "question_image": "img/112-lo4-mech-2-q.png",
-   "answer_image": "img/112-lo4-mech-2-a.png",
+   "answer_image": "img/112-lo4-mech-2-a.svg",
    "reference_answer": "（一）計算支承反力：\nΣM_c ＝ 0：R_b × 4 ＝ 16 × 7 ＋ (6 × 4) × 2，得 R_b ＝ 40 kN（↑）。\nΣF_y ＝ 0：R_b ＋ R_c ＝ 16 ＋ 6 × 4 ＝ 40，得 R_c ＝ 0。\n（二）剪力圖與彎矩圖：\n剪力圖：a 點至 b 點左側為 −16 kN（定值）；b 點支承反力使剪力跳升至 ＋24 kN；b 點至 c 點受均布載重 6 kN/m，剪力由 ＋24 kN 線性遞減至 c 點為 0。\n彎矩圖：a 點 0；b 點 −48 kN-m（最大負彎矩）；b 點至 c 點為二次拋物線，由 −48 kN-m 回升至 c 點 0。",
    "legal_source": "",
    "law_tags": [
@@ -140,7 +140,7 @@
    "mode": "review",
    "question": "如圖所示桁架結構，a 點為鉸支承，d 點為滾支承。求 a 點、d 點之支承反力，及 ab 桿件、bc 桿件的軸力。（25 分）",
    "question_image": "img/112-lo4-mech-3-q.png",
-   "answer_image": "img/112-lo4-mech-3-a.png",
+   "answer_image": "img/112-lo4-mech-3-a.svg",
    "reference_answer": "（一）支承反力：\n1. ΣM_a ＝ 0：24 × 6 ＝ R_d × 9，得 R_d ＝ 16 kN（↑）。\n2. ΣF_y ＝ 0：R_a ＋ R_d ＝ 24，得 R_a ＝ 8 kN（↑）。\n3. ΣF_x ＝ 0：H_a ＝ 0。\n（二）以節點法可得各桿內力：\nS_ab ＝ −6 kN（壓力）、S_bc ＝ −10 kN（壓力）；\n另 S_ac ＝ ＋10 kN（拉力）、S_cd ＝ ＋12 kN（拉力）、S_bd ＝ −20 kN（壓力）。",
    "legal_source": "",
    "law_tags": [

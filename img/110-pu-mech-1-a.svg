@@ -1,0 +1,165 @@
+<svg width="1000" height="940" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 940" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<svg x="0" y="0" width="1000" height="700" viewBox="0 0 1000 700" overflow="visible">
+  <style>
+    .f1_pu1m1_mb{fill:none;stroke:#111;stroke-width:4.2;stroke-linecap:round}
+    .f1_pu1m1_fa{fill:none;stroke:#111;stroke-width:3}
+    .f1_pu1m1_th{fill:none;stroke:#111;stroke-width:1.6}
+    .f1_pu1m1_box{fill:#fff;stroke:#111;stroke-width:1.8}
+    .f1_pu1m1_cut{fill:none;stroke:#111;stroke-width:2;stroke-dasharray:3 9;stroke-linecap:round}
+    .f1_pu1m1_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:24px;fill:#111}
+    .f1_pu1m1_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:25px;fill:#111;font-style:italic}
+    .f1_pu1m1_zero{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:34px;font-weight:700;fill:#111}
+    .f1_pu1m1_num{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:21px;fill:#111}
+  </style>
+  <defs>
+    <marker id="f1_pu1m1_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 桁架桿件 -->
+  <line class="f1_pu1m1_mb" x1="120" y1="300" x2="720" y2="300"/>
+  <line class="f1_pu1m1_mb" x1="480" y1="120" x2="120" y2="300"/>
+  <line class="f1_pu1m1_mb" x1="480" y1="120" x2="300" y2="300"/>
+  <line class="f1_pu1m1_mb" x1="480" y1="120" x2="480" y2="300"/>
+  <line class="f1_pu1m1_mb" x1="480" y1="120" x2="720" y2="300"/>
+  <line class="f1_pu1m1_mb" x1="480" y1="120" x2="720" y2="120"/>
+  <line class="f1_pu1m1_mb" x1="720" y1="120" x2="720" y2="300"/>
+  <line class="f1_pu1m1_mb" x1="720" y1="300" x2="720" y2="540"/>
+  <line class="f1_pu1m1_mb" x1="480" y1="300" x2="720" y2="540"/>
+
+  <!-- 節點代號 -->
+  <text class="f1_pu1m1_it" x="458" y="112" text-anchor="end">A</text>
+  <text class="f1_pu1m1_it" x="97" y="292" text-anchor="end">C</text>
+  <text class="f1_pu1m1_it" x="296" y="286" text-anchor="end">D</text>
+  <text class="f1_pu1m1_it" x="476" y="286" text-anchor="end">E</text>
+  <text class="f1_pu1m1_it" x="704" y="334" text-anchor="end">F</text>
+  <text class="f1_pu1m1_it" x="738" y="112">B</text>
+  <text class="f1_pu1m1_it" x="742" y="526">G</text>
+
+  <!-- 零力桿標記 -->
+  <g>
+    <rect x="276" y="188" width="34" height="34" fill="#fff"/>
+    <text class="f1_pu1m1_zero" x="293" y="215" text-anchor="middle">0</text>
+  </g>
+  <g>
+    <rect x="191" y="283" width="34" height="34" fill="#fff"/>
+    <text class="f1_pu1m1_zero" x="208" y="310" text-anchor="middle">0</text>
+  </g>
+  <g>
+    <rect x="605" y="103" width="34" height="34" fill="#fff"/>
+    <text class="f1_pu1m1_zero" x="622" y="130" text-anchor="middle">0</text>
+  </g>
+  <g>
+    <rect x="703" y="181" width="34" height="34" fill="#fff"/>
+    <text class="f1_pu1m1_zero" x="720" y="208" text-anchor="middle">0</text>
+  </g>
+
+  <!-- 桿件編號 -->
+  <g>
+    <rect class="f1_pu1m1_box" x="365" y="205" width="32" height="28" fill="#fff"/>
+    <text class="f1_pu1m1_num" x="381" y="226" text-anchor="middle">6</text>
+  </g>
+  <g>
+    <rect class="f1_pu1m1_box" x="464" y="205" width="32" height="28" fill="#fff"/>
+    <text class="f1_pu1m1_num" x="480" y="226" text-anchor="middle">1</text>
+  </g>
+  <g>
+    <rect class="f1_pu1m1_box" x="606" y="212" width="32" height="28" fill="#fff"/>
+    <text class="f1_pu1m1_num" x="622" y="233" text-anchor="middle">2</text>
+  </g>
+  <g>
+    <rect class="f1_pu1m1_box" x="607" y="286" width="32" height="28" fill="#fff"/>
+    <text class="f1_pu1m1_num" x="623" y="307" text-anchor="middle">3</text>
+  </g>
+  <g>
+    <rect class="f1_pu1m1_box" x="380" y="286" width="32" height="28" fill="#fff"/>
+    <text class="f1_pu1m1_num" x="396" y="307" text-anchor="middle">7</text>
+  </g>
+  <g>
+    <rect class="f1_pu1m1_box" x="601" y="423" width="32" height="28" fill="#fff"/>
+    <text class="f1_pu1m1_num" x="617" y="444" text-anchor="middle">4</text>
+  </g>
+  <g>
+    <rect class="f1_pu1m1_box" x="704" y="394" width="32" height="28" fill="#fff"/>
+    <text class="f1_pu1m1_num" x="720" y="415" text-anchor="middle">5</text>
+  </g>
+
+  <!-- 載重 -->
+  <line class="f1_pu1m1_fa" x1="300" y1="300" x2="300" y2="392" marker-end="url(#f1_pu1m1_ar)"/>
+  <text class="f1_pu1m1_tx" x="300" y="428" text-anchor="middle">40 kN</text>
+  <line class="f1_pu1m1_fa" x1="480" y1="300" x2="480" y2="392" marker-end="url(#f1_pu1m1_ar)"/>
+  <text class="f1_pu1m1_tx" x="480" y="428" text-anchor="middle">70 kN</text>
+
+  <!-- 切面內力 -->
+  <line class="f1_pu1m1_fa" x1="480" y1="120" x2="548" y2="171" marker-end="url(#f1_pu1m1_ar)"/>
+  <text class="f1_pu1m1_it" x="528" y="212">S<tspan font-size="17" dy="7">2</tspan></text>
+  <line class="f1_pu1m1_fa" x1="480" y1="300" x2="552" y2="300" marker-end="url(#f1_pu1m1_ar)"/>
+  <text class="f1_pu1m1_it" x="534" y="270">S<tspan font-size="17" dy="7">3</tspan></text>
+  <line class="f1_pu1m1_fa" x1="480" y1="300" x2="546" y2="355" marker-end="url(#f1_pu1m1_ar)"/>
+  <text class="f1_pu1m1_it" x="506" y="398">S<tspan font-size="17" dy="7">4</tspan></text>
+
+  <!-- 切面線 @ -->
+  <path class="f1_pu1m1_cut" d="M 600,68 C 586,112 572,152 565,192 C 558,240 558,270 562,300 C 566,332 552,372 548,412 L 540,466"/>
+  <text class="f1_pu1m1_tx" x="608" y="50" text-anchor="middle">@</text>
+
+  <!-- F 滾支承（靠垂直牆） -->
+  <circle cx="720" cy="300" r="15" fill="#fff" stroke="#111" stroke-width="3"/>
+  <rect x="751" y="258" width="5" height="84" fill="#111"/>
+  <g class="f1_pu1m1_th">
+    <line x1="756" y1="262" x2="772" y2="248"/>
+    <line x1="756" y1="282" x2="772" y2="268"/>
+    <line x1="756" y1="302" x2="772" y2="288"/>
+    <line x1="756" y1="322" x2="772" y2="308"/>
+    <line x1="756" y1="342" x2="772" y2="328"/>
+  </g>
+  <line class="f1_pu1m1_fa" x1="738" y1="300" x2="866" y2="300" marker-end="url(#f1_pu1m1_ar)"/>
+  <text class="f1_pu1m1_it" x="812" y="278">R<tspan font-size="17" dy="7">F</tspan></text>
+
+  <!-- G 鉸支承 -->
+  <path d="M 720,540 L 694,572 L 746,572 Z" fill="#fff" stroke="#111" stroke-width="3"/>
+  <rect x="655" y="572" width="130" height="5" fill="#111"/>
+  <g class="f1_pu1m1_th">
+    <line x1="660" y1="595" x2="676" y2="577"/>
+    <line x1="684" y1="595" x2="700" y2="577"/>
+    <line x1="708" y1="595" x2="724" y2="577"/>
+    <line x1="732" y1="595" x2="748" y2="577"/>
+    <line x1="756" y1="595" x2="772" y2="577"/>
+  </g>
+  <line class="f1_pu1m1_fa" x1="856" y1="540" x2="752" y2="540" marker-end="url(#f1_pu1m1_ar)"/>
+  <text class="f1_pu1m1_it" x="812" y="512">G<tspan font-size="17" dy="7">x</tspan></text>
+  <line class="f1_pu1m1_fa" x1="720" y1="664" x2="720" y2="592" marker-end="url(#f1_pu1m1_ar)"/>
+  <text class="f1_pu1m1_it" x="748" y="648">G<tspan font-size="17" dy="7">y</tspan></text>
+</svg>
+<svg x="200" y="700" width="600" height="240" viewBox="0 0 600 240" overflow="visible">
+  <style>
+    .f2_pu1m1_mb{fill:none;stroke:#111;stroke-width:3.6;stroke-linecap:round}
+    .f2_pu1m1_fa{fill:none;stroke:#111;stroke-width:2.8}
+    .f2_pu1m1_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:24px;fill:#111;font-style:italic}
+    .f2_pu1m1_zero{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:30px;font-weight:700;fill:#111}
+  </style>
+  <defs>
+    <marker id="f2_pu1m1_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 節點 A 之自由體 -->
+  <line class="f2_pu1m1_mb" x1="300" y1="70" x2="180" y2="130"/>
+  <line class="f2_pu1m1_mb" x1="300" y1="70" x2="430" y2="70"/>
+  <text class="f2_pu1m1_it" x="286" y="58" text-anchor="end">A</text>
+
+  <g>
+    <rect x="224" y="78" width="32" height="32" fill="#fff"/>
+    <text class="f2_pu1m1_zero" x="240" y="102" text-anchor="middle">0</text>
+  </g>
+  <g>
+    <rect x="364" y="54" width="32" height="32" fill="#fff"/>
+    <text class="f2_pu1m1_zero" x="380" y="78" text-anchor="middle">0</text>
+  </g>
+
+  <line class="f2_pu1m1_fa" x1="300" y1="70" x2="230" y2="140" marker-end="url(#f2_pu1m1_ar)"/>
+  <text class="f2_pu1m1_it" x="212" y="176">S<tspan font-size="16" dy="7">6</tspan></text>
+  <line class="f2_pu1m1_fa" x1="300" y1="70" x2="300" y2="165" marker-end="url(#f2_pu1m1_ar)"/>
+  <text class="f2_pu1m1_it" x="294" y="202">S<tspan font-size="16" dy="7">1</tspan></text>
+  <line class="f2_pu1m1_fa" x1="300" y1="70" x2="396" y2="142" marker-end="url(#f2_pu1m1_ar)"/>
+  <text class="f2_pu1m1_it" x="404" y="180">S<tspan font-size="16" dy="7">2</tspan></text>
+</svg>
+</svg>

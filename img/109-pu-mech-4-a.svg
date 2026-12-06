@@ -1,0 +1,79 @@
+<svg width="1000" height="684" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 684" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+
+<!-- 子圖1：虛設力偶之自由體圖 -->
+<svg x="20" y="20" width="960" height="644" viewBox="596 53 358 240" overflow="visible">
+  <defs>
+    <marker id="f1_109pum4_ah" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.5 L9,4.5 L0,8.5 z" fill="#111"/>
+    </marker>
+    <marker id="f1_109pum4_as" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.5 L7,3.5 L0,6.5 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f1_109pum4_ln{fill:none;stroke:#111;stroke-width:1.8}
+    .f1_109pum4_tn{fill:none;stroke:#111;stroke-width:1.2}
+    .f1_109pum4_mo{fill:none;stroke:#111;stroke-width:2.4}
+    .f1_109pum4_bd{fill:#4a4a4a;fill-opacity:0.3;stroke:#111;stroke-width:1.4}
+    .f1_109pum4_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f1_109pum4_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+  <!-- 梁與柱 -->
+  <rect class="f1_109pum4_bd" x="675" y="192" width="192" height="15"/>
+  <rect class="f1_109pum4_bd" x="852" y="95" width="15" height="112"/>
+  <!-- P -->
+  <line class="f1_109pum4_ln" x1="867" y1="100" x2="935" y2="100" stroke-width="3" marker-end="url(#f1_109pum4_ah)"/>
+  <text class="f1_109pum4_it" font-size="20" x="927" y="83">P</text>
+  <text class="f1_109pum4_it" font-size="20" x="845" y="101" text-anchor="end">C</text>
+  <text class="f1_109pum4_it" font-size="20" x="845" y="181" text-anchor="end">B</text>
+  <text class="f1_109pum4_it" font-size="20" x="668" y="199" text-anchor="end">A</text>
+  <!-- A 鉸支承（空心三角形＋實心底板＋斜線） -->
+  <polygon class="f1_109pum4_ln" points="675,207 657,236 693,236" fill="#fff"/>
+  <rect x="645" y="236" width="60" height="4" fill="#111"/>
+  <g class="f1_109pum4_tn">
+    <line x1="650" y1="240" x2="643" y2="250"/>
+    <line x1="659" y1="240" x2="652" y2="250"/>
+    <line x1="668" y1="240" x2="661" y2="250"/>
+    <line x1="686" y1="240" x2="679" y2="250"/>
+    <line x1="695" y1="240" x2="688" y2="250"/>
+    <line x1="704" y1="240" x2="697" y2="250"/>
+  </g>
+  <!-- B 滾支承（空心三角形與空心滾子＋實心底板） -->
+  <polygon class="f1_109pum4_ln" points="867,207 849,236 885,236" fill="#fff"/>
+  <rect x="837" y="236" width="60" height="4" fill="#111"/>
+  <circle cx="849" cy="245" r="5.2" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <circle cx="867" cy="245" r="5.2" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <circle cx="885" cy="245" r="5.2" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <rect x="837" y="250" width="60" height="4" fill="#111"/>
+  <!-- A_x -->
+  <line class="f1_109pum4_ln" x1="653" y1="200" x2="610" y2="200" marker-end="url(#f1_109pum4_ah)"/>
+  <text class="f1_109pum4_it" font-size="20" x="628" y="184" text-anchor="middle">A<tspan dy="5" font-size="13">x</tspan></text>
+  <!-- A_y -->
+  <line class="f1_109pum4_ln" x1="675" y1="243" x2="675" y2="283" marker-end="url(#f1_109pum4_ah)"/>
+  <text class="f1_109pum4_it" font-size="20" x="652" y="272" text-anchor="middle">A<tspan dy="5" font-size="13">y</tspan></text>
+  <!-- M1 -->
+  <path class="f1_109pum4_mo" d="M726,184 C749,192 749,212 720,220" marker-end="url(#f1_109pum4_ah)"/>
+  <text class="f1_109pum4_it" font-size="20" x="727" y="240">M<tspan dy="5" font-size="13">1</tspan></text>
+  <!-- M2 -->
+  <path class="f1_109pum4_mo" d="M843,142 C846,168 878,168 880,146" marker-end="url(#f1_109pum4_ah)"/>
+  <text class="f1_109pum4_it" font-size="20" x="893" y="145">M<tspan dy="5" font-size="13">2</tspan></text>
+  <!-- m -->
+  <path class="f1_109pum4_mo" d="M843,188 C851,173 877,177 881,199" marker-end="url(#f1_109pum4_ah)"/>
+  <text class="f1_109pum4_it" font-size="20" x="893" y="206">m</text>
+  <!-- 柱上 x 尺寸 -->
+  <g class="f1_109pum4_tn">
+    <line x1="813" y1="98" x2="833" y2="98"/>
+    <line x1="813" y1="136" x2="833" y2="136"/>
+    <line x1="822" y1="99" x2="822" y2="133" marker-end="url(#f1_109pum4_as)"/>
+  </g>
+  <text class="f1_109pum4_it" font-size="20" x="808" y="123" text-anchor="end">x</text>
+  <!-- 梁上 x 尺寸 -->
+  <g class="f1_109pum4_tn">
+    <line x1="675" y1="162" x2="675" y2="178"/>
+    <line x1="713" y1="162" x2="713" y2="178"/>
+    <line x1="676" y1="170" x2="712" y2="170" marker-end="url(#f1_109pum4_as)"/>
+  </g>
+  <text class="f1_109pum4_it" font-size="20" x="694" y="157" text-anchor="middle">x</text>
+</svg>
+</svg>

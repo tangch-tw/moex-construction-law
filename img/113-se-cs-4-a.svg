@@ -1,0 +1,231 @@
+<svg width="1000" height="754" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 754" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+
+<svg x="0" y="0" width="640" height="330" viewBox="0 0 640 330" overflow="visible">
+  <defs>
+    <marker id="f1_113secs4_ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f1_113secs4_ln{fill:none;stroke:#111;stroke-width:2}
+    .f1_113secs4_th{fill:none;stroke:#111;stroke-width:1.4}
+    .f1_113secs4_sp{fill:#fff;stroke:#111;stroke-width:2}
+    .f1_113secs4_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f1_113secs4_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+
+  <!-- 均布載重 5kN/m (C-D) -->
+  <g class="f1_113secs4_th">
+    <line x1="400" y1="62" x2="565" y2="62"/>
+    <line x1="400" y1="62" x2="400" y2="112" marker-end="url(#f1_113secs4_ah)"/>
+    <line x1="441" y1="62" x2="441" y2="112" marker-end="url(#f1_113secs4_ah)"/>
+    <line x1="482" y1="62" x2="482" y2="112" marker-end="url(#f1_113secs4_ah)"/>
+    <line x1="524" y1="62" x2="524" y2="112" marker-end="url(#f1_113secs4_ah)"/>
+    <line x1="565" y1="62" x2="565" y2="112" marker-end="url(#f1_113secs4_ah)"/>
+  </g>
+  <text class="f1_113secs4_lb" font-size="22" x="482" y="48" text-anchor="middle">5kN/m</text>
+
+  <!-- 梁 -->
+  <line class="f1_113secs4_ln" x1="70" y1="120" x2="565" y2="120"/>
+
+  <!-- A 鉸支承 -->
+  <polygon class="f1_113secs4_sp" points="70,120 56,142 84,142"/>
+  <line class="f1_113secs4_ln" x1="48" y1="142" x2="92" y2="142"/>
+  <g class="f1_113secs4_th">
+    <line x1="52" y1="142" x2="45" y2="151"/><line x1="62" y1="142" x2="55" y2="151"/>
+    <line x1="72" y1="142" x2="65" y2="151"/><line x1="82" y1="142" x2="75" y2="151"/>
+    <line x1="92" y1="142" x2="85" y2="151"/>
+  </g>
+  <text class="f1_113secs4_lb" font-size="22" x="96" y="140">A</text>
+
+  <!-- B 滾支承 -->
+  <circle class="f1_113secs4_sp" cx="235" cy="131" r="11"/>
+  <line class="f1_113secs4_ln" x1="213" y1="142" x2="257" y2="142"/>
+  <g class="f1_113secs4_th">
+    <line x1="217" y1="142" x2="210" y2="151"/><line x1="227" y1="142" x2="220" y2="151"/>
+    <line x1="237" y1="142" x2="230" y2="151"/><line x1="247" y1="142" x2="240" y2="151"/>
+    <line x1="257" y1="142" x2="250" y2="151"/>
+  </g>
+  <text class="f1_113secs4_lb" font-size="22" x="263" y="142">B</text>
+
+  <!-- C 內部鉸 -->
+  <circle class="f1_113secs4_sp" cx="400" cy="120" r="5"/>
+  <text class="f1_113secs4_lb" font-size="22" x="393" y="152" text-anchor="end">C</text>
+
+  <!-- D 滾支承 -->
+  <circle class="f1_113secs4_sp" cx="565" cy="131" r="11"/>
+  <line class="f1_113secs4_ln" x1="543" y1="142" x2="587" y2="142"/>
+  <g class="f1_113secs4_th">
+    <line x1="547" y1="142" x2="540" y2="151"/><line x1="557" y1="142" x2="550" y2="151"/>
+    <line x1="567" y1="142" x2="560" y2="151"/><line x1="577" y1="142" x2="570" y2="151"/>
+    <line x1="587" y1="142" x2="580" y2="151"/>
+  </g>
+  <text class="f1_113secs4_lb" font-size="22" x="593" y="142">D</text>
+
+  <!-- 反力 -->
+  <g class="f1_113secs4_th">
+    <line x1="70" y1="152" x2="70" y2="203" marker-end="url(#f1_113secs4_ah)"/>
+    <line x1="235" y1="203" x2="235" y2="155" marker-end="url(#f1_113secs4_ah)"/>
+    <line x1="565" y1="203" x2="565" y2="155" marker-end="url(#f1_113secs4_ah)"/>
+  </g>
+  <g class="f1_113secs4_it" font-size="22">
+    <text x="62" y="190" text-anchor="end">R<tspan dy="6" font-size="15">A</tspan><tspan dy="-6"> </tspan></text>
+    <text x="227" y="196" text-anchor="end">R<tspan dy="6" font-size="15">B</tspan><tspan dy="-6"> </tspan></text>
+    <text x="557" y="196" text-anchor="end">R<tspan dy="6" font-size="15">D</tspan><tspan dy="-6"> </tspan></text>
+  </g>
+
+  <!-- 尺寸線 -->
+  <g class="f1_113secs4_th">
+    <line x1="70" y1="258" x2="565" y2="258"/>
+    <line x1="65" y1="265" x2="75" y2="251"/>
+    <line x1="230" y1="265" x2="240" y2="251"/>
+    <line x1="395" y1="265" x2="405" y2="251"/>
+    <line x1="560" y1="265" x2="570" y2="251"/>
+  </g>
+  <g class="f1_113secs4_lb" font-size="22" text-anchor="middle">
+    <text x="152" y="246">3m</text>
+    <text x="317" y="246">3m</text>
+    <text x="482" y="246">3m</text>
+  </g>
+</svg>
+
+<svg x="640" y="0" width="360" height="330" viewBox="0 0 360 330" overflow="visible">
+  <defs>
+    <marker id="f2_113secs4_ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f2_113secs4_ln{fill:none;stroke:#111;stroke-width:2}
+    .f2_113secs4_th{fill:none;stroke:#111;stroke-width:1.4}
+    .f2_113secs4_sp{fill:#fff;stroke:#111;stroke-width:2}
+    .f2_113secs4_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+    .f2_113secs4_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-style:italic}
+  </style>
+
+  <g class="f2_113secs4_th">
+    <line x1="95" y1="82" x2="265" y2="82"/>
+    <line x1="95" y1="82" x2="95" y2="132" marker-end="url(#f2_113secs4_ah)"/>
+    <line x1="137" y1="82" x2="137" y2="132" marker-end="url(#f2_113secs4_ah)"/>
+    <line x1="180" y1="82" x2="180" y2="132" marker-end="url(#f2_113secs4_ah)"/>
+    <line x1="222" y1="82" x2="222" y2="132" marker-end="url(#f2_113secs4_ah)"/>
+    <line x1="265" y1="82" x2="265" y2="132" marker-end="url(#f2_113secs4_ah)"/>
+  </g>
+  <text class="f2_113secs4_lb" font-size="22" x="180" y="68" text-anchor="middle">5kN/m</text>
+
+  <line class="f2_113secs4_ln" x1="95" y1="140" x2="265" y2="140"/>
+
+  <!-- C 內部鉸 -->
+  <circle class="f2_113secs4_sp" cx="95" cy="140" r="5"/>
+  <text class="f2_113secs4_lb" font-size="22" x="84" y="147" text-anchor="end">C</text>
+
+  <!-- D 滾支承 -->
+  <circle class="f2_113secs4_sp" cx="265" cy="151" r="11"/>
+  <line class="f2_113secs4_ln" x1="243" y1="162" x2="287" y2="162"/>
+  <g class="f2_113secs4_th">
+    <line x1="247" y1="162" x2="240" y2="171"/><line x1="257" y1="162" x2="250" y2="171"/>
+    <line x1="267" y1="162" x2="260" y2="171"/><line x1="277" y1="162" x2="270" y2="171"/>
+    <line x1="287" y1="162" x2="280" y2="171"/>
+  </g>
+  <text class="f2_113secs4_lb" font-size="22" x="293" y="162">D</text>
+
+  <g class="f2_113secs4_th">
+    <line x1="95" y1="205" x2="95" y2="152" marker-end="url(#f2_113secs4_ah)"/>
+    <line x1="265" y1="222" x2="265" y2="175" marker-end="url(#f2_113secs4_ah)"/>
+  </g>
+  <g class="f2_113secs4_it" font-size="22">
+    <text x="87" y="196" text-anchor="end">R<tspan dy="6" font-size="15">C</tspan><tspan dy="-6"> </tspan></text>
+    <text x="257" y="214" text-anchor="end">R<tspan dy="6" font-size="15">D</tspan><tspan dy="-6"> </tspan></text>
+  </g>
+
+  <g class="f2_113secs4_th">
+    <line x1="95" y1="258" x2="265" y2="258"/>
+    <line x1="90" y1="265" x2="100" y2="251"/>
+    <line x1="260" y1="265" x2="270" y2="251"/>
+  </g>
+  <text class="f2_113secs4_lb" font-size="22" x="180" y="246" text-anchor="middle">3m</text>
+</svg>
+
+<svg x="0" y="360" width="500" height="394" viewBox="0 0 500 394" overflow="visible">
+  <style>
+    .f3_113secs4_ln{fill:none;stroke:#111;stroke-width:2}
+    .f3_113secs4_th{fill:none;stroke:#111;stroke-width:1.4}
+    .f3_113secs4_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <!-- 基線 -->
+  <line class="f3_113secs4_th" x1="60" y1="140" x2="460" y2="140"/>
+  <!-- 剪力圖輪廓 -->
+  <polyline class="f3_113secs4_ln" points="60,140 60,200 193,200 193,80 327,80 460,200 460,140"/>
+  <g class="f3_113secs4_lb" font-size="20">
+    <text x="190" y="70" text-anchor="end">7.5</text>
+    <text x="327" y="70" text-anchor="middle">7.5</text>
+    <text x="62" y="224" text-anchor="middle">7.5</text>
+    <text x="193" y="224" text-anchor="middle">7.5</text>
+    <text x="468" y="224" text-anchor="start">7.5</text>
+  </g>
+  <g class="f3_113secs4_lb" font-size="26">
+    <text x="126" y="180" text-anchor="middle">−</text>
+    <text x="260" y="118" text-anchor="middle">+</text>
+    <text x="432" y="162" text-anchor="middle">−</text>
+  </g>
+  <g class="f3_113secs4_lb" font-size="22">
+    <text x="52" y="152" text-anchor="end">A</text>
+    <text x="200" y="162" text-anchor="start">B</text>
+    <text x="334" y="162" text-anchor="start">C</text>
+    <text x="466" y="152" text-anchor="start">D</text>
+  </g>
+  <!-- 尺寸線 -->
+  <g class="f3_113secs4_th">
+    <line x1="60" y1="262" x2="460" y2="262"/>
+    <line x1="55" y1="269" x2="65" y2="255"/>
+    <line x1="188" y1="269" x2="198" y2="255"/>
+    <line x1="322" y1="269" x2="332" y2="255"/>
+    <line x1="389" y1="269" x2="399" y2="255"/>
+    <line x1="455" y1="269" x2="465" y2="255"/>
+  </g>
+  <g class="f3_113secs4_lb" font-size="20" text-anchor="middle">
+    <text x="126" y="250">3m</text>
+    <text x="260" y="250">3m</text>
+    <text x="360" y="250">1.5m</text>
+    <text x="427" y="250">1.5m</text>
+  </g>
+  <text class="f3_113secs4_lb" font-size="26" x="260" y="315" text-anchor="middle">剪力圖（順時為正，單位kN）</text>
+</svg>
+
+<svg x="500" y="360" width="500" height="394" viewBox="0 0 500 394" overflow="visible">
+  <style>
+    .f4_113secs4_ln{fill:none;stroke:#111;stroke-width:2}
+    .f4_113secs4_th{fill:none;stroke:#111;stroke-width:1.4}
+    .f4_113secs4_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111}
+  </style>
+  <line class="f4_113secs4_th" x1="60" y1="140" x2="460" y2="140"/>
+  <polyline class="f4_113secs4_ln" points="60,140 193,215 327,140"/>
+  <path class="f4_113secs4_ln" d="M327,140 Q393.5,102.5 460,140"/>
+  <g class="f4_113secs4_lb" font-size="20">
+    <text x="390" y="112" text-anchor="middle">5.625</text>
+    <text x="205" y="234" text-anchor="middle">22.5</text>
+  </g>
+  <g class="f4_113secs4_lb" font-size="22">
+    <text x="52" y="152" text-anchor="end">A</text>
+    <text x="193" y="168" text-anchor="middle">B</text>
+    <text x="336" y="164" text-anchor="start">C</text>
+    <text x="466" y="150" text-anchor="start">D</text>
+  </g>
+  <g class="f4_113secs4_th">
+    <line x1="60" y1="262" x2="460" y2="262"/>
+    <line x1="55" y1="269" x2="65" y2="255"/>
+    <line x1="188" y1="269" x2="198" y2="255"/>
+    <line x1="322" y1="269" x2="332" y2="255"/>
+    <line x1="389" y1="269" x2="399" y2="255"/>
+    <line x1="455" y1="269" x2="465" y2="255"/>
+  </g>
+  <g class="f4_113secs4_lb" font-size="20" text-anchor="middle">
+    <text x="126" y="250">3m</text>
+    <text x="260" y="250">3m</text>
+    <text x="360" y="250">1.5m</text>
+    <text x="427" y="250">1.5m</text>
+  </g>
+  <text class="f4_113secs4_lb" font-size="26" x="260" y="315" text-anchor="middle">彎矩圖（壓力側，單位kN-m）</text>
+</svg>
+</svg>

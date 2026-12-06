@@ -1,0 +1,73 @@
+<svg width="1000" height="808" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 808" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+  <style>
+    .pu2m2_fa{fill:none;stroke:#111;stroke-width:4}
+    .pu2m2_dot{fill:none;stroke:#111;stroke-width:2;stroke-dasharray:4 7;stroke-linecap:round}
+    .pu2m2_dash{fill:none;stroke:#111;stroke-width:2;stroke-dasharray:12 8}
+    .pu2m2_th{fill:none;stroke:#111;stroke-width:1.8}
+    .pu2m2_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:26px;fill:#111}
+    .pu2m2_it{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:27px;fill:#111;font-style:italic}
+  </style>
+  <defs>
+    <marker id="pu2m2_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+    <marker id="pu2m2_as" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker>
+  </defs>
+
+  <!-- 轉動後位置（虛線） -->
+  <line class="pu2m2_dot" x1="121" y1="678" x2="807" y2="232"/>
+  <line class="pu2m2_dot" x1="687" y1="112" x2="807" y2="232"/>
+  <line class="pu2m2_dot" x1="687" y1="112" x2="807" y2="112"/>
+  <line class="pu2m2_dot" x1="807" y1="112" x2="807" y2="232"/>
+  <line class="pu2m2_dot" x1="404" y1="395" x2="464" y2="395"/>
+  <line class="pu2m2_dot" x1="464" y1="395" x2="464" y2="455"/>
+
+  <!-- ACG 桿 -->
+  <polygon points="130,687 696,121 678,103 112,669" fill="#4a4a4a" fill-opacity="0.55" stroke="#111" stroke-width="1.8"/>
+
+  <!-- A 鉸支承 -->
+  <path d="M 121,678 L 83,733 L 159,733 Z" fill="#fff" stroke="#111" stroke-width="3"/>
+  <rect x="44" y="733" width="165" height="5" fill="#111"/>
+  <g class="pu2m2_th">
+    <line x1="50" y1="760" x2="68" y2="740"/>
+    <line x1="78" y1="760" x2="96" y2="740"/>
+    <line x1="106" y1="760" x2="124" y2="740"/>
+    <line x1="134" y1="760" x2="152" y2="740"/>
+    <line x1="162" y1="760" x2="180" y2="740"/>
+    <line x1="190" y1="760" x2="205" y2="743"/>
+  </g>
+  <text class="pu2m2_it" x="176" y="698">A</text>
+
+  <!-- 45 度：鉛直虛線與夾角 -->
+  <line class="pu2m2_dash" x1="126" y1="458" x2="126" y2="672"/>
+  <path class="pu2m2_th" d="M 121,508 A 170,170 0 0 1 241,558" marker-start="url(#pu2m2_as)" marker-end="url(#pu2m2_as)"/>
+  <text class="pu2m2_tx" x="200" y="492">45°</text>
+
+  <!-- 轉角 theta -->
+  <path class="pu2m2_th" d="M 250,549 A 183,183 0 0 1 274,578"/>
+  <text class="pu2m2_it" x="298" y="642">&#952;</text>
+
+  <!-- 節點代號 -->
+  <text class="pu2m2_it" x="629" y="82">G</text>
+  <text class="pu2m2_it" x="356" y="372">C</text>
+
+  <!-- S1 與 S2 -->
+  <line class="pu2m2_fa" x1="670" y1="112" x2="400" y2="112" marker-end="url(#pu2m2_ar)"/>
+  <text class="pu2m2_it" x="378" y="76">S<tspan font-size="18" dy="7">1</tspan></text>
+  <line class="pu2m2_fa" x1="420" y1="395" x2="168" y2="395" marker-end="url(#pu2m2_ar)"/>
+  <text class="pu2m2_it" x="214" y="352">S<tspan font-size="18" dy="7">2</tspan></text>
+
+  <!-- 300 kN -->
+  <line class="pu2m2_fa" x1="687" y1="112" x2="687" y2="248" marker-end="url(#pu2m2_ar)"/>
+  <text class="pu2m2_tx" x="706" y="318" text-anchor="middle">300 kN</text>
+
+  <!-- 變位量標註 -->
+  <text class="pu2m2_it" x="742" y="80">&#948;<tspan font-size="18" dy="7">1</tspan></text>
+  <text class="pu2m2_it" x="372" y="296">&#948;<tspan font-size="18" dy="7">2</tspan></text>
+  <path class="pu2m2_th" d="M 404,306 C 426,320 438,350 442,384"/>
+
+  <!-- Delta_Gv -->
+  <line class="pu2m2_th" x1="807" y1="112" x2="878" y2="112"/>
+  <line class="pu2m2_th" x1="807" y1="232" x2="878" y2="232"/>
+  <line class="pu2m2_th" x1="849" y1="112" x2="849" y2="232" marker-start="url(#pu2m2_as)" marker-end="url(#pu2m2_as)"/>
+  <text class="pu2m2_it" x="890" y="182">&#916;<tspan font-size="18" dy="7">Gv</tspan></text>
+</svg>

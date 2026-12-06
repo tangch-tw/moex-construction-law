@@ -395,7 +395,7 @@
    ],
    "answer_status": "drafted",
    "graded": true,
-   "answer_image": "img/109-lo3-struct-2-a.png",
+   "answer_image": "img/109-lo3-struct-2-a.svg",
    "exam": "特種考試地方政府公務人員考試三等考試",
    "year_roc": 109,
    "category": "建築工程",
@@ -410,7 +410,7 @@
    "mode": "review",
    "question": "圖一所示桁架之跨度 8 m（A 至 E 與 B 至 D），中央對稱，高度 8 m（A 至 B），受水平載重 8 N 之作用，試計算所有構件所受之內力（請標明壓力或拉力）。假設所有構件結點為鉸接接合，A 支承為鉸支承，E 支承為鉸支承。（30 分）",
    "question_image": "img/109-lo3-struct-3-q.png",
-   "answer_image": "img/109-lo3-struct-3-a.png",
+   "answer_image": "img/109-lo3-struct-3-a.svg",
    "reference_answer": "靜定桁架，依桿件配置、受力狀況，可判斷 AB、DE 及 CD 桿為零桿，即 S_AB = S_DE = S_CD = 0。\n整體結構取 A 點彎矩平衡 ΣM_A = 0：R_E × 8 = 8 × 8，得 R_E = 8 N（↑）；垂直力平衡得 R_A = 8 N（↓）。\n取 CDE 為分離體，取 C 點彎矩平衡 ΣM_C = 0：R_E × 4 = H_E × 8，得 H_E = 4 N（←）；水平力平衡得 H_A = 4 N（←）。\nA 點結點法力平衡，得 S_AC = 4√5 N（正表拉力）。\nB 點結點法力平衡，得 S_BC = −8 N（負表壓力）。\nE 點結點法力平衡，得 S_CE = −4√5 N（負表壓力）。\n各桿件受力標示詳參考解圖（單位 N，拉力為正）。",
    "legal_source": "",
    "law_tags": [
@@ -462,7 +462,7 @@
    "mode": "review",
    "question": "圖二所示簡支構架，A 支承為鉸支承，D 支承為滾動支承，跨度 8 m（A 至 D），中央對稱，高度 8 m（A 至 B），受水平載重 8 N 之作用，試繪製所有構件之軸力、剪力與彎矩圖。（軸力請標明壓力或拉力、剪力請標明正剪力或負剪力、彎矩請標明正彎矩或負彎矩）。（30 分）",
    "question_image": "img/109-lo3-struct-4-q.png",
-   "answer_image": "img/109-lo3-struct-4-a.png",
+   "answer_image": "img/109-lo3-struct-4-a.svg",
    "reference_answer": "靜定構架，支承反力假設如圖。\n整體結構取 A 點彎矩平衡 ΣM_A = 0：R_D × 8 = 8 × 8，得 R_D = 8 N（↑）；垂直力平衡得 R_A = 8 N（↓）；水平力平衡得 H_A = 8 N（←）。\n依計算結果分別繪製：\n1. 軸力圖（單位 N，拉力為正）：AB 桿軸力 8（正，拉力），CD 桿軸力 8（負，壓力），BC 桿軸力 8。\n2. 剪力圖（單位 N，順時為正）：AB 桿剪力 8（正），BC 桿剪力 8（負）。\n3. 彎矩圖（單位 N-m，繪於壓力側）：B 點彎矩 64 N-m，A 點與 D 點為零。\n完整圖形詳參考解圖。",
    "legal_source": "",
    "law_tags": [

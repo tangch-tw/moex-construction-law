@@ -40,7 +40,7 @@
    "mode": "review",
    "question": "如圖示，兩平行桿件 AD 與 BC 長度均為 250 mm，且與鉛錘方向夾角為 θ = 30°，水平桿件 AB 長度為 500 mm 於中點懸掛一物體重 135 N，桿件不計重量且端點均為鉸接，求平衡時所需之水平拉力為何？（25 分）",
    "question_image": "img/109-pu-mech-1-q.png",
-   "answer_image": "img/109-pu-mech-1-a.png",
+   "answer_image": "img/109-pu-mech-1-a.svg",
    "reference_answer": "以 θ 為廣義座標，採虛功原理：\n非保守力所作虛功 δW = P·δx = P·l·cosθ·δθ\n系統位能 U = −135·l·cosθ，微分得 δU = 135·l·sinθ·δθ\n依虛功原理 δW = δU，得 P·l·cosθ = 135·l·sinθ\n故 P = 135 × (sinθ / cosθ)，θ = 30° 時 P = 77.94 N。",
    "law_tags": [
     "工程力學",
@@ -200,7 +200,7 @@
    "mode": "review",
    "question": "圖示桿件 ABC，AB 長 L，BC 長 H，撓曲剛度 EI 為常數，A 端為鉸接支承、B 點為滾接支承，於 C 點承受水平力 P 作用，求 C 點水平位移及 B 點轉角。（25 分）",
    "question_image": "img/109-pu-mech-4-q.png",
-   "answer_image": "img/109-pu-mech-4-a.png",
+   "answer_image": "img/109-pu-mech-4-a.svg",
    "reference_answer": "於 B 點虛設一外加力偶矩 m，求得 A_y = (PH + m)/L。\nAB 段與 CB 段內彎矩函數 M₁ = A_y·x（0 ≤ x ≤ L）、M₂ = P·x（0 ≤ x ≤ H）。\n系統應變能 U = ∫M₁²dx/(2EI) + ∫M₂²dx/(2EI)。\n依卡二定理：C 點水平位移 Δ_CH = PH²(L + H) / (3EI)（向右）；B 點轉角 θ_B = PHL / (3EI)（順鐘向）。",
    "law_tags": [
     "工程力學",

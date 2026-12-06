@@ -34,7 +34,7 @@
    "mode": "review",
    "question": "如圖所繪是一支梁在編號 3 的地方加了一條懸索（點 1-3）支撐，1 跟 2 兩個支承點可視為鉸接端。試回答下列問題：\n（一）試求點 1 的反力大小。（10 分）\n（二）不計自重影響，試繪出梁（點 2-4）的剪力圖、彎矩圖、軸力圖。（15 分）",
    "question_image": "img/112-se-struct-1-q.png",
-   "answer_image": "img/112-se-struct-1-a.png",
+   "answer_image": "img/112-se-struct-1-a.svg",
    "reference_answer": "（一）點 1-3 為懸索，設其拉力為 T，取梁分離體，取點 2 彎矩平衡：\nT × (1/√2) × 2 ＝ 4 × 2.5，得 T ＝ 5√2 kN（拉力）。\n取點 1 力平衡，可得支承點 1 反力：垂直向 R₁ ＝ 5 kN（↑），水平向 H₁ ＝ 5 kN（←）。\n（二）依題（一）計算資料繪軸力圖、剪力圖及彎矩圖：\n軸力圖（拉力為正）：點 2 至點 3 段為 −5 kN（壓力），點 3 至點 4 段為 0。\n剪力圖（順時為正）：點 2 至點 3 段為 −1 kN，點 3 至點 4 段為 ＋4 kN。\n彎矩圖（繪於壓力側）：點 2 為 0，點 3 達 −2 kN-m，點 4 回到 0。",
    "legal_source": "",
    "law_tags": [
@@ -87,7 +87,7 @@
    "mode": "review",
    "question": "圖示桁架受到右端一個集中載重 P 作用，試回答下列問題：\n（一）找出所有的張力桿件。（15 分）\n（二）找出所有的零桿。（10 分）",
    "question_image": "img/112-se-struct-2-q.png",
-   "answer_image": "img/112-se-struct-2-a.png",
+   "answer_image": "img/112-se-struct-2-a.svg",
    "reference_answer": "N ＝ b ＋ r − 2j ＝ 17 ＋ 3 − 2×10 ＝ 0，桁架為靜定結構物。\n將各點編號，設 a 點支承力為 R_a、H_a，e 點支承力為 R_e。\n取支承 a 處彎矩平衡：R_e × 2l ＝ P × 4l，得 R_e ＝ 2P（↑）。\n整體垂直力平衡，得 R_a ＝ P（↓）；整體水平力平衡，得 H_a ＝ 0。\n靜定簡單桁架以結點法或剖面法可求得各桿受力。\n結點法如取 j 結點：垂直力平衡得 S_ij ＝ P（壓力）；水平力平衡得 S_hj ＝ 0。\n剖面法（求斜桿較佳）如取結構自由體：垂直力平衡 S_fg × (1/√2) ＝ P，得 S_fg ＝ √2 P（拉力）。\n（一）張力桿件為 df、fh、ad、cf、fg、hi 桿。\n（二）零桿為 ab、bd、hj 桿。",
    "legal_source": "",
    "law_tags": [

@@ -1,0 +1,181 @@
+<svg width="1000" height="790" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 790" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+<!-- ===== 受力圖 ===== -->
+<svg x="0" y="10" width="1000" height="220" viewBox="0 100 1000 220" overflow="visible">
+  <defs>
+    <marker id="f1_109ses1_ah" markerWidth="9" markerHeight="7" refX="8.5" refY="3.5" orient="auto">
+      <path d="M0,0 L9,3.5 L0,7 z" fill="#111"/>
+    </marker>
+  </defs>
+  <style>
+    .f1_109ses1_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f1_109ses1_bm{fill:none;stroke:#111;stroke-width:3}
+    .f1_109ses1_ar{fill:none;stroke:#111;stroke-width:1.8;marker-end:url(#f1_109ses1_ah)}
+    .f1_109ses1_hw{fill:#fff;stroke:#111;stroke-width:1.8}
+    .f1_109ses1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:21px}
+  </style>
+
+  <line class="f1_109ses1_bm" x1="225.2" y1="217.2" x2="807.3" y2="217.2"/>
+
+  <!-- 5 kN -->
+  <line class="f1_109ses1_ar" x1="228.4" y1="168" x2="228.4" y2="214"/>
+  <text class="f1_109ses1_lb" x="214" y="163">5kN</text>
+  <!-- 10 kN -->
+  <line class="f1_109ses1_ar" x1="801.5" y1="126" x2="801.5" y2="214"/>
+  <text class="f1_109ses1_lb" x="792" y="120">10kN</text>
+
+  <!-- UDL -->
+  <line class="f1_109ses1_ln" x1="342.6" y1="185.1" x2="689.1" y2="185.1"/>
+  <g class="f1_109ses1_ar">
+    <line x1="342.6" y1="185.1" x2="342.6" y2="213"/>
+    <line x1="385.9" y1="185.1" x2="385.9" y2="213"/>
+    <line x1="429.2" y1="185.1" x2="429.2" y2="213"/>
+    <line x1="472.5" y1="185.1" x2="472.5" y2="213"/>
+    <line x1="515.8" y1="185.1" x2="515.8" y2="213"/>
+    <line x1="559.1" y1="185.1" x2="559.1" y2="213"/>
+    <line x1="602.4" y1="185.1" x2="602.4" y2="213"/>
+    <line x1="645.8" y1="185.1" x2="645.8" y2="213"/>
+    <line x1="689.1" y1="185.1" x2="689.1" y2="213"/>
+  </g>
+  <text class="f1_109ses1_lb" x="516" y="176" text-anchor="middle">3kN/m</text>
+
+  <!-- supports -->
+  <path class="f1_109ses1_hw" d="M342.6,218 L334,233 L351,233 z"/>
+  <line class="f1_109ses1_ln" x1="329" y1="236" x2="358" y2="236"/>
+  <circle class="f1_109ses1_hw" cx="689.1" cy="225" r="8.5"/>
+  <line class="f1_109ses1_ln" x1="672" y1="235" x2="706" y2="235"/>
+
+  <!-- reactions -->
+  <line class="f1_109ses1_ar" x1="342.6" y1="292" x2="342.6" y2="238"/>
+  <line class="f1_109ses1_ar" x1="689.1" y1="292" x2="689.1" y2="240"/>
+  <text class="f1_109ses1_lb" x="350" y="290"><tspan font-style="italic">R</tspan><tspan dy="6" font-size="16">B</tspan></text>
+  <text class="f1_109ses1_lb" x="697" y="290"><tspan font-style="italic">R</tspan><tspan dy="6" font-size="16">C</tspan></text>
+
+  <g class="f1_109ses1_lb" font-size="23">
+    <text x="218" y="225" text-anchor="end">A</text>
+    <text x="333" y="230" text-anchor="end">B</text>
+    <text x="699" y="229">C</text>
+    <text x="812" y="224">D</text>
+  </g>
+
+  <!-- dimensions -->
+  <line class="f1_109ses1_ln" x1="225.2" y1="308.7" x2="807.3" y2="308.7"/>
+  <g class="f1_109ses1_ln">
+    <line x1="219.2" y1="315.7" x2="231.2" y2="301.7"/>
+    <line x1="336.6" y1="315.7" x2="348.6" y2="301.7"/>
+    <line x1="683.1" y1="315.7" x2="695.1" y2="301.7"/>
+    <line x1="801.3" y1="315.7" x2="813.3" y2="301.7"/>
+  </g>
+  <g class="f1_109ses1_lb">
+    <text x="284" y="303" text-anchor="middle">1m</text>
+    <text x="516" y="303" text-anchor="middle">3m</text>
+    <text x="754" y="303" text-anchor="middle">1m</text>
+  </g>
+</svg>
+
+
+<!-- ===== 剪力圖 ===== -->
+<svg x="0" y="256" width="1000" height="268" viewBox="0 628 1000 268" overflow="visible">
+  <style>
+    .f2_109ses1_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f2_109ses1_cv{fill:none;stroke:#111;stroke-width:2}
+    .f2_109ses1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:21px}
+  </style>
+
+  <line class="f2_109ses1_cv" x1="186.4" y1="750.6" x2="775.2" y2="750.6"/>
+  <path class="f2_109ses1_cv" d="M186.4,750.6 L186.4,807.3 L304.2,807.3 L304.2,719 L657.5,820.7 L657.5,641.4 L775.2,641.4 L775.2,750.6"/>
+
+  <!-- 0.943 / 2.057 dimension -->
+  <line class="f2_109ses1_ln" x1="304.2" y1="705.6" x2="657.5" y2="705.6"/>
+  <g class="f2_109ses1_ln">
+    <line x1="298.2" y1="712.6" x2="310.2" y2="698.6"/>
+    <line x1="409.3" y1="712.6" x2="421.3" y2="698.6"/>
+    <line x1="651.5" y1="712.6" x2="663.5" y2="698.6"/>
+  </g>
+  <g class="f2_109ses1_lb">
+    <text x="361" y="698" text-anchor="middle">0.943m</text>
+    <text x="537" y="698" text-anchor="middle">2.057m</text>
+  </g>
+
+  <g class="f2_109ses1_lb">
+    <text x="301" y="724" text-anchor="end">2.83</text>
+    <text x="653" y="648" text-anchor="end">10</text>
+    <text x="183" y="813" text-anchor="end">5</text>
+    <text x="662" y="818">6.17</text>
+    <text font-size="23" x="182" y="746" text-anchor="end">A</text>
+    <text font-size="23" x="300" y="746" text-anchor="end">B</text>
+    <text font-size="23" x="650" y="746" text-anchor="end">C</text>
+    <text font-size="23" x="780" y="746">D</text>
+    <text font-size="24" x="339" y="749" text-anchor="middle">+</text>
+    <text font-size="24" x="714" y="708" text-anchor="middle">+</text>
+    <text font-size="24" x="241" y="786" text-anchor="middle">−</text>
+    <text font-size="24" x="607" y="786" text-anchor="middle">−</text>
+  </g>
+
+  <!-- bottom dimension -->
+  <line class="f2_109ses1_ln" x1="186.4" y1="843" x2="775.2" y2="843"/>
+  <g class="f2_109ses1_ln">
+    <line x1="180.4" y1="850" x2="192.4" y2="836"/>
+    <line x1="298.2" y1="850" x2="310.2" y2="836"/>
+    <line x1="651.5" y1="850" x2="663.5" y2="836"/>
+    <line x1="769.2" y1="850" x2="781.2" y2="836"/>
+  </g>
+  <g class="f2_109ses1_lb">
+    <text x="250" y="838" text-anchor="middle">1m</text>
+    <text x="482" y="838" text-anchor="middle">3m</text>
+    <text x="714" y="838" text-anchor="middle">1m</text>
+  </g>
+
+  <text class="f2_109ses1_lb" font-size="24" x="464" y="884" text-anchor="middle">剪力圖（順時為正，單位 kN）</text>
+</svg>
+
+<!-- ===== 彎矩圖 ===== -->
+<svg x="0" y="550" width="1000" height="228" viewBox="0 916 1000 228" overflow="visible">
+  <style>
+    .f3_109ses1_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f3_109ses1_cv{fill:none;stroke:#111;stroke-width:2}
+    .f3_109ses1_lb{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;fill:#111;font-size:21px}
+  </style>
+
+  <line x1="185.1" y1="940.2" x2="767.1" y2="940.2" stroke="#111" stroke-width="3"/>
+  <path class="f3_109ses1_cv" d="M185.1,940.2 L301.5,996.7 Q476.4,948.7 650.7,1053.2 L767.1,940.2"/>
+
+  <!-- 0.943 / 2.057 dimension -->
+  <line class="f3_109ses1_ln" x1="301.5" y1="973.6" x2="650.7" y2="973.6"/>
+  <g class="f3_109ses1_ln">
+    <line x1="295.5" y1="980.6" x2="307.5" y2="966.6"/>
+    <line x1="403" y1="980.6" x2="415" y2="966.6"/>
+    <line x1="644.7" y1="980.6" x2="656.7" y2="966.6"/>
+  </g>
+  <g class="f3_109ses1_lb">
+    <text x="357" y="966" text-anchor="middle">0.943m</text>
+    <text x="530" y="966" text-anchor="middle">2.057m</text>
+  </g>
+
+  <g class="f3_109ses1_lb">
+    <text font-size="23" x="179" y="936" text-anchor="end">A</text>
+    <text font-size="23" x="296" y="936" text-anchor="end">B</text>
+    <text font-size="23" x="645" y="936" text-anchor="end">C</text>
+    <text font-size="23" x="772" y="936">D</text>
+    <text x="297" y="1018" text-anchor="middle">5</text>
+    <text x="409" y="1002" text-anchor="middle">3.666</text>
+    <text x="651" y="1073" text-anchor="middle">10</text>
+  </g>
+
+  <!-- bottom dimension -->
+  <line class="f3_109ses1_ln" x1="185.1" y1="1090.5" x2="767.1" y2="1090.5"/>
+  <g class="f3_109ses1_ln">
+    <line x1="179.1" y1="1097.5" x2="191.1" y2="1083.5"/>
+    <line x1="295.5" y1="1097.5" x2="307.5" y2="1083.5"/>
+    <line x1="644.7" y1="1097.5" x2="656.7" y2="1083.5"/>
+    <line x1="761.1" y1="1097.5" x2="773.1" y2="1083.5"/>
+  </g>
+  <g class="f3_109ses1_lb">
+    <text x="243" y="1085" text-anchor="middle">1m</text>
+    <text x="477" y="1085" text-anchor="middle">3m</text>
+    <text x="705" y="1085" text-anchor="middle">1m</text>
+  </g>
+
+  <text class="f3_109ses1_lb" font-size="24" x="469" y="1133" text-anchor="middle">彎矩圖（繪於壓力側，單位 kN-m）</text>
+</svg>
+</svg>
