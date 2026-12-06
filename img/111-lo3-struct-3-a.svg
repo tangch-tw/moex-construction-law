@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" role="img"
+     aria-label="參考題解：剪力牆平面配置示意六例與立面連續性四例">
+<defs>
+<pattern id="brk" width="26" height="16" patternUnits="userSpaceOnUse">
+  <rect width="26" height="16" fill="#fff"/>
+  <path d="M0,0 H26 M0,8 H26 M0,16 H26 M13,0 V8 M0,8 V16 M26,8 V16" stroke="#555" stroke-width="1" fill="none"/>
+</pattern>
+</defs>
+<style>
+ .t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:19px;fill:#111}
+ .c{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111;text-anchor:middle}
+ .ln{fill:none;stroke:#111;stroke-width:1.6}
+ .w{fill:none;stroke:#111;stroke-width:7;stroke-linecap:square}
+ .g{fill:none;stroke:#111;stroke-width:1.2}
+ .gnd{fill:#c9c9c9;stroke:#111;stroke-width:1}
+ .ar{fill:none;stroke:#111;stroke-width:2.4}
+</style>
+<rect width="1000" height="900" fill="#fff"/>
+
+<!-- 上段：平面配置六例 -->
+<g transform="translate(0,20)">
+  <!-- 1 交於一點（十字） -->
+  <g transform="translate(90,0)">
+    <rect class="ln" x="0" y="0" width="190" height="105"/>
+    <line class="w" x1="30" y1="52" x2="160" y2="52"/>
+    <line class="w" x1="95" y1="22" x2="95" y2="82"/>
+    <text class="c" x="95" y="140">抗扭性不佳（交於一點）</text>
+  </g>
+  <!-- 2 不對稱 C 形 -->
+  <g transform="translate(400,0)">
+    <rect class="ln" x="0" y="0" width="190" height="105"/>
+    <path class="w" d="M60,6 H8 V99 H60"/>
+    <text class="c" x="95" y="140">不對稱-不佳</text>
+  </g>
+  <!-- 3 剪力核 -->
+  <g transform="translate(710,0)">
+    <rect class="ln" x="0" y="0" width="190" height="105"/>
+    <rect class="w" x="72" y="32" width="48" height="44"/>
+    <text class="c" x="95" y="140">良好配置（剪力核）</text>
+  </g>
+  <!-- 4 交於一點（X） -->
+  <g transform="translate(90,185)">
+    <rect class="ln" x="0" y="0" width="190" height="105"/>
+    <line class="w" x1="52" y1="22" x2="138" y2="83"/>
+    <line class="w" x1="138" y1="22" x2="52" y2="83"/>
+    <text class="c" x="95" y="140">抗扭性不佳（交於一點）</text>
+  </g>
+  <!-- 5 不對稱：兩側邊牆 -->
+  <g transform="translate(400,185)">
+    <rect class="ln" x="0" y="0" width="190" height="105"/>
+    <line class="w" x1="6" y1="8" x2="6" y2="97"/>
+    <line class="w" x1="184" y1="8" x2="184" y2="97"/>
+    <line class="w" x1="6" y1="6" x2="184" y2="6"/>
+    <text class="c" x="95" y="140">不對稱-不佳</text>
+  </g>
+  <!-- 6 四角 L 形 -->
+  <g transform="translate(710,185)">
+    <rect class="ln" x="0" y="0" width="190" height="105"/>
+    <path class="w" d="M6,34 V6 H52 M138,6 H184 V34 M184,71 V99 H138 M52,99 H6 V71"/>
+    <text class="c" x="95" y="140">良好配置</text>
+  </g>
+  <text class="c" x="500" y="360">剪力牆（粗線）的平面配置示意</text>
+</g>
+
+<!-- 下段標題 -->
+<text class="t" x="110" y="440">2. 立面上：盡量連續配置，避免中途中斷或由一處跳至另一處。</text>
+
+<!-- 下段：四格表 -->
+<g transform="translate(14,462)">
+  <rect class="ln" x="0" y="0" width="972" height="400"/>
+  <line class="ln" x1="243" y1="0" x2="243" y2="400"/>
+  <line class="ln" x1="486" y1="0" x2="486" y2="400"/>
+  <line class="ln" x1="729" y1="0" x2="729" y2="400"/>
+  <line class="ln" x1="0" y1="290" x2="972" y2="290"/>
+
+  <!-- 1 面內不連續 -->
+  <g transform="translate(62,24)">
+    <rect x="0" y="0" width="40" height="150" fill="url(#brk)" stroke="#111" stroke-width="1.2"/>
+    <rect x="80" y="100" width="40" height="150" fill="url(#brk)" stroke="#111" stroke-width="1.2"/>
+    <g class="g">
+      <rect x="0" y="0" width="120" height="250"/>
+      <line x1="40" y1="0" x2="40" y2="250"/><line x1="80" y1="0" x2="80" y2="250"/>
+      <line x1="0" y1="50" x2="120" y2="50"/><line x1="0" y1="100" x2="120" y2="100"/>
+      <line x1="0" y1="150" x2="120" y2="150"/><line x1="0" y1="200" x2="120" y2="200"/>
+    </g>
+    <rect class="gnd" x="-16" y="250" width="152" height="9"/>
+    <text class="c" x="60" y="300" font-size="17">剪力牆不連續</text>
+    <text class="c" x="60" y="322" font-size="17">（面內不連續）-不佳</text>
+  </g>
+
+  <!-- 2 面外不連續（立體） -->
+  <g transform="translate(270,70)">
+    <path class="g" d="M20,120 L120,60 L216,96 L116,160 Z"/>
+    <path class="g" d="M20,120 L20,150 L116,190 L116,160"/>
+    <path class="g" d="M116,160 L216,96 L216,126 L116,190"/>
+    <rect x="44" y="104" width="78" height="20" fill="url(#brk)" stroke="#111" stroke-width="1" transform="skewY(-12)"/>
+    <rect x="112" y="150" width="78" height="20" fill="url(#brk)" stroke="#111" stroke-width="1" transform="skewY(-12)"/>
+    <path class="ar" d="M96,118 L104,134"/><path class="ar" d="M150,146 L158,162"/>
+    <text class="c" x="118" y="252" font-size="17">剪力牆不連續</text>
+    <text class="c" x="118" y="274" font-size="17">之力量傳遞</text>
+    <text class="c" x="118" y="296" font-size="17">（面外不連續）-不佳</text>
+  </g>
+
+  <!-- 3 中斷不連續 -->
+  <g transform="translate(548,24)">
+    <rect x="40" y="0" width="40" height="150" fill="url(#brk)" stroke="#111" stroke-width="1.2"/>
+    <g class="g">
+      <rect x="0" y="0" width="120" height="250"/>
+      <line x1="40" y1="0" x2="40" y2="250"/><line x1="80" y1="0" x2="80" y2="250"/>
+      <line x1="0" y1="50" x2="120" y2="50"/><line x1="0" y1="100" x2="120" y2="100"/>
+      <line x1="0" y1="150" x2="120" y2="150"/><line x1="0" y1="200" x2="120" y2="200"/>
+    </g>
+    <rect class="gnd" x="-16" y="250" width="152" height="9"/>
+    <text class="c" x="60" y="300" font-size="17">剪力牆中斷不連續-</text>
+    <text class="c" x="60" y="322" font-size="17">不佳</text>
+  </g>
+
+  <!-- 4 連續配置 -->
+  <g transform="translate(790,24)">
+    <rect x="0" y="0" width="40" height="250" fill="url(#brk)" stroke="#111" stroke-width="1.2"/>
+    <rect x="80" y="0" width="40" height="250" fill="url(#brk)" stroke="#111" stroke-width="1.2"/>
+    <g class="g">
+      <rect x="0" y="0" width="120" height="250"/>
+      <line x1="40" y1="0" x2="40" y2="250"/><line x1="80" y1="0" x2="80" y2="250"/>
+      <line x1="40" y1="50" x2="80" y2="50"/><line x1="40" y1="100" x2="80" y2="100"/>
+      <line x1="40" y1="150" x2="80" y2="150"/><line x1="40" y1="200" x2="80" y2="200"/>
+    </g>
+    <path class="ar" d="M20,40 V196 M11,186 L20,206 L29,186"/>
+    <path class="ar" d="M100,40 V196 M91,186 L100,206 L109,186"/>
+    <rect class="gnd" x="-16" y="250" width="152" height="9"/>
+    <text class="c" x="60" y="310" font-size="17">剪力牆連續配置-佳</text>
+  </g>
+</g>
+</svg>
