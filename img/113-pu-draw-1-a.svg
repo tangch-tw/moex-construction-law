@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="340" viewBox="0 0 1040 340" role="img"
+     aria-label="參考題解：基礎墩平面圖與剖面圖，剖面標示尺寸 50、30、10、150 與 5 號鋼筋間距 15 公分之配筋">
+<defs><marker id="t4" viewBox="0 0 12 12" refX="6" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+<path d="M2,10 L10,2" stroke="#111" stroke-width="1.5"/></marker></defs>
+<style>
+ .t{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:20px;fill:#111;text-anchor:middle}
+ .n{font-family:"Times New Roman",serif;font-size:14px;fill:#111;text-anchor:middle}
+ .s{font-family:"Times New Roman",serif;font-size:13px;fill:#111}
+ .ln{fill:none;stroke:#111;stroke-width:1.4}
+ .th{fill:none;stroke:#111;stroke-width:1}
+</style>
+<rect width="1040" height="340" fill="#fff"/>
+
+<!-- 平面圖 -->
+<g transform="translate(140,20)">
+  <rect class="ln" x="0" y="0" width="246" height="236"/>
+  <rect class="ln" x="26" y="26" width="52" height="46"/>
+  <rect class="ln" x="168" y="26" width="52" height="46"/>
+  <rect class="ln" x="26" y="166" width="52" height="46"/>
+  <rect class="ln" x="168" y="166" width="52" height="46"/>
+  <text class="t" x="123" y="296">基礎墩平面圖</text>
+</g>
+
+<!-- 剖面圖 -->
+<g transform="translate(560,20)">
+  <!-- GL 線 -->
+  <line class="th" x1="-60" y1="150" x2="400" y2="150"/>
+  <text class="s" x="366" y="144">GL</text>
+  <!-- 墩身 -->
+  <rect class="ln" x="40" y="108" width="250" height="78"/>
+  <rect class="ln" x="66" y="88" width="52" height="20"/>
+  <rect class="ln" x="212" y="88" width="52" height="20"/>
+  <!-- 基腳 -->
+  <rect class="ln" x="18" y="186" width="294" height="22"/>
+  <!-- 配筋 -->
+  <g class="th">
+    <line x1="52" y1="122" x2="278" y2="122"/>
+    <line x1="52" y1="174" x2="278" y2="174"/>
+    <g stroke="#111" stroke-width="1">
+      <line x1="66" y1="118" x2="66" y2="126"/><line x1="92" y1="118" x2="92" y2="126"/>
+      <line x1="118" y1="118" x2="118" y2="126"/><line x1="144" y1="118" x2="144" y2="126"/>
+      <line x1="170" y1="118" x2="170" y2="126"/><line x1="196" y1="118" x2="196" y2="126"/>
+      <line x1="222" y1="118" x2="222" y2="126"/><line x1="248" y1="118" x2="248" y2="126"/>
+      <line x1="66" y1="170" x2="66" y2="178"/><line x1="92" y1="170" x2="92" y2="178"/>
+      <line x1="118" y1="170" x2="118" y2="178"/><line x1="144" y1="170" x2="144" y2="178"/>
+      <line x1="170" y1="170" x2="170" y2="178"/><line x1="196" y1="170" x2="196" y2="178"/>
+      <line x1="222" y1="170" x2="222" y2="178"/><line x1="248" y1="170" x2="248" y2="178"/>
+    </g>
+  </g>
+  <!-- 鋼筋引線 -->
+  <g class="th">
+    <line x1="222" y1="174" x2="222" y2="206"/>
+    <line x1="222" y1="206" x2="316" y2="216"/>
+  </g>
+  <text class="s" x="320" y="222">#5@15 雙向</text>
+  <!-- 尺寸標註 -->
+  <g class="th">
+    <line x1="-14" y1="108" x2="46" y2="108"/>
+    <line x1="-14" y1="186" x2="46" y2="186"/>
+    <line x1="-14" y1="208" x2="24" y2="208"/>
+    <line x1="4" y1="108" x2="4" y2="186" marker-start="url(#t4)" marker-end="url(#t4)"/>
+    <line x1="4" y1="186" x2="4" y2="208" marker-start="url(#t4)" marker-end="url(#t4)"/>
+    <line x1="36" y1="108" x2="36" y2="186" marker-start="url(#t4)" marker-end="url(#t4)"/>
+  </g>
+  <text class="n" x="-6" y="150" transform="rotate(-90,-6,150)">50</text>
+  <text class="n" x="26" y="150" transform="rotate(-90,26,150)">30</text>
+  <text class="n" x="-6" y="200" transform="rotate(-90,-6,200)">10</text>
+  <g class="th">
+    <line x1="18" y1="214" x2="18" y2="250"/>
+    <line x1="312" y1="214" x2="312" y2="250"/>
+    <line x1="18" y1="240" x2="312" y2="240" marker-start="url(#t4)" marker-end="url(#t4)"/>
+  </g>
+  <text class="n" x="165" y="234">150</text>
+  <text class="t" x="165" y="296">基礎墩剖面圖</text>
+</g>
+</svg>
