@@ -440,13 +440,51 @@
    ],
    "answer_status": "drafted",
    "graded": true,
-   "answer_image": "img/109-se-env-2-fig.png",
    "hint": "最後一小題務必寫出「熱傳透率」與「遮陽係數」兩個關鍵詞。",
    "year_roc": 109,
    "exam": "公務人員高等考試三級考試",
    "category": "建築工程",
    "subject": "建築環境控制",
-   "unit": "u1"
+   "unit": "u1",
+   "answer_tables": [
+    {
+     "caption": "PMV 指標值與舒適度感受對照",
+     "head": [
+      "PMV 指標值",
+      "舒適度感受"
+     ],
+     "rows": [
+      [
+       "+3",
+       "炎熱 Hot"
+      ],
+      [
+       "+2",
+       "溫暖 Warm"
+      ],
+      [
+       "+1",
+       "微溫 Slightly warm"
+      ],
+      [
+       "0",
+       "適中 Neutral"
+      ],
+      [
+       "-1",
+       "微冷 Slightly cold"
+      ],
+      [
+       "-2",
+       "涼爽 Cool"
+      ],
+      [
+       "-3",
+       "寒冷 Cold"
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "109-se-env-3",
