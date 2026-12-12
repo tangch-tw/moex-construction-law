@@ -1,0 +1,62 @@
+<svg width="880" height="676" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 676" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+  <style>
+    .j0_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .j0_th{fill:none;stroke:#111;stroke-width:1}
+    .j0_hv{fill:none;stroke:#111;stroke-width:3.2}
+    .j0_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:6 4}
+    .j0_wh{fill:#fff;stroke:#111;stroke-width:1.6}
+    .j0_sd{fill:#111}
+    .j0_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+    .j0_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111}
+  </style>
+  <defs><marker id="j0_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
+  <text class="j0_tx" x="560" y="40">①雜質、落葉分離設備。</text>
+  <text class="j0_tx" x="560" y="66">②溢流排放設備。</text>
+  <text class="j0_tx" x="560" y="92">③沉澱池，回收水平緩流入。</text>
+  <text class="j0_tx" x="560" y="118">④浮式取水。</text>
+  <text class="j0_tx" x="560" y="144">⑤過濾、除泥設備。(MF)</text>
+  <text class="j0_tx" x="560" y="170">⑥消毒設備。</text>
+  <text class="j0_tx" x="560" y="196">⑦貯留槽。</text>
+  <text class="j0_tx" x="560" y="222">⑧浮式取水。</text>
+  <rect class="j0_ds" x="40" y="80" width="330" height="62"/>
+  <text class="j0_tx" x="56" y="106" font-weight="bold">雨水回收：</text>
+  <text class="j0_tx" x="56" y="132">來源可自屋頂、綠地、停車場等。</text>
+  <path class="j0_ln" d="M205 142 L205 236" marker-end="url(#j0_ar)"/>
+  <rect class="j0_ln" x="177" y="238" width="56" height="56"/>
+  <text class="j0_tx" x="205" y="274" text-anchor="middle">①</text>
+  <rect class="j0_ds" x="30" y="312" width="130" height="130"/>
+  <path class="j0_ln" d="M177 266 L120 266 L120 356 L96 356" marker-end="url(#j0_ar)"/>
+  <rect class="j0_ds" x="168" y="312" width="200" height="130"/>
+  <rect class="j0_ln" x="196" y="352" width="150" height="76"/>
+  <text class="j0_tx" x="268" y="412" text-anchor="middle">③</text>
+  <rect class="j0_ln" x="182" y="368" width="32" height="26"/>
+  <rect class="j0_sd" x="190" y="376" width="12" height="10"/>
+  <text class="j0_tx" x="166" y="388" text-anchor="end">②</text>
+  <path class="j0_ln" d="M182 394 L160 394 L160 420 L132 420" marker-end="url(#j0_ar)"/>
+  <path class="j0_ln" d="M214 420 L252 420" marker-end="url(#j0_ar)"/>
+  <path class="j0_sd" d="M300 388 L316 388 L308 402 z"/>
+  <path class="j0_ln" d="M308 388 L308 330 L390 330"/>
+  <text class="j0_tx" x="292" y="348" text-anchor="end">④</text>
+  <circle class="j0_wh" cx="404" cy="330" r="15"/>
+  <text class="j0_sm" x="404" y="336" text-anchor="middle">P</text>
+  <path class="j0_ln" d="M419 330 L440 330 L440 404" marker-end="url(#j0_ar)"/>
+  <rect class="j0_ln" x="412" y="406" width="56" height="48"/>
+  <text class="j0_tx" x="440" y="438" text-anchor="middle">⑤</text>
+  <path class="j0_ln" d="M468 430 L508 430" marker-end="url(#j0_ar)"/>
+  <rect class="j0_ln" x="510" y="406" width="56" height="48"/>
+  <text class="j0_tx" x="538" y="438" text-anchor="middle">⑥</text>
+  <path class="j0_ln" d="M566 430 L606 430" marker-end="url(#j0_ar)"/>
+  <rect class="j0_ds" x="604" y="312" width="226" height="130"/>
+  <rect class="j0_ln" x="636" y="352" width="160" height="76"/>
+  <text class="j0_tx" x="716" y="412" text-anchor="middle">⑦</text>
+  <path class="j0_sd" d="M708 364 L724 364 L716 378 z"/>
+  <path class="j0_ln" d="M716 364 L716 330 L762 330"/>
+  <text class="j0_tx" x="700" y="342" text-anchor="end">⑧</text>
+  <circle class="j0_wh" cx="776" cy="330" r="15"/>
+  <text class="j0_sm" x="776" y="336" text-anchor="middle">P</text>
+  <path class="j0_ln" d="M791 330 L840 330" marker-end="url(#j0_ar)"/>
+  <text class="j0_tx" x="70" y="500" text-anchor="start"><tspan x="70" dy="0">排放：</tspan><tspan x="70" dy="26">溢流水、</tspan><tspan x="70" dy="26">雜質。</tspan></text>
+  <text class="j0_tx" x="210" y="500" text-anchor="start"><tspan x="210" dy="0">水質品質：依照用途別處理回收水。</tspan><tspan x="210" dy="26">依中水水質基準規範，用途為綠地澆</tspan><tspan x="210" dy="26">灌者，可以 ClassB 處理要求，使用 MF</tspan><tspan x="210" dy="26">（微過濾）＋消毒設備。</tspan></text>
+  <text class="j0_tx" x="640" y="500" text-anchor="start"><tspan x="640" dy="0">儲存：容量依照自來</tspan><tspan x="640" dy="26">水替代水量計算。配</tspan><tspan x="640" dy="26">置管線、逆止閥、設</tspan><tspan x="640" dy="26">置自動澆灌系統，併</tspan><tspan x="640" dy="26">聯自來水管線，儲量</tspan><tspan x="640" dy="26">不足以自來水供水。</tspan></text>
+</svg>

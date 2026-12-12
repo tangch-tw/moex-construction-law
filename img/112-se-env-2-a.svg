@@ -1,0 +1,58 @@
+<svg width="700" height="306" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 306" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+  <style>
+    .f0_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .f0_th{fill:none;stroke:#111;stroke-width:1}
+    .f0_hv{fill:none;stroke:#111;stroke-width:3.2}
+    .f0_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:6 4}
+    .f0_wh{fill:#fff;stroke:#111;stroke-width:1.6}
+    .f0_sd{fill:#111}
+    .f0_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+    .f0_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111}
+  </style>
+  <defs><marker id="f0_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
+  <path class="f0_hv" d="M10 20 L200 20"/>
+  <path class="f0_hv" d="M10 20 L10 70"/>
+  <path class="f0_hv" d="M10 96 L10 160"/>
+  <path class="f0_hv" d="M10 160 L160 160"/>
+  <path class="f0_hv" d="M186 160 L200 160"/>
+  <path class="f0_hv" d="M200 20 L200 160"/>
+  <path class="f0_hv" d="M100 20 L100 80"/>
+  <path class="f0_ln" d="M14 82 L176 150"/>
+  <path class="f0_th" d="M150 150 A 30 30 0 0 1 159 139"/>
+  <rect class="f0_sd" x="11" y="79" width="7" height="7"/>
+  <rect class="f0_sd" x="170" y="147" width="7" height="7"/>
+  <text class="f0_tx" x="112" y="146">&lt; 90°</text>
+  <path class="f0_ln" d="M86 192 L104 220 L132 178" stroke-width="3"/>
+  <path class="f0_hv" d="M250 20 L440 20"/>
+  <path class="f0_hv" d="M250 20 L250 70"/>
+  <path class="f0_hv" d="M250 96 L250 160"/>
+  <path class="f0_hv" d="M250 160 L400 160"/>
+  <path class="f0_hv" d="M426 160 L440 160"/>
+  <path class="f0_hv" d="M440 20 L440 160"/>
+  <path class="f0_hv" d="M340 20 L340 80"/>
+  <path class="f0_ln" d="M254 82 L416 150"/>
+  <path class="f0_ln" d="M416 150 L372 24"/>
+  <path class="f0_th" d="M388 150 A 26 26 0 0 1 404 126"/>
+  <rect class="f0_sd" x="251" y="79" width="7" height="7"/>
+  <text class="f0_tx" x="326" y="140">&gt; 90°</text>
+  <path class="f0_ln" d="M326 178 L362 220 M362 178 L326 220" stroke-width="3"/>
+  <path class="f0_hv" d="M490 20 L680 20"/>
+  <path class="f0_hv" d="M490 20 L490 70"/>
+  <path class="f0_hv" d="M490 96 L490 160"/>
+  <path class="f0_hv" d="M490 160 L640 160"/>
+  <path class="f0_hv" d="M666 160 L680 160"/>
+  <path class="f0_hv" d="M680 20 L680 160"/>
+  <path class="f0_hv" d="M580 20 L580 72"/>
+  <path class="f0_hv" d="M580 72 L622 72"/>
+  <path class="f0_ln" d="M494 82 L648 150"/>
+  <path class="f0_ln" d="M648 150 L636 24"/>
+  <path class="f0_th" d="M622 150 A 26 26 0 0 1 636 128"/>
+  <path class="f0_th" d="M632 52 A 20 20 0 0 1 643 70"/>
+  <rect class="f0_sd" x="491" y="79" width="7" height="7"/>
+  <text class="f0_sm" x="596" y="140">θ₁</text>
+  <text class="f0_sm" x="652" y="58">θ₂</text>
+  <text class="f0_tx" x="596" y="182" text-anchor="middle">θ₁ + θ₂ &gt; 90°</text>
+  <path class="f0_ln" d="M566 196 L602 238 M602 196 L566 238" stroke-width="3"/>
+  <text class="f0_tx" x="350" y="286" text-anchor="middle" font-size="21">對流通風路徑轉角角度之和須小於 90°</text>
+</svg>

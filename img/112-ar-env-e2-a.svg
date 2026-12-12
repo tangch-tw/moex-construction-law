@@ -1,0 +1,60 @@
+<svg width="800" height="436" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 436" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+  <style>
+    .h0_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .h0_th{fill:none;stroke:#111;stroke-width:1}
+    .h0_hv{fill:none;stroke:#111;stroke-width:3.2}
+    .h0_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:6 4}
+    .h0_wh{fill:#fff;stroke:#111;stroke-width:1.6}
+    .h0_sd{fill:#111}
+    .h0_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+    .h0_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111}
+  </style>
+  <defs><marker id="h0_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
+  <rect class="h0_ln" x="300" y="14" width="200" height="40"/>
+  <text class="h0_tx" x="400" y="40" text-anchor="middle" font-size="20">安全防災指標</text>
+  <rect class="h0_ds" x="24" y="76" width="752" height="154"/>
+  <rect class="h0_ln" x="36" y="86" width="76" height="134"/>
+  <text class="h0_tx" x="74" y="108" text-anchor="middle"><tspan x="74" dy="0">防</tspan><tspan x="74" dy="21">火</tspan><tspan x="74" dy="21">系</tspan><tspan x="74" dy="21">統</tspan></text>
+  <rect class="h0_ln" x="130" y="86" width="76" height="134"/>
+  <text class="h0_tx" x="168" y="108" text-anchor="middle"><tspan x="168" dy="0">防</tspan><tspan x="168" dy="21">水</tspan><tspan x="168" dy="21">系</tspan><tspan x="168" dy="21">統</tspan></text>
+  <rect class="h0_ln" x="224" y="86" width="76" height="134"/>
+  <text class="h0_tx" x="262" y="108" text-anchor="middle"><tspan x="262" dy="0">防</tspan><tspan x="262" dy="21">盜</tspan><tspan x="262" dy="21">系</tspan><tspan x="262" dy="21">統</tspan></text>
+  <rect class="h0_ln" x="318" y="86" width="76" height="134"/>
+  <text class="h0_tx" x="356" y="108" text-anchor="middle"><tspan x="356" dy="0">監</tspan><tspan x="356" dy="21">視</tspan><tspan x="356" dy="21">系</tspan><tspan x="356" dy="21">統</tspan></text>
+  <rect class="h0_ln" x="412" y="86" width="76" height="134"/>
+  <text class="h0_tx" x="450" y="108" text-anchor="middle"><tspan x="450" dy="0">停</tspan><tspan x="450" dy="21">車</tspan><tspan x="450" dy="21">管</tspan><tspan x="450" dy="21">理</tspan></text>
+  <rect class="h0_ln" x="506" y="86" width="76" height="134"/>
+  <text class="h0_tx" x="544" y="108" text-anchor="middle"><tspan x="544" dy="0">門</tspan><tspan x="544" dy="21">禁</tspan><tspan x="544" dy="21">系</tspan><tspan x="544" dy="21">統</tspan></text>
+  <rect class="h0_ln" x="600" y="86" width="76" height="134"/>
+  <text class="h0_tx" x="638" y="108" text-anchor="middle"><tspan x="638" dy="0">有</tspan><tspan x="638" dy="21">害</tspan><tspan x="638" dy="21">氣</tspan><tspan x="638" dy="21">體</tspan><tspan x="638" dy="21">防</tspan><tspan x="638" dy="21">制</tspan></text>
+  <rect class="h0_ln" x="694" y="86" width="76" height="134"/>
+  <text class="h0_tx" x="732" y="108" text-anchor="middle"><tspan x="732" dy="0">緊</tspan><tspan x="732" dy="21">急</tspan><tspan x="732" dy="21">求</tspan><tspan x="732" dy="21">救</tspan><tspan x="732" dy="21">系</tspan><tspan x="732" dy="21">統</tspan></text>
+  <path class="h0_th" d="M74 66 L732 66"/>
+  <path class="h0_th" d="M400 54 L400 66"/>
+  <path class="h0_th" d="M74 66 L74 86"/>
+  <path class="h0_th" d="M168 66 L168 86"/>
+  <path class="h0_th" d="M262 66 L262 86"/>
+  <path class="h0_th" d="M356 66 L356 86"/>
+  <path class="h0_th" d="M450 66 L450 86"/>
+  <path class="h0_th" d="M544 66 L544 86"/>
+  <path class="h0_th" d="M638 66 L638 86"/>
+  <path class="h0_th" d="M732 66 L732 86"/>
+  <rect class="h0_ds" x="24" y="246" width="752" height="144"/>
+  <rect class="h0_ln" x="36" y="256" width="76" height="124"/>
+  <text class="h0_tx" x="74" y="278" text-anchor="middle"><tspan x="74" dy="0">防</tspan><tspan x="74" dy="21">火</tspan><tspan x="74" dy="21">系</tspan><tspan x="74" dy="21">統</tspan></text>
+  <path class="h0_th" d="M74 220 L74 256"/>
+  <rect class="h0_ln" x="130" y="256" width="76" height="124"/>
+  <text class="h0_tx" x="168" y="278" text-anchor="middle"><tspan x="168" dy="0">防</tspan><tspan x="168" dy="21">水</tspan><tspan x="168" dy="21">系</tspan><tspan x="168" dy="21">統</tspan></text>
+  <path class="h0_th" d="M168 220 L168 256"/>
+  <rect class="h0_ln" x="412" y="256" width="76" height="124"/>
+  <text class="h0_tx" x="450" y="278" text-anchor="middle"><tspan x="450" dy="0">停</tspan><tspan x="450" dy="21">車</tspan><tspan x="450" dy="21">管</tspan><tspan x="450" dy="21">理</tspan></text>
+  <path class="h0_th" d="M450 220 L450 256"/>
+  <rect class="h0_ln" x="506" y="256" width="76" height="124"/>
+  <text class="h0_tx" x="544" y="278" text-anchor="middle"><tspan x="544" dy="0">門</tspan><tspan x="544" dy="21">禁</tspan><tspan x="544" dy="21">系</tspan><tspan x="544" dy="21">統</tspan></text>
+  <path class="h0_th" d="M544 220 L544 256"/>
+  <rect class="h0_ln" x="694" y="256" width="76" height="124"/>
+  <text class="h0_tx" x="732" y="278" text-anchor="middle"><tspan x="732" dy="0">緊</tspan><tspan x="732" dy="21">急</tspan><tspan x="732" dy="21">求</tspan><tspan x="732" dy="21">救</tspan><tspan x="732" dy="21">系</tspan><tspan x="732" dy="21">統</tspan></text>
+  <path class="h0_th" d="M732 220 L732 256"/>
+  <text class="h0_tx" x="24" y="420">資料來源：內政部</text>
+</svg>

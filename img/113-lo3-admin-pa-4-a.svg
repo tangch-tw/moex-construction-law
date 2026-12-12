@@ -1,0 +1,92 @@
+<svg width="1010" height="1240" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 1240" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+  <style>
+    .k0_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .k0_th{fill:none;stroke:#111;stroke-width:1}
+    .k0_hv{fill:none;stroke:#111;stroke-width:3.2}
+    .k0_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:6 4}
+    .k0_wh{fill:#fff;stroke:#111;stroke-width:1.6}
+    .k0_sd{fill:#111}
+    .k0_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+    .k0_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111}
+  </style>
+  <defs><marker id="k0_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
+  <rect class="k0_ln" x="300" y="58" width="340" height="54"/>
+  <text class="k0_tx" font-size="18" x="470" y="92.0" text-anchor="middle"><tspan x="470" dy="0">申請建造執照</tspan></text>
+  <path class="k0_ln" d="M470 112 L470 146" marker-end="url(#k0_ar)"/>
+  <path class="k0_ln" d="M470 148 L620 190 L470 232 L320 190 z"/>
+  <text class="k0_tx" x="470" y="184" text-anchor="middle"><tspan x="470" dy="0">掛號收件</tspan><tspan x="470" dy="26">（0.5 日）</tspan></text>
+  <path class="k0_ln" d="M470 232 L470 264" marker-end="url(#k0_ar)"/>
+  <rect class="k0_ln" x="300" y="266" width="340" height="60"/>
+  <text class="k0_tx" font-size="18" x="470" y="290.0" text-anchor="middle"><tspan x="470" dy="0">發照中心受理審查</tspan><tspan x="470" dy="26">（10 日）</tspan></text>
+  <path class="k0_ln" d="M470 326 L470 352" marker-end="url(#k0_ar)"/>
+  <rect class="k0_ln" x="300" y="354" width="340" height="60"/>
+  <text class="k0_tx" font-size="18" x="470" y="378.0" text-anchor="middle"><tspan x="470" dy="0">核准建造執照</tspan><tspan x="470" dy="26">（1 日）</tspan></text>
+  <path class="k0_ln" d="M470 414 L470 440" marker-end="url(#k0_ar)"/>
+  <rect class="k0_ln" x="300" y="442" width="340" height="60"/>
+  <text class="k0_tx" font-size="18" x="470" y="466.0" text-anchor="middle"><tspan x="470" dy="0">製作副本／規費繳驗／領照</tspan><tspan x="470" dy="26">（2.5 日）</tspan></text>
+  <path class="k0_ln" d="M470 502 L470 528" marker-end="url(#k0_ar)"/>
+  <rect class="k0_ln" x="300" y="530" width="340" height="60"/>
+  <text class="k0_tx" font-size="18" x="470" y="554.0" text-anchor="middle"><tspan x="470" dy="0">開工</tspan><tspan x="470" dy="26">（1 日）</tspan></text>
+  <path class="k0_ds" d="M470 590 L470 672"/>
+  <path class="k0_ln" d="M470 672 L470 676" marker-end="url(#k0_ar)"/>
+  <rect class="k0_ln" x="300" y="678" width="340" height="54"/>
+  <text class="k0_tx" font-size="18" x="470" y="712.0" text-anchor="middle"><tspan x="470" dy="0">申請使用執照</tspan></text>
+  <path class="k0_ln" d="M470 732 L470 766" marker-end="url(#k0_ar)"/>
+  <path class="k0_ln" d="M470 768 L620 810 L470 852 L320 810 z"/>
+  <text class="k0_tx" x="470" y="804" text-anchor="middle"><tspan x="470" dy="0">掛號收件</tspan><tspan x="470" dy="26">（0.5 日）</tspan></text>
+  <path class="k0_ln" d="M470 852 L470 884" marker-end="url(#k0_ar)"/>
+  <rect class="k0_ln" x="300" y="886" width="340" height="60"/>
+  <text class="k0_tx" font-size="18" x="470" y="910.0" text-anchor="middle"><tspan x="470" dy="0">發照中心受理審查</tspan><tspan x="470" dy="26">（10 日）</tspan></text>
+  <path class="k0_ln" d="M470 946 L470 972" marker-end="url(#k0_ar)"/>
+  <rect class="k0_ln" x="300" y="974" width="340" height="78"/>
+  <text class="k0_tx" font-size="18" x="470" y="994.0" text-anchor="middle"><tspan x="470" dy="0">核准使用執照</tspan><tspan x="470" dy="26">／製作副本／開規費單</tspan><tspan x="470" dy="26">（2.5 日）</tspan></text>
+  <path class="k0_ln" d="M470 1052 L470 1086" marker-end="url(#k0_ar)"/>
+  <rect class="k0_ln" x="300" y="1088" width="340" height="70"/>
+  <text class="k0_tx" font-size="18" x="470" y="1117.0" text-anchor="middle"><tspan x="470" dy="0">※後續自行辦理事項：</tspan><tspan x="470" dy="26">接水接電與產權登記</tspan></text>
+  <path class="k0_ln" d="M34 58 L130 58 L130 438 L82 478 L34 438 z"/>
+  <text class="k0_tx" x="82" y="199.0" text-anchor="middle"><tspan x="82" dy="0">申</tspan><tspan x="82" dy="28">請</tspan><tspan x="82" dy="28">建</tspan><tspan x="82" dy="28">照</tspan><tspan x="82" dy="28">（14 日）</tspan></text>
+  <path class="k0_ln" d="M52 530 L112 530 L112 596 L82 636 L52 596 z"/>
+  <text class="k0_tx" x="82" y="542.0" text-anchor="middle"><tspan x="82" dy="0">開</tspan><tspan x="82" dy="28">工</tspan><tspan x="82" dy="28">（1 日）</tspan></text>
+  <path class="k0_ln" d="M34 678 L130 678 L130 1020 L82 1060 L34 1020 z"/>
+  <text class="k0_tx" x="82" y="800.0" text-anchor="middle"><tspan x="82" dy="0">申</tspan><tspan x="82" dy="28">請</tspan><tspan x="82" dy="28">使</tspan><tspan x="82" dy="28">照</tspan><tspan x="82" dy="28">（13 日）</tspan></text>
+  <text class="k0_tx" x="82" y="1092" text-anchor="middle">（共 28 日）</text>
+  <text class="k0_tx" x="182" y="80">補正或退件</text>
+  <path class="k0_ln" d="M292 86 L298 86" marker-end="url(#k0_ar)"/>
+  <path class="k0_ln" d="M182 148 L182 86 L292 86"/>
+  <rect class="k0_ln" x="160" y="130" width="120" height="50"/>
+  <text class="k0_tx" font-size="18" x="220" y="158" text-anchor="middle"><tspan x="220" dy="0">資格文件</tspan></text>
+  <path class="k0_ln" d="M320 190 L300 190"/>
+  <path class="k0_ln" d="M300 190 L282 190" marker-end="url(#k0_ar)"/>
+  <text class="k0_tx" x="328" y="184">不符</text>
+  <path class="k0_ln" d="M220 130 L220 86"/>
+  <text class="k0_tx" x="182" y="700">補正或退件</text>
+  <path class="k0_ln" d="M182 768 L182 706 L292 706"/>
+  <path class="k0_ln" d="M292 706 L298 706" marker-end="url(#k0_ar)"/>
+  <rect class="k0_ln" x="160" y="750" width="120" height="50"/>
+  <text class="k0_tx" font-size="18" x="220" y="778" text-anchor="middle"><tspan x="220" dy="0">資格文件</tspan></text>
+  <path class="k0_ln" d="M320 810 L300 810"/>
+  <path class="k0_ln" d="M300 810 L282 810" marker-end="url(#k0_ar)"/>
+  <text class="k0_tx" x="328" y="804">不符</text>
+  <path class="k0_ln" d="M220 750 L220 706"/>
+  <rect class="k0_ds" x="664" y="36" width="330" height="174"/>
+  <text class="k0_tx" font-size="17" x="676" y="64" text-anchor="start"><tspan x="676" dy="0">※先行辦理事項：</tspan><tspan x="676" dy="25">1. 建築線指示（定）圖</tspan><tspan x="676" dy="25">2. 複丈成果圖（鑑界）</tspan><tspan x="676" dy="25">3. 測量成果圖</tspan><tspan x="676" dy="25">4. 全市禁限建查詢（依載示列</tspan><tspan x="676" dy="25">　 管限制事項先行會辦）</tspan></text>
+  <path class="k0_ln" d="M664 86 L640 86"/>
+  <path class="k0_ln" d="M640 86 L642 86" marker-end="url(#k0_ar)"/>
+  <rect class="k0_ln" x="664" y="440" width="330" height="94"/>
+  <text class="k0_tx" font-size="17" x="676" y="468" text-anchor="start"><tspan x="676" dy="0">開工前會辦環保局</tspan><tspan x="676" dy="25">1. 首期空污費繳納</tspan><tspan x="676" dy="25">2. 廢棄物清理計畫審查</tspan></text>
+  <path class="k0_ln" d="M640 472 L664 472"/>
+  <path class="k0_ln" d="M664 516 L640 516"/>
+  <path class="k0_ln" d="M660 516 L642 516" marker-end="url(#k0_ar)"/>
+  <rect class="k0_ds" x="664" y="622" width="330" height="248"/>
+  <text class="k0_tx" font-size="17" x="676" y="650" text-anchor="start"><tspan x="676" dy="0">※加註施工中自行辦理事項：</tspan><tspan x="676" dy="25">1. 工務局（施工勘驗）</tspan><tspan x="676" dy="25">2. 消防局（消防）</tspan><tspan x="676" dy="25">3. 水利局（污水）</tspan><tspan x="676" dy="25">4. 電信</tspan><tspan x="676" dy="25">5. 電力</tspan><tspan x="676" dy="25">6. 自來水</tspan><tspan x="676" dy="25">7. 戶政事務所（門牌編定）</tspan><tspan x="676" dy="25">8. 昇降設備</tspan></text>
+  <path class="k0_ln" d="M470 590 L560 590 L560 660 L664 660"/>
+  <path class="k0_ln" d="M664 706 L640 706"/>
+  <path class="k0_ln" d="M660 706 L642 706" marker-end="url(#k0_ar)"/>
+  <rect class="k0_ln" x="664" y="886" width="330" height="148"/>
+  <text class="k0_tx" font-size="17" x="676" y="914" text-anchor="start"><tspan x="676" dy="0">會辦（8 日）</tspan><tspan x="676" dy="25">1. 環保局（未期空污費繳納與</tspan><tspan x="676" dy="25">　 廢棄物清理計畫解除列管）</tspan><tspan x="676" dy="25">2. 養護工程處（會辦與會同權</tspan><tspan x="676" dy="25">　 責單位查驗公設）</tspan></text>
+  <path class="k0_ln" d="M470 860 L652 860 L652 898 L664 898"/>
+  <path class="k0_ln" d="M664 940 L640 940"/>
+  <path class="k0_ln" d="M660 940 L642 940" marker-end="url(#k0_ar)"/>
+  <text class="k0_tx" font-size="21" x="500" y="1200" text-anchor="middle"><tspan x="500" dy="0">新北市政府五層以下（工廠倉儲／辦公服務類）建築</tspan><tspan x="500" dy="30">單一窗口發照服務申辦流程圖</tspan></text>
+</svg>

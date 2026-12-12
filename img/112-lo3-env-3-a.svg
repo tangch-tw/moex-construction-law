@@ -1,0 +1,109 @@
+<svg width="900" height="572" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 572" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+  <style>
+    .e0_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .e0_th{fill:none;stroke:#111;stroke-width:1}
+    .e0_hv{fill:none;stroke:#111;stroke-width:3.2}
+    .e0_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:6 4}
+    .e0_wh{fill:#fff;stroke:#111;stroke-width:1.6}
+    .e0_sd{fill:#111}
+    .e0_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:17px;fill:#111}
+    .e0_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:14px;fill:#111}
+  </style>
+  <defs><marker id="e0_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
+  <path class="e0_ln" d="M200 60 L200 470"/>
+  <path class="e0_th" d="M200 78 L252 78"/>
+  <path class="e0_th" d="M200 108 L252 108"/>
+  <path class="e0_th" d="M200 138 L252 138"/>
+  <path class="e0_th" d="M200 168 L252 168"/>
+  <path class="e0_th" d="M200 198 L252 198"/>
+  <path class="e0_th" d="M200 228 L252 228"/>
+  <path class="e0_th" d="M200 258 L252 258"/>
+  <path class="e0_th" d="M200 288 L252 288"/>
+  <path class="e0_th" d="M200 318 L252 318"/>
+  <path class="e0_th" d="M200 348 L252 348"/>
+  <path class="e0_th" d="M200 378 L252 378"/>
+  <path class="e0_th" d="M200 408 L252 408"/>
+  <path class="e0_th" d="M200 438 L252 438"/>
+  <rect class="e0_wh" x="12" y="426" width="78" height="40"/>
+  <text class="e0_tx" x="51" y="486" text-anchor="middle">受水槽</text>
+  <rect class="e0_wh" x="132" y="46" width="62" height="36"/>
+  <text class="e0_tx" x="163" y="36" text-anchor="middle">高架水槽</text>
+  <rect class="e0_wh" x="110" y="232" width="62" height="44"/>
+  <text class="e0_tx" x="141" y="222" text-anchor="middle">中間水槽</text>
+  <text class="e0_tx" x="126" y="526" text-anchor="middle">(a) 分離方式</text>
+  <path class="e0_ln" d="M90 450 L100 450 L100 440"/>
+  <circle class="e0_wh" cx="100" cy="432" r="9"/>
+  <path class="e0_sd" d="M96 427 L105 432 L96 437 z"/>
+  <path class="e0_ln" d="M100 424 L100 254 L110 254"/>
+  <path class="e0_ln" d="M90 458 L124 458 L124 448"/>
+  <circle class="e0_wh" cx="124" cy="440" r="9"/>
+  <path class="e0_sd" d="M120 435 L129 440 L120 445 z"/>
+  <path class="e0_ln" d="M124 432 L124 64 L132 64"/>
+  <text class="e0_tx" x="146" y="464">泵</text>
+  <path class="e0_ln" d="M172 262 L200 262"/>
+  <path class="e0_ln" d="M194 72 L200 72"/>
+  <path class="e0_ln" d="M500 60 L500 470"/>
+  <path class="e0_th" d="M500 78 L552 78"/>
+  <path class="e0_th" d="M500 108 L552 108"/>
+  <path class="e0_th" d="M500 138 L552 138"/>
+  <path class="e0_th" d="M500 168 L552 168"/>
+  <path class="e0_th" d="M500 198 L552 198"/>
+  <path class="e0_th" d="M500 228 L552 228"/>
+  <path class="e0_th" d="M500 258 L552 258"/>
+  <path class="e0_th" d="M500 288 L552 288"/>
+  <path class="e0_th" d="M500 318 L552 318"/>
+  <path class="e0_th" d="M500 348 L552 348"/>
+  <path class="e0_th" d="M500 378 L552 378"/>
+  <path class="e0_th" d="M500 408 L552 408"/>
+  <path class="e0_th" d="M500 438 L552 438"/>
+  <rect class="e0_wh" x="312" y="426" width="78" height="40"/>
+  <text class="e0_tx" x="351" y="486" text-anchor="middle">受水槽</text>
+  <rect class="e0_wh" x="432" y="46" width="62" height="36"/>
+  <text class="e0_tx" x="463" y="36" text-anchor="middle">高架水槽</text>
+  <rect class="e0_wh" x="410" y="216" width="62" height="68"/>
+  <text class="e0_tx" x="441" y="206" text-anchor="middle">中間水槽</text>
+  <text class="e0_tx" x="426" y="526" text-anchor="middle">(b) 升壓方式</text>
+  <text class="e0_tx" x="426" y="550" text-anchor="middle">（中間水槽容量增大）</text>
+  <path class="e0_ln" d="M390 452 L400 452 L400 444"/>
+  <circle class="e0_wh" cx="400" cy="436" r="9"/>
+  <path class="e0_sd" d="M396 431 L405 436 L396 441 z"/>
+  <path class="e0_ln" d="M400 428 L400 240 L410 240"/>
+  <text class="e0_tx" x="420" y="464">泵</text>
+  <circle class="e0_wh" cx="484" cy="240" r="9"/>
+  <path class="e0_sd" d="M480 235 L489 240 L480 245 z"/>
+  <path class="e0_ln" d="M472 240 L475 240"/>
+  <path class="e0_ln" d="M493 240 L490 240 L490 64 L432 64"/>
+  <path class="e0_ln" d="M472 268 L500 268"/>
+  <path class="e0_ln" d="M494 72 L500 72"/>
+  <path class="e0_ln" d="M800 60 L800 470"/>
+  <path class="e0_th" d="M800 78 L852 78"/>
+  <path class="e0_th" d="M800 108 L852 108"/>
+  <path class="e0_th" d="M800 138 L852 138"/>
+  <path class="e0_th" d="M800 168 L852 168"/>
+  <path class="e0_th" d="M800 198 L852 198"/>
+  <path class="e0_th" d="M800 228 L852 228"/>
+  <path class="e0_th" d="M800 258 L852 258"/>
+  <path class="e0_th" d="M800 288 L852 288"/>
+  <path class="e0_th" d="M800 318 L852 318"/>
+  <path class="e0_th" d="M800 348 L852 348"/>
+  <path class="e0_th" d="M800 378 L852 378"/>
+  <path class="e0_th" d="M800 408 L852 408"/>
+  <path class="e0_th" d="M800 438 L852 438"/>
+  <rect class="e0_wh" x="612" y="426" width="78" height="40"/>
+  <text class="e0_tx" x="651" y="486" text-anchor="middle">受水槽</text>
+  <rect class="e0_wh" x="732" y="46" width="62" height="56"/>
+  <text class="e0_tx" x="763" y="36" text-anchor="middle">高架水槽</text>
+  <rect class="e0_wh" x="710" y="236" width="62" height="44"/>
+  <text class="e0_tx" x="741" y="226" text-anchor="middle">中間水槽</text>
+  <text class="e0_tx" x="726" y="526" text-anchor="middle">(c) spillback 方式</text>
+  <text class="e0_tx" x="726" y="550" text-anchor="middle">（高架水槽之容量增大）</text>
+  <path class="e0_ln" d="M690 452 L700 452 L700 444"/>
+  <circle class="e0_wh" cx="700" cy="436" r="9"/>
+  <path class="e0_sd" d="M696 431 L705 436 L696 441 z"/>
+  <path class="e0_ln" d="M700 428 L700 64 L732 64"/>
+  <text class="e0_tx" x="720" y="464">泵</text>
+  <path class="e0_ln" d="M790 102 L790 250 L772 250"/>
+  <path class="e0_ln" d="M772 266 L800 266"/>
+  <path class="e0_ln" d="M794 78 L800 78"/>
+</svg>

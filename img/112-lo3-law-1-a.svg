@@ -1,0 +1,62 @@
+<svg width="820" height="660" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 660" role="img">
+<rect width="100%" height="100%" fill="#fff"/>
+  <style>
+    .i0_ln{fill:none;stroke:#111;stroke-width:1.6}
+    .i0_th{fill:none;stroke:#111;stroke-width:1}
+    .i0_hv{fill:none;stroke:#111;stroke-width:3.2}
+    .i0_ds{fill:none;stroke:#111;stroke-width:1.2;stroke-dasharray:6 4}
+    .i0_wh{fill:#fff;stroke:#111;stroke-width:1.6}
+    .i0_sd{fill:#111}
+    .i0_tx{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:18px;fill:#111}
+    .i0_sm{font-family:"Microsoft JhengHei","微軟正黑體",sans-serif;font-size:15px;fill:#111}
+  </style>
+  <defs><marker id="i0_ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
+  <text class="i0_tx" x="410" y="34" text-anchor="middle" font-size="23">台灣地區現行與未來計畫體系圖</text>
+  <rect class="i0_th" x="20" y="52" width="780" height="580"/>
+  <path class="i0_th" d="M410 52 L410 632"/>
+  <text class="i0_tx" x="215" y="92" text-anchor="middle" font-size="20">【現行計畫架構】</text>
+  <text class="i0_tx" x="605" y="92" text-anchor="middle" font-size="20">【國土法之計畫架構】</text>
+  <rect class="i0_ds" x="46" y="150" width="310" height="116"/>
+  <rect class="i0_ds" x="62" y="164" width="278" height="40"/>
+  <text class="i0_tx" x="201.0" y="191.0" text-anchor="middle"><tspan x="201.0" dy="0">國土綜合開發計畫</tspan></text>
+  <rect class="i0_ln" x="62" y="216" width="278" height="36"/>
+  <text class="i0_tx" x="201.0" y="241.0" text-anchor="middle"><tspan x="201.0" dy="0">區域計畫</tspan></text>
+  <rect class="i0_ds" x="62" y="286" width="278" height="40"/>
+  <text class="i0_tx" x="201.0" y="313.0" text-anchor="middle"><tspan x="201.0" dy="0">都會區計畫</tspan></text>
+  <rect class="i0_ds" x="46" y="346" width="294" height="40"/>
+  <text class="i0_tx" x="193.0" y="373.0" text-anchor="middle"><tspan x="193.0" dy="0">縣（市）綜合發展計畫</tspan></text>
+  <rect class="i0_ln" x="34" y="420" width="88" height="84"/>
+  <text class="i0_tx" x="78.0" y="458.0" text-anchor="middle"><tspan x="78.0" dy="0">國家</tspan><tspan x="78.0" dy="22">公園</tspan></text>
+  <rect class="i0_ln" x="134" y="420" width="88" height="84"/>
+  <text class="i0_tx" x="178.0" y="458.0" text-anchor="middle"><tspan x="178.0" dy="0">都市</tspan><tspan x="178.0" dy="22">計畫</tspan></text>
+  <rect class="i0_ln" x="234" y="420" width="118" height="84"/>
+  <text class="i0_tx" x="293.0" y="458.0" text-anchor="middle"><tspan x="293.0" dy="0">非都市土地</tspan><tspan x="293.0" dy="22">使用計畫</tspan></text>
+  <rect class="i0_ln" x="36" y="540" width="26" height="18"/>
+  <text class="i0_tx" x="70" y="556">法定計畫</text>
+  <rect class="i0_ds" x="36" y="568" width="26" height="18"/>
+  <text class="i0_tx" x="70" y="584">非法定計畫</text>
+  <path class="i0_ds" d="M100 266 L100 286" marker-end="url(#i0_ar)"/>
+  <path class="i0_ds" d="M100 326 L100 346" marker-end="url(#i0_ar)"/>
+  <path class="i0_ds" d="M100 386 L100 404 M78 404 L293 404 M78 404 L78 420 M178 404 L178 420 M293 404 L293 420"/>
+  <rect class="i0_ln" x="434" y="164" width="278" height="40"/>
+  <text class="i0_tx" x="573.0" y="191.0" text-anchor="middle"><tspan x="573.0" dy="0">全國國土計畫</tspan></text>
+  <rect class="i0_ln" x="534" y="222" width="228" height="36"/>
+  <text class="i0_tx" x="648.0" y="247.0" text-anchor="middle"><tspan x="648.0" dy="0">特定區域計畫</tspan></text>
+  <rect class="i0_ln" x="534" y="278" width="228" height="36"/>
+  <text class="i0_tx" x="648.0" y="303.0" text-anchor="middle"><tspan x="648.0" dy="0">都會區域計畫</tspan></text>
+  <rect class="i0_ln" x="434" y="346" width="294" height="40"/>
+  <text class="i0_tx" x="581.0" y="373.0" text-anchor="middle"><tspan x="581.0" dy="0">直轄市、縣（市）國土計畫</tspan></text>
+  <rect class="i0_ln" x="432" y="420" width="110" height="84"/>
+  <text class="i0_tx" font-size="15" x="487.0" y="447.0" text-anchor="middle"><tspan x="487.0" dy="0">國土保育</tspan><tspan x="487.0" dy="22">地區</tspan><tspan x="487.0" dy="22">（含國家公園）</tspan></text>
+  <rect class="i0_ln" x="552" y="420" width="110" height="84"/>
+  <text class="i0_tx" font-size="15" x="607.0" y="447.0" text-anchor="middle"><tspan x="607.0" dy="0">城鄉發展</tspan><tspan x="607.0" dy="22">地區</tspan><tspan x="607.0" dy="22">（含都市計畫）</tspan></text>
+  <rect class="i0_ln" x="672" y="420" width="110" height="84"/>
+  <text class="i0_tx" font-size="15" x="727.0" y="458.0" text-anchor="middle"><tspan x="727.0" dy="0">農業發展</tspan><tspan x="727.0" dy="22">地區</tspan></text>
+  <path class="i0_ln" d="M500 204 L500 346" marker-end="url(#i0_ar)"/>
+  <path class="i0_ln" d="M534 240 L500 240" marker-end="url(#i0_ar)"/>
+  <path class="i0_ln" d="M534 296 L500 296" marker-end="url(#i0_ar)"/>
+  <path class="i0_ds" d="M487 420 L487 404 M607 420 L607 404 M727 420 L727 404 M487 404 L727 404 M560 404 L560 386" marker-end="url(#i0_ar)"/>
+  <path class="i0_ds" d="M356 184 L434 184" marker-end="url(#i0_ar)"/>
+  <path class="i0_ds" d="M340 306 L534 306" marker-end="url(#i0_ar)"/>
+  <path class="i0_ds" d="M340 366 L434 366" marker-end="url(#i0_ar)"/>
+</svg>
