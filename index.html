@@ -95,6 +95,7 @@
   .score{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
   .score b{font-size:3rem;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
   .score span{font-size:1.02rem;color:var(--muted)}
+  .score b.wrong{color:var(--bad)}
   .band{font-size:1.04rem;color:var(--muted);margin-bottom:18px;line-height:1.8}
   ul.pts{list-style:none;padding:0;margin:0}
   ul.pts li{padding:10px 14px;border-radius:8px;margin-bottom:7px;font-size:1.06rem;line-height:1.75}
@@ -312,7 +313,7 @@
   <!-- 評分結果 -->
   <section id="view-r" class="panel hidden">
     <div class="meta" id="rmeta"></div>
-    <div class="score"><b id="scoreN">—</b><span>／ 10 分</span></div>
+    <div class="score"><b id="scoreN">—</b><span id="scoreUnit">／ 10 分</span></div>
     <div class="band" id="scoreBand"></div>
     <div id="selfBox" class="hidden">
       <h3>自我評分</h3>

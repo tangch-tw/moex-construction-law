@@ -354,8 +354,10 @@ function renderQ(){
   if(PENDING && PENDING.fixCand){ delete PENDING.fixCand; PENDING = null; save(); }
   CUR = pick();
   const m = el("qmeta"); m.innerHTML = "";
-  [CUR.year_roc + " 年", "第 " + CUR.question_no + " 題", CUR.points + " 分", CUR.type]
-    .forEach(t => { const s = document.createElement("span"); s.className = "tag"; s.textContent = t; m.appendChild(s); });
+  const metaTags = [CUR.year_roc + " 年", "第 " + CUR.question_no + " 題"];
+  if(CUR.mode !== "mcq") metaTags.push(CUR.points + " 分");   /* 測驗題不顯示配分 */
+  metaTags.push(CUR.type);
+  metaTags.forEach(t => { const s = document.createElement("span"); s.className = "tag"; s.textContent = t; m.appendChild(s); });
   (CUR.law_tags || []).forEach(t => {
     const s = document.createElement("span"); s.className = "tag plain"; s.textContent = t; m.appendChild(s);
   });
@@ -442,17 +444,21 @@ function submit(){
   if(isMcq){
     const ok = (PICK === CUR.answer) || CUR.all_correct === true ||
                (Array.isArray(CUR.partial_correct) && CUR.partial_correct.includes(PICK));
-    el("scoreN").textContent = ok ? 10 : 0;
-    let band = ok ? "答對了。" : ("答錯。正確答案為 (" + CUR.answer + ")。");
+    el("scoreN").textContent = ok ? "答對" : "答錯";
+    el("scoreN").classList.toggle("wrong", !ok);
+    el("scoreUnit").classList.add("hidden");
+    let band = ok ? "" : ("正確答案為 (" + CUR.answer + ")。");
     if(CUR.all_correct) band = "本題經考選部公告一律給分。";
     else if(Array.isArray(CUR.partial_correct)) band += "（本題公告答 " + CUR.partial_correct.join(" 或 ") + " 者均給分）";
     el("scoreBand").textContent = band;
     res = {score: ok ? 10 : 0, hits:null, total:null, detail:[], structured:true, base:0, add:0, mcqOk:ok};
   } else if(isReview){
+    el("scoreN").classList.remove("wrong"); el("scoreUnit").classList.remove("hidden");
     el("scoreN").textContent = "—";
     el("scoreBand").textContent = "請比對下方參考解後自行評分。評分基準："
       + (CUR.scoring_rubric || []).map(r => r.band + " 分：" + r.criterion).join("　");
   } else if(CUR.graded){
+    el("scoreN").classList.remove("wrong"); el("scoreUnit").classList.remove("hidden");
     res = grade(text, CUR.scoring_keywords);
     el("scoreN").textContent = res.score;
     const calc = res.structured
@@ -460,6 +466,7 @@ function submit(){
       : "計分：字數或要點過少，尚未取得架構基本分（命中 " + res.hits + " ／ " + res.total + " 項）";
     el("scoreBand").textContent = bandOf(res.score) + "　" + calc;
   } else {
+    el("scoreN").classList.remove("wrong"); el("scoreUnit").classList.remove("hidden");
     el("scoreN").textContent = "—";
     el("scoreBand").textContent = "本題尚未建立參考答案，不予評分。";
   }
@@ -597,8 +604,8 @@ function fixHTML(){
   ws.forEach((r, i) => {
     const f = r.fix;
     h += '<article class="fixitem"><h4>訂正 ' + (i + 1) + "　·　" + f.year + " 年　" +
-         esc(f.subject || "") + "　第 " + f.no + " 題　<span class=\"fixsc\">得分 " +
-         (r.score === null ? "未評分" : r.score + "／10") + "</span></h4>";
+         esc(f.subject || "") + "　第 " + f.no + " 題　<span class=\"fixsc\">" +
+         (r.mcq ? scoreLabel(r) : "得分 " + scoreLabel(r)) + "</span></h4>";
     h += '<div class="fixq">' + esc(f.question).replace(/\n/g, "<br>") + "</div>";
     if(f.qimg) h += figHTML(f.qimg, "題目圖");
     if(f.mode === "mcq"){
@@ -645,7 +652,7 @@ function fixText(){
   ws.forEach((r, i) => {
     const f = r.fix;
     L.push("【訂正 " + (i + 1) + "】" + f.year + " 年　" + (f.subject || "") + "　第 " + f.no +
-           " 題　得分 " + (r.score === null ? "未評分" : r.score + "／10"));
+           " 題　" + (r.mcq ? scoreLabel(r) : "得分 " + scoreLabel(r)));
     L.push("題目：" + f.question);
     if(f.mode === "mcq"){
       ["A","B","C","D"].forEach(k => { if(k in f.options) L.push("    (" + k + ") " + f.options[k]); });
@@ -692,7 +699,7 @@ function renderEnd(){
   REC.forEach((r,i) => {
     t += "<tr><td class='num'>" + (i + 1) + "</td><td class='num'>" + r.year +
          "</td><td class='num'>" + r.no + "</td><td class='num'>" +
-         (r.score === null ? "—" : (r.mcq ? (r.score === 10 ? "✓" : "✗") : r.score + (r.self ? "（自評）" : ""))) + "</td><td class='num'>" +
+         (r.score === null ? "—" : (r.mcq ? scoreLabel(r) : r.score + (r.self ? "（自評）" : ""))) + "</td><td class='num'>" +
          (r.total ? r.hits + "／" + r.total : "—") + "</td><td class='num'>" + r.chars +
          "</td><td class='num'>" + (r.secs == null ? "—" : Math.floor(r.secs / 60) + "分" + (r.secs % 60) + "秒") + "</td></tr>";
   });
@@ -702,6 +709,11 @@ function renderEnd(){
 }
 
 /* ---------- 匯出 ---------- */
+function scoreLabel(r){
+  if(r.score === null) return "未評分";
+  if(r.mcq) return (r.score === 10) ? "答對" : "答錯";
+  return r.score + "／10" + (r.self ? "（自評）" : "");
+}
 function titleLine(){ return el("headTitle").textContent; }
 function recordText(){
   const graded = REC.filter(r => r.score !== null);
@@ -713,8 +725,8 @@ function recordText(){
   lines.push("作答題數：" + REC.length + "　已評分：" + graded.length + "　平均：" + avg + " ／ 10");
   lines.push("");
   REC.forEach((r,i) => {
-    lines.push((i + 1) + ". " + r.year + " 年第 " + r.no + " 題　得分 " +
-      (r.score === null ? "未評分" : r.score + "／10" + (r.self ? "（自評）" : "")) +
+    lines.push((i + 1) + ". " + r.year + " 年第 " + r.no + " 題　" +
+      (r.mcq ? scoreLabel(r) : "得分 " + scoreLabel(r)) +
       (r.total ? "　命中要點 " + r.hits + "／" + r.total : "") +
       "　字數 " + r.chars +
       (r.secs == null ? "" : "　用時 " + Math.floor(r.secs / 60) + " 分 " + (r.secs % 60) + " 秒"));
